@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T23:43:57.475Z",
+ "generatedAt": "2026-11-29T07:36:50.708Z",
  "season": 2026,
  "week": 12,
  "phase": "regular",
@@ -741,19 +741,17 @@
      "jersey": "44"
     },
     {
-     "id": "ne-00-0035676",
-     "name": "A.J. Brown",
+     "id": "ne-00-0033555",
+     "name": "Mack Hollins",
      "pos": "WR",
      "role": "starter",
-     "rating": 81,
-     "snapPct": 0.65,
-     "targetShare": 0.067,
-     "tprr": 0.109,
-     "note": "0.17 EPA/target on 74 tgt/season",
-     "reported": "out",
-     "reportNote": "Hamstring · Out",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qfhvjyssf0lwsh0kienp",
-     "jersey": "1"
+     "rating": 83,
+     "snapPct": 0.7,
+     "targetShare": 0.082,
+     "tprr": 0.125,
+     "note": "0.27 EPA/target on 49 tgt/season",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbz7whjzsittudcecezw",
+     "jersey": "13"
     },
     {
      "id": "ne-00-0040131",
@@ -769,17 +767,17 @@
      "jersey": "18"
     },
     {
-     "id": "ne-00-0033555",
-     "name": "Mack Hollins",
+     "id": "ne-00-0038621",
+     "name": "DeMario Douglas",
      "pos": "WR",
      "role": "starter",
-     "rating": 83,
-     "snapPct": 0.7,
-     "targetShare": 0.082,
-     "tprr": 0.125,
-     "note": "0.27 EPA/target on 49 tgt/season",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbz7whjzsittudcecezw",
-     "jersey": "13"
+     "rating": 90,
+     "snapPct": 0.58,
+     "targetShare": 0.126,
+     "tprr": 0.231,
+     "note": "0.42 EPA/target on 48 tgt/season",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/m3fpxawsccoqsajtqlec",
+     "jersey": "3"
     },
     {
      "id": "ne-00-0040563",
@@ -832,15 +830,15 @@
      "jersey": "76"
     },
     {
-     "id": "ne-00-0029685",
-     "name": "Greg Van Roten",
+     "id": "ne-00-0034417",
+     "name": "Matt Pryor",
      "pos": "OL",
      "role": "starter",
      "rating": 74,
      "snapPct": 0.95,
      "pbwr": 0.86,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/prhgza30w5ehi8aw5hf0",
-     "jersey": "70"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vtt6isfbfk59jtxbma2l",
+     "jersey": "65"
     },
     {
      "id": "ne-00-0040574",
@@ -1192,16 +1190,18 @@
      "jersey": "91"
     },
     {
-     "id": "nyj-00-0041549",
-     "name": "Darrell Jackson Jr.",
+     "id": "nyj-00-0039886",
+     "name": "T'Vondre Sweat",
      "pos": "DT",
      "role": "rotational",
-     "rating": 69,
+     "rating": 65,
      "snapPct": 0.48,
-     "prwr": 0.067,
-     "note": "0.50 sacks/g · 3 QB hits in 3 g",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kmkykh3qj3gxyhn006jr",
-     "jersey": "95"
+     "prwr": 0.073,
+     "note": "0.50 sacks/g · 3 QB hits in 4 g",
+     "reported": "questionable",
+     "reportNote": "Knee · Questionable",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yy0chooztlrrxyg0806r",
+     "jersey": "99"
     },
     {
      "id": "nyj-00-0036500",
@@ -1392,16 +1392,17 @@
      "jersey": "81"
     },
     {
-     "id": "bal-00-0040876",
-     "name": "Elijah Sarratt",
+     "id": "bal-00-0040259",
+     "name": "Gage Larvadain",
      "pos": "WR",
      "role": "starter",
-     "rating": 64,
-     "snapPct": 0.6,
-     "targetShare": 0.005,
-     "tprr": 0.04,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rbtitvma6hjyotcajqtv",
-     "jersey": "13"
+     "rating": 48,
+     "snapPct": 0.24,
+     "targetShare": 0.028,
+     "tprr": 0.124,
+     "note": "-0.23 EPA/target on 15 tgt/season",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k0olwdxot32da8syp0a2",
+     "jersey": "82"
     },
     {
      "id": "bal-00-0036550",
@@ -1721,16 +1722,19 @@
      "jersey": "5"
     },
     {
-     "id": "cin-00-0041069",
-     "name": "Colbie Young",
+     "id": "cin-00-0038619",
+     "name": "Andrei Iosivas",
      "pos": "WR",
      "role": "rotational",
-     "rating": 60,
-     "snapPct": 0.23,
+     "rating": 55,
+     "snapPct": 0.57,
      "targetShare": 0.009,
-     "tprr": 0.043,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n4irmipxyl87b6jmudte",
-     "jersey": "86"
+     "tprr": 0.04,
+     "note": "0.01 EPA/target on 31 tgt/season",
+     "reported": "questionable",
+     "reportNote": "Thumb · Questionable",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xhrvbt81iohroyftuyj2",
+     "jersey": "80"
     },
     {
      "id": "cin-00-0034829",
@@ -1979,18 +1983,19 @@
      "jersey": "10"
     },
     {
-     "id": "cle-00-0031595",
-     "name": "Michael Burton",
+     "id": "cle-00-0040466",
+     "name": "Raheim Sanders",
      "pos": "RB",
      "role": "rotational",
-     "rating": 56,
-     "snapPct": 0.14,
-     "targetShare": 0.005,
-     "tprr": 0.04,
+     "rating": 72,
+     "snapPct": 0.32,
+     "targetShare": 0.028,
+     "tprr": 0.094,
+     "note": "3.8 YPC · 0.65 EPA/season",
      "reported": "out",
      "reportNote": "Reserve list (IR)",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/r2q22ztbvcptaxb51syw",
-     "jersey": "34"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ctackzywfc6vahyqwo4f",
+     "jersey": "23"
     },
     {
      "id": "cle-00-0041037",
@@ -2034,17 +2039,17 @@
      "jersey": "0"
     },
     {
-     "id": "cle-00-0039920",
-     "name": "Malachi Corley",
+     "id": "cle-00-0036407",
+     "name": "Jerry Jeudy",
      "pos": "WR",
      "role": "rotational",
-     "rating": 54,
-     "snapPct": 0.14,
-     "targetShare": 0.009,
-     "tprr": 0.072,
-     "note": "-0.01 EPA/target on 9 tgt/season",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lay1p8pvwrglmqorc6ev",
-     "jersey": "11"
+     "rating": 43,
+     "snapPct": 0.6,
+     "targetShare": 0.075,
+     "tprr": 0.134,
+     "note": "-0.15 EPA/target on 69 tgt/season",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/szca1v9butuqkjs7ekpm",
+     "jersey": "3"
     },
     {
      "id": "cle-00-0040663",
@@ -3016,15 +3021,15 @@
      "jersey": "79"
     },
     {
-     "id": "ind-00-0039736",
-     "name": "Matt Goncalves",
+     "id": "ind-00-0039578",
+     "name": "Dalton Tucker",
      "pos": "OL",
      "role": "starter",
      "rating": 70,
      "snapPct": 0.95,
      "pbwr": 0.831,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/re7h2acu4gbzqpsrzbss",
-     "jersey": "71"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/c9c5orpxkkp0nag8xejo",
+     "jersey": "68"
     },
     {
      "id": "ind-00-0039340",
@@ -7598,15 +7603,14 @@
      "jersey": "9"
     },
     {
-     "id": "atl-00-0036212",
-     "name": "Tua Tagovailoa",
+     "id": "atl-00-0027973",
+     "name": "Andy Dalton",
      "pos": "QB",
      "role": "depth",
-     "rating": 80,
-     "snapPct": 0.95,
-     "note": "0.01 EPA/dropback · 1.9 CPOE · 418 dropbacks",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ofdaeqinzmboli54fyis",
-     "jersey": "1"
+     "rating": 63,
+     "snapPct": 0.38,
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sfsneh0bn46e2kwve7sr",
+     "jersey": "13"
     },
     {
      "id": "atl-00-0038542",
@@ -8068,6 +8072,8 @@
      "snapPct": 0.69,
      "prwr": 0.098,
      "note": "0.50 sacks/g · 7 QB hits in 6 g",
+     "reported": "out",
+     "reportNote": "Ankle · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yj0r18rgx7oishozdalv",
      "jersey": "91"
     },
@@ -8712,6 +8718,8 @@
      "role": "rotational",
      "rating": 60,
      "snapPct": 0.21,
+     "reported": "questionable",
+     "reportNote": "Concussion · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dnimueujvnjhpcj7xpti",
      "jersey": "92"
     },
@@ -9276,30 +9284,26 @@
      "jersey": "81"
     },
     {
-     "id": "sea-00-0037812",
-     "name": "Abraham Lucas",
+     "id": "sea-00-0036363",
+     "name": "Josh Jones",
      "pos": "LT",
      "role": "starter",
      "rating": 72,
      "snapPct": 0.95,
      "pbwr": 0.848,
-     "reported": "out",
-     "reportNote": "Ankle · Out",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uuarey3oymnwrxezyp4d",
-     "jersey": "72"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/c5c4iuvcmlc7xrl8vp63",
+     "jersey": "74"
     },
     {
-     "id": "sea-00-0034342",
-     "name": "Quenton Nelson",
+     "id": "sea-00-0037821",
+     "name": "Charles Cross",
      "pos": "OL",
      "role": "starter",
      "rating": 72,
      "snapPct": 0.95,
      "pbwr": 0.848,
-     "reported": "out",
-     "reportNote": "Knee · Out",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oaoklavcn1ucrjt0yrth",
-     "jersey": "53"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bfihltadsoacis5cqin8",
+     "jersey": "67"
     },
     {
      "id": "sea-00-0031411",
@@ -9537,31 +9541,28 @@
      "jersey": "14"
     },
     {
-     "id": "lar-00-0039751",
-     "name": "Jordan Whittington",
-     "pos": "WR",
-     "role": "starter",
-     "rating": 55,
-     "snapPct": 0.22,
-     "targetShare": 0.009,
-     "tprr": 0.043,
-     "note": "0.04 EPA/target on 15 tgt/season",
-     "reported": "out",
-     "reportNote": "Reserve list (IR)",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/enqcg1lgjkuk0hqz3qjc",
-     "jersey": "88"
-    },
-    {
      "id": "lar-00-0041399",
      "name": "CJ Daniels",
      "pos": "WR",
-     "role": "rotational",
-     "rating": 60,
+     "role": "starter",
+     "rating": 64,
      "snapPct": 0.18,
      "targetShare": 0.005,
      "tprr": 0.04,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jqx2xj6xmri9hrjm8azc",
      "jersey": "6"
+    },
+    {
+     "id": "lar-00-0040597",
+     "name": "Brennan Presley",
+     "pos": "WR",
+     "role": "rotational",
+     "rating": 56,
+     "snapPct": 0.03,
+     "targetShare": 0.07,
+     "tprr": 0.15,
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v5cydesy5zo4njavqwxb",
+     "jersey": "81"
     },
     {
      "id": "lar-00-0033110",
