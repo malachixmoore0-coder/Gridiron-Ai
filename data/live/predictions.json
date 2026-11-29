@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T17:56:18.411Z",
+ "generatedAt": "2026-11-29T22:48:31.451Z",
  "season": 2026,
  "model": {
   "weights": {
@@ -5911,9 +5911,21 @@
    "marketTotal": 41.5,
    "predictedAt": "2026-11-29T17:56:18.411Z",
    "updates": 26,
-   "status": "open",
-   "lockedAt": null,
-   "result": null
+   "status": "final",
+   "lockedAt": "2026-11-29T13:00:00-05:00",
+   "result": {
+    "homeScore": 28,
+    "awayScore": 14,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "away",
+    "ats": "loss",
+    "ouPick": "under",
+    "ou": "loss",
+    "spreadError": 10.5,
+    "totalError": 2.2,
+    "brier": 0.1714
+   }
   },
   {
    "id": "2026_12_BAL_HOU",
@@ -5934,9 +5946,21 @@
    "marketTotal": 47.5,
    "predictedAt": "2026-11-29T17:56:18.411Z",
    "updates": 26,
-   "status": "open",
-   "lockedAt": null,
-   "result": null
+   "status": "final",
+   "lockedAt": "2026-11-29T13:00:00-05:00",
+   "result": {
+    "homeScore": 26,
+    "awayScore": 23,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "away",
+    "ats": "win",
+    "ouPick": null,
+    "ou": null,
+    "spreadError": -3,
+    "totalError": 1.7,
+    "brier": 0.1163
+   }
   },
   {
    "id": "2026_12_NO_CIN",
@@ -5957,9 +5981,21 @@
    "marketTotal": 47.5,
    "predictedAt": "2026-11-29T17:56:18.411Z",
    "updates": 26,
-   "status": "open",
-   "lockedAt": null,
-   "result": null
+   "status": "final",
+   "lockedAt": "2026-11-29T13:00:00-05:00",
+   "result": {
+    "homeScore": 19,
+    "awayScore": 9,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "away",
+    "ats": "loss",
+    "ouPick": "under",
+    "ou": "win",
+    "spreadError": 3.5,
+    "totalError": -17,
+    "brier": 0.0992
+   }
   },
   {
    "id": "2026_12_NYG_IND",
@@ -5980,9 +6016,21 @@
    "marketTotal": 41.5,
    "predictedAt": "2026-11-29T17:56:18.411Z",
    "updates": 26,
-   "status": "open",
-   "lockedAt": null,
-   "result": null
+   "status": "final",
+   "lockedAt": "2026-11-29T13:00:00-05:00",
+   "result": {
+    "homeScore": 30,
+    "awayScore": 34,
+    "winner": "away",
+    "suCorrect": true,
+    "atsPick": "home",
+    "ats": "win",
+    "ouPick": "over",
+    "ou": "win",
+    "spreadError": -3,
+    "totalError": 17,
+    "brier": 0.2256
+   }
   },
   {
    "id": "2026_12_NYJ_MIA",
@@ -6003,9 +6051,21 @@
    "marketTotal": 39.5,
    "predictedAt": "2026-11-29T17:56:18.411Z",
    "updates": 26,
-   "status": "open",
-   "lockedAt": null,
-   "result": null
+   "status": "final",
+   "lockedAt": "2026-11-29T13:00:00-05:00",
+   "result": {
+    "homeScore": 12,
+    "awayScore": 23,
+    "winner": "away",
+    "suCorrect": false,
+    "atsPick": "home",
+    "ats": "loss",
+    "ouPick": "over",
+    "ou": "loss",
+    "spreadError": -13.5,
+    "totalError": -10.4,
+    "brier": 0.3125
+   }
   },
   {
    "id": "2026_12_TEN_JAX",
@@ -6026,9 +6086,21 @@
    "marketTotal": 47.5,
    "predictedAt": "2026-11-29T17:56:18.411Z",
    "updates": 26,
-   "status": "open",
-   "lockedAt": null,
-   "result": null
+   "status": "final",
+   "lockedAt": "2026-11-29T13:00:00-05:00",
+   "result": {
+    "homeScore": 37,
+    "awayScore": 20,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "away",
+    "ats": "loss",
+    "ouPick": "under",
+    "ou": "loss",
+    "spreadError": 7.5,
+    "totalError": 14.5,
+    "brier": 0.074
+   }
   },
   {
    "id": "2026_12_NE_LAC",
@@ -6049,8 +6121,8 @@
    "marketTotal": 36.5,
    "predictedAt": "2026-11-29T17:56:18.411Z",
    "updates": 25,
-   "status": "open",
-   "lockedAt": null,
+   "status": "locked",
+   "lockedAt": "2026-11-29T16:05:00-05:00",
    "result": null
   },
   {
@@ -6072,8 +6144,8 @@
    "marketTotal": 40.5,
    "predictedAt": "2026-11-29T17:56:18.411Z",
    "updates": 25,
-   "status": "open",
-   "lockedAt": null,
+   "status": "locked",
+   "lockedAt": "2026-11-29T16:25:00-05:00",
    "result": null
   },
   {
@@ -6095,8 +6167,8 @@
    "marketTotal": 42.5,
    "predictedAt": "2026-11-29T17:56:18.411Z",
    "updates": 25,
-   "status": "open",
-   "lockedAt": null,
+   "status": "locked",
+   "lockedAt": "2026-11-29T16:25:00-05:00",
    "result": null
   },
   {
