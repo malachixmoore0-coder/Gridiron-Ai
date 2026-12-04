@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T14:57:41.639Z",
+ "generatedAt": "2026-12-04T22:33:20.305Z",
  "season": 2026,
  "week": 13,
  "phase": "regular",
@@ -3751,7 +3751,7 @@
     "redZoneTd": 0.604,
     "redZoneAggression": 5.6,
     "halftimeAdjust": 6.1,
-    "playActionRate": 0.241,
+    "playActionRate": 0.237,
     "passRate": 0.608,
     "pace": 63.8
    },
@@ -3783,7 +3783,7 @@
     "nickelCorner": 8.9,
     "lbCoverage": 5.6,
     "secondaryAdjust": 6.5,
-    "blitzRate": 0.292,
+    "blitzRate": 0.291,
     "takeaways": 4.7
    },
    "players": [
@@ -9338,7 +9338,7 @@
     "redZoneTd": 0.645,
     "redZoneAggression": 5.9,
     "halftimeAdjust": 5.9,
-    "playActionRate": 0.291,
+    "playActionRate": 0.293,
     "passRate": 0.58,
     "pace": 67.4
    },
@@ -9370,7 +9370,7 @@
     "nickelCorner": 5,
     "lbCoverage": 8.5,
     "secondaryAdjust": 6.2,
-    "blitzRate": 0.257,
+    "blitzRate": 0.251,
     "takeaways": 7.4
    },
    "players": [
