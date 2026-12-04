@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T02:31:20.233Z",
+ "generatedAt": "2026-12-04T04:27:19.067Z",
  "season": 2026,
  "week": 13,
  "phase": "regular",
@@ -698,7 +698,7 @@
      "role": "starter",
      "rating": 54,
      "snapPct": 0.54,
-     "note": "-0.13 EPA/dropback · -2.8 CPOE · 61 dropbacks",
+     "note": "-0.13 EPA/dropback · -3.2 CPOE · 61 dropbacks",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kpw2uxlkjkqxd7ksychq",
      "jersey": "16"
     },
@@ -1282,7 +1282,7 @@
     "passEfficiency": 5.1,
     "rushEfficiency": 6.6,
     "explosiveness": 6.6,
-    "qb": 5.5,
+    "qb": 5.25,
     "pbwr": 0.575,
     "slotEfficiency": 5.2,
     "teSpeed": 3.41,
@@ -1292,11 +1292,11 @@
      "Multiple": 5.6
     },
     "vsCoverage": {
-     "Cover-1": 6.3,
-     "Cover-2": 5.8,
-     "Cover-3": 5.9,
-     "Quarters": 5.8,
-     "Cover-2 Man": 6.2
+     "Cover-1": 6.2,
+     "Cover-2": 5.7,
+     "Cover-3": 5.8,
+     "Quarters": 5.7,
+     "Cover-2 Man": 6.1
     }
    },
    "defense": {
@@ -1531,9 +1531,9 @@
      "name": "Kyle Hamilton",
      "pos": "S",
      "role": "starter",
-     "rating": 62,
+     "rating": 65,
      "snapPct": 0.94,
-     "note": "14 PBU · 1 INT in 14 g",
+     "note": "15 PBU · 1 INT in 14 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cshtattblpge9ngjve9a",
      "jersey": "14"
     },
@@ -2133,7 +2133,7 @@
      "name": "Carson Schwesinger",
      "pos": "LB",
      "role": "starter",
-     "rating": 80,
+     "rating": 79,
      "snapPct": 1,
      "note": "7.5 sacks · 5 PBU · 2 INT in 15 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ga2yg6qhxs12sqo6jvfz",
@@ -3025,7 +3025,7 @@
      "name": "Arden Key",
      "pos": "EDGE",
      "role": "rotational",
-     "rating": 72,
+     "rating": 71,
      "snapPct": 0.57,
      "prwr": 0.098,
      "note": "0.45 sacks/g · 16 QB hits in 11 g",
@@ -3061,7 +3061,7 @@
      "name": "CJ Allen",
      "pos": "LB",
      "role": "starter",
-     "rating": 77,
+     "rating": 76,
      "snapPct": 0.63,
      "note": "2.5 sacks · 2 PBU · 0 INT in 4 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/o2gknzcxyfl102fpdocy",
@@ -3631,7 +3631,7 @@
      "name": "Jacob Martin",
      "pos": "EDGE",
      "role": "starter",
-     "rating": 85,
+     "rating": 86,
      "snapPct": 0.59,
      "prwr": 0.098,
      "note": "0.67 sacks/g · 36 QB hits in 21 g",
@@ -3884,6 +3884,8 @@
      "targetShare": 0.038,
      "tprr": 0.118,
      "note": "-0.25 EPA/target on 10 tgt/season",
+     "reported": "out",
+     "reportNote": "Ankle · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sqrid1hnmwqymcp2vxfx",
      "jersey": "11"
     },
@@ -3921,6 +3923,8 @@
      "rating": 69,
      "snapPct": 0.95,
      "pbwr": 0.823,
+     "reported": "out",
+     "reportNote": "Ankle · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cpsudx7fxgxdjmtfvahj",
      "jersey": "77"
     },
@@ -4024,14 +4028,14 @@
      "rating": 60,
      "snapPct": 1,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/thawkkxcbyuddwuidgb0",
-     "jersey": "42"
+     "jersey": "25"
     }
    ],
    "rivals": [
     "buf"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-   "record": "8-3"
+   "record": "9-3"
   },
   {
    "id": "lac",
@@ -4072,7 +4076,7 @@
     "passEfficiency": 3.3,
     "rushEfficiency": 4,
     "explosiveness": 4.5,
-    "qb": 5,
+    "qb": 4.75,
     "pbwr": 0.538,
     "slotEfficiency": 4,
     "teSpeed": 3,
@@ -4082,11 +4086,11 @@
      "Multiple": 3.4
     },
     "vsCoverage": {
-     "Cover-1": 4,
-     "Cover-2": 3.5,
-     "Cover-3": 3.6,
-     "Quarters": 3.5,
-     "Cover-2 Man": 3.9
+     "Cover-1": 3.9,
+     "Cover-2": 3.4,
+     "Cover-3": 3.5,
+     "Quarters": 3.4,
+     "Cover-2 Man": 3.8
     }
    },
    "defense": {
@@ -4380,7 +4384,7 @@
     "passEfficiency": 5.3,
     "rushEfficiency": 5.3,
     "explosiveness": 3.5,
-    "qb": 5.25,
+    "qb": 5,
     "pbwr": 0.689,
     "slotEfficiency": 6.2,
     "teSpeed": 4.02,
@@ -4390,11 +4394,11 @@
      "Multiple": 5
     },
     "vsCoverage": {
-     "Cover-1": 5.5,
-     "Cover-2": 4.8,
-     "Cover-3": 5.5,
+     "Cover-1": 5.4,
+     "Cover-2": 4.7,
+     "Cover-3": 5.4,
      "Quarters": 4.9,
-     "Cover-2 Man": 5
+     "Cover-2 Man": 4.9
     }
    },
    "defense": {
@@ -4559,7 +4563,7 @@
      "name": "Zach Allen",
      "pos": "EDGE",
      "role": "starter",
-     "rating": 90,
+     "rating": 91,
      "snapPct": 0.71,
      "prwr": 0.134,
      "note": "0.44 sacks/g · 70 QB hits in 27 g",
@@ -5950,7 +5954,7 @@
    "defense": {
     "passDefense": 4.3,
     "rushDefense": 4.9,
-    "prwr": 0.413,
+    "prwr": 0.415,
     "nickelCorner": 5.8,
     "lbCoverage": 3.7,
     "secondaryAdjust": 5.2,
@@ -6111,10 +6115,10 @@
      "name": "Odafe Oweh",
      "pos": "EDGE",
      "role": "starter",
-     "rating": 77,
+     "rating": 79,
      "snapPct": 0.63,
      "prwr": 0.095,
-     "note": "0.64 sacks/g · 29 QB hits in 21 g",
+     "note": "0.64 sacks/g · 30 QB hits in 21 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lxeaoe3u7srngnwlyyon",
      "jersey": "98"
     },
@@ -7920,6 +7924,8 @@
      "targetShare": 0.013,
      "tprr": 0.064,
      "note": "-0.04 EPA/target on 35 tgt/season",
+     "reported": "out",
+     "reportNote": "Reserve list (IR)",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yoyxkitrdqbkhyqncy5p",
      "jersey": "17"
     },
@@ -7976,7 +7982,7 @@
      "name": "Jaelan Phillips",
      "pos": "EDGE",
      "role": "starter",
-     "rating": 70,
+     "rating": 69,
      "snapPct": 0.71,
      "prwr": 0.111,
      "note": "0.53 sacks/g · 23 QB hits in 18 g",
@@ -8106,7 +8112,7 @@
     "passEfficiency": 4.7,
     "rushEfficiency": 3.1,
     "explosiveness": 2.2,
-    "qb": 4.75,
+    "qb": 5.5,
     "pbwr": 0.627,
     "slotEfficiency": 4.6,
     "teSpeed": 7.27,
@@ -8116,11 +8122,11 @@
      "Multiple": 3.8
     },
     "vsCoverage": {
-     "Cover-1": 4,
-     "Cover-2": 3.5,
-     "Cover-3": 4,
-     "Quarters": 3.7,
-     "Cover-2 Man": 3.6
+     "Cover-1": 4.2,
+     "Cover-2": 3.7,
+     "Cover-3": 4.2,
+     "Quarters": 3.9,
+     "Cover-2 Man": 3.8
     }
    },
    "defense": {
@@ -8135,25 +8141,26 @@
    },
    "players": [
     {
+     "id": "no-00-0040743",
+     "name": "Tyler Shough",
+     "pos": "QB",
+     "role": "starter",
+     "rating": 73,
+     "snapPct": 0.99,
+     "note": "-0.02 EPA/dropback · 0.5 CPOE · 810 dropbacks",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vu51ogqu4i3abbwpj2fl",
+     "jersey": "6"
+    },
+    {
      "id": "no-00-0039376",
      "name": "Spencer Rattler",
      "pos": "QB",
-     "role": "starter",
+     "role": "depth",
      "rating": 65,
      "snapPct": 0.07,
      "note": "-0.12 EPA/dropback · 2.1 CPOE · 273 dropbacks",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tmqufmj0wwwnl5zr4w7a",
      "jersey": "2"
-    },
-    {
-     "id": "no-00-0037013",
-     "name": "Zach Wilson",
-     "pos": "QB",
-     "role": "depth",
-     "rating": 68,
-     "snapPct": 0.11,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fkkl1s27rrksxibhpoqo",
-     "jersey": "11"
     },
     {
      "id": "no-00-0036973",
@@ -8948,7 +8955,7 @@
      "name": "Fred Warner",
      "pos": "LB",
      "role": "starter",
-     "rating": 71,
+     "rating": 70,
      "snapPct": 0.96,
      "note": "0.5 sacks · 7 PBU · 0 INT in 11 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zmse3qgt0x2mqiuiuiu7",
@@ -9566,7 +9573,7 @@
      "name": "Nate Landman",
      "pos": "LB",
      "role": "starter",
-     "rating": 79,
+     "rating": 78,
      "snapPct": 0.79,
      "note": "2.5 sacks · 8 PBU · 1 INT in 15 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w44rpubxjijvxv0pkfnh",
@@ -9611,7 +9618,7 @@
     "sea"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-   "record": "7-4"
+   "record": "7-5"
   },
   {
    "id": "ari",
@@ -9653,7 +9660,7 @@
     "rushEfficiency": 4.7,
     "explosiveness": 2.1,
     "qb": 5,
-    "pbwr": 0.568,
+    "pbwr": 0.566,
     "slotEfficiency": 4.6,
     "teSpeed": 9.3,
     "vsFront": {
@@ -9811,7 +9818,7 @@
      "role": "starter",
      "rating": 69,
      "snapPct": 0.95,
-     "pbwr": 0.818,
+     "pbwr": 0.816,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b9mitmbbavxycpafysqu",
      "jersey": "78"
     },
@@ -9822,7 +9829,7 @@
      "role": "starter",
      "rating": 69,
      "snapPct": 0.95,
-     "pbwr": 0.818,
+     "pbwr": 0.816,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ylkuycgg5mlekrd0e7uy",
      "jersey": "72"
     },
@@ -9879,7 +9886,7 @@
      "name": "Mack Wilson",
      "pos": "LB",
      "role": "starter",
-     "rating": 71,
+     "rating": 70,
      "snapPct": 0.99,
      "note": "0 sacks · 9 PBU · 2 INT in 11 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zjazfilpr7k2agiwqpxn",
