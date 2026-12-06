@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T00:11:04.034Z",
+ "generatedAt": "2026-12-06T07:43:02.575Z",
  "season": 2026,
  "week": 13,
  "phase": "regular",
@@ -510,17 +510,15 @@
      "jersey": "89"
     },
     {
-     "id": "mia-00-0036248",
-     "name": "Austin Jackson",
+     "id": "mia-00-0039174",
+     "name": "Chukwuebuka Godrick",
      "pos": "LT",
      "role": "starter",
      "rating": 74,
      "snapPct": 0.95,
      "pbwr": 0.861,
-     "reported": "out",
-     "reportNote": "Elbow · Out",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dlimugvujls7dkfcpop6",
-     "jersey": "73"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pf58f2w8uzgeyni1ob72",
+     "jersey": "79"
     },
     {
      "id": "mia-00-0036171",
@@ -744,17 +742,19 @@
      "jersey": "44"
     },
     {
-     "id": "ne-00-0033555",
-     "name": "Mack Hollins",
+     "id": "ne-00-0037816",
+     "name": "Romeo Doubs",
      "pos": "WR",
      "role": "starter",
-     "rating": 86,
-     "snapPct": 0.71,
-     "targetShare": 0.085,
-     "tprr": 0.126,
-     "note": "0.3 EPA/target on 50 tgt/season",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbz7whjzsittudcecezw",
-     "jersey": "13"
+     "rating": 89,
+     "snapPct": 0.58,
+     "targetShare": 0.058,
+     "tprr": 0.106,
+     "note": "0.35 EPA/target on 55 tgt/season",
+     "reported": "questionable",
+     "reportNote": "Shoulder · Questionable",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/d27wez0jqd5vfcrjizpb",
+     "jersey": "87"
     },
     {
      "id": "ne-00-0040131",
@@ -770,17 +770,17 @@
      "jersey": "18"
     },
     {
-     "id": "ne-00-0038621",
-     "name": "DeMario Douglas",
+     "id": "ne-00-0033555",
+     "name": "Mack Hollins",
      "pos": "WR",
      "role": "starter",
-     "rating": 90,
-     "snapPct": 0.58,
-     "targetShare": 0.126,
-     "tprr": 0.229,
-     "note": "0.4 EPA/target on 49 tgt/season",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/m3fpxawsccoqsajtqlec",
-     "jersey": "3"
+     "rating": 86,
+     "snapPct": 0.71,
+     "targetShare": 0.085,
+     "tprr": 0.126,
+     "note": "0.3 EPA/target on 50 tgt/season",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbz7whjzsittudcecezw",
+     "jersey": "13"
     },
     {
      "id": "ne-00-0040563",
@@ -2061,8 +2061,6 @@
      "targetShare": 0.146,
      "tprr": 0.182,
      "note": "0.16 EPA/target on 89 tgt/season",
-     "reported": "questionable",
-     "reportNote": "Concussion · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fxublmpnxx9uggsddwik",
      "jersey": "44"
     },
@@ -3705,15 +3703,14 @@
      "jersey": "90"
     },
     {
-     "id": "ten-00-0037585",
-     "name": "Timmy Horne",
+     "id": "ten-00-0040041",
+     "name": "Nazir Stackhouse",
      "pos": "DT",
      "role": "rotational",
      "rating": 60,
-     "snapPct": 0.4,
-     "prwr": 0.064,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oyicb9r9spccby8tpsxg",
-     "jersey": "94"
+     "snapPct": 0.26,
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lwcdmt51wouqwd0v7bjv",
+     "jersey": "93"
     },
     {
      "id": "ten-00-0041479",
@@ -5466,6 +5463,8 @@
      "targetShare": 0.026,
      "tprr": 0.188,
      "note": "0.28 EPA/target on 26 tgt/season",
+     "reported": "out",
+     "reportNote": "Toe · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tayjlp1hgmm6rewgl1k4",
      "jersey": "9"
     },
@@ -5492,6 +5491,8 @@
      "targetShare": 0.02,
      "tprr": 0.096,
      "note": "-0.27 EPA/target on 8 tgt/season",
+     "reported": "out",
+     "reportNote": "Ankle · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u2b8s2s0ix5hntyg3eog",
      "jersey": "18"
     },
@@ -5505,6 +5506,8 @@
      "targetShare": 0.05,
      "tprr": 0.097,
      "note": "0.11 EPA/target on 65 tgt/season",
+     "reported": "out",
+     "reportNote": "Knee · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xpykb0tbosfwsn6dqstb",
      "jersey": "87"
     },
@@ -6545,14 +6548,17 @@
      "jersey": "91"
     },
     {
-     "id": "det-00-0036643",
-     "name": "K.J. Britt",
+     "id": "det-00-0039018",
+     "name": "Jack Campbell",
      "pos": "LB",
      "role": "starter",
-     "rating": 60,
-     "snapPct": 0.24,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q3jwsdcnxx1sqbuetd26",
-     "jersey": "40"
+     "rating": 70,
+     "snapPct": 0.97,
+     "note": "5 sacks · 4 PBU · 0 INT in 11 g",
+     "reported": "out",
+     "reportNote": "Reserve list (IR)",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gxyqaufhu1wgnomrm8ic",
+     "jersey": "46"
     },
     {
      "id": "det-00-0038125",
@@ -9316,6 +9322,8 @@
      "rating": 71,
      "snapPct": 0.95,
      "pbwr": 0.837,
+     "reported": "out",
+     "reportNote": "Ankle · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uuarey3oymnwrxezyp4d",
      "jersey": "72"
     },
