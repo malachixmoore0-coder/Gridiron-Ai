@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T00:20:05.930Z",
+ "generatedAt": "2026-12-07T04:11:18.684Z",
  "season": 2026,
  "week": 13,
  "phase": "regular",
@@ -314,7 +314,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-   "record": "10-1"
+   "record": "10-2"
   },
   {
    "id": "mia",
@@ -943,7 +943,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-   "record": "6-5"
+   "record": "7-5"
   },
   {
    "id": "nyj",
@@ -2506,7 +2506,7 @@
     "bal"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-   "record": "7-4"
+   "record": "8-4"
   },
   {
    "id": "hou",
@@ -2824,7 +2824,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-   "record": "5-6"
+   "record": "5-7"
   },
   {
    "id": "ind",
@@ -7239,7 +7239,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-   "record": "8-3"
+   "record": "9-3"
   },
   {
    "id": "chi",
@@ -8190,7 +8190,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-   "record": "6-5"
+   "record": "6-6"
   },
   {
    "id": "no",

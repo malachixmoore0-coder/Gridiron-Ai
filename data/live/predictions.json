@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T00:20:05.930Z",
+ "generatedAt": "2026-12-07T04:11:18.684Z",
  "season": 2026,
  "model": {
   "weights": {
@@ -6646,9 +6646,21 @@
    "marketTotal": 44.5,
    "predictedAt": "2026-12-06T17:57:19.167Z",
    "updates": 21,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-06T16:25:00-05:00",
-   "result": null
+   "result": {
+    "homeScore": 26,
+    "awayScore": 24,
+    "winner": "home",
+    "suCorrect": false,
+    "atsPick": "home",
+    "ats": "win",
+    "ouPick": "over",
+    "ou": "win",
+    "spreadError": 7,
+    "totalError": -0.2,
+    "brier": 0.3869
+   }
   },
   {
    "id": "2026_13_CAR_MIN",
@@ -6669,9 +6681,21 @@
    "marketTotal": 44.5,
    "predictedAt": "2026-12-06T17:57:19.167Z",
    "updates": 21,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-06T16:25:00-05:00",
-   "result": null
+   "result": {
+    "homeScore": 30,
+    "awayScore": 17,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "away",
+    "ats": "loss",
+    "ouPick": "under",
+    "ou": "loss",
+    "spreadError": 12,
+    "totalError": 3.5,
+    "brier": 0.2247
+   }
   },
   {
    "id": "2026_13_HOU_PIT",
@@ -6692,9 +6716,21 @@
    "marketTotal": 36.5,
    "predictedAt": "2026-12-07T00:20:05.930Z",
    "updates": 22,
-   "status": "open",
-   "lockedAt": null,
-   "result": null
+   "status": "final",
+   "lockedAt": "2026-12-06T20:20:00-05:00",
+   "result": {
+    "homeScore": 13,
+    "awayScore": 10,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "home",
+    "ats": "win",
+    "ouPick": "over",
+    "ou": "loss",
+    "spreadError": -0.5,
+    "totalError": -20,
+    "brier": 0.1608
+   }
   },
   {
    "id": "2026_13_DAL_SEA",
