@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-07T13:40:51.022Z",
+ "generatedAt": "2026-12-08T04:27:22.255Z",
  "season": 2026,
- "week": 13,
+ "week": 14,
  "phase": "regular",
  "teams": [
   {
@@ -5642,7 +5642,7 @@
     "sf"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-   "record": "5-7"
+   "record": "5-8"
   },
   {
    "id": "nyg",
@@ -9433,7 +9433,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-   "record": "6-5"
+   "record": "7-5"
   },
   {
    "id": "lar",
