@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T05:56:21.367Z",
+ "generatedAt": "2026-12-11T23:39:51.236Z",
  "season": 2026,
  "week": 14,
  "phase": "regular",
@@ -202,7 +202,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 78,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.896,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hklbgvcfogrzwbbc6mki",
      "jersey": "73"
@@ -213,7 +213,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 78,
-     "snapPct": 0.95,
+     "snapPct": 0.99,
      "pbwr": 0.896,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yikput3uch5xye56uzsm",
      "jersey": "66"
@@ -508,15 +508,15 @@
      "jersey": "89"
     },
     {
-     "id": "mia-00-0036248",
-     "name": "Austin Jackson",
+     "id": "mia-00-0039899",
+     "name": "Patrick Paul",
      "pos": "LT",
      "role": "starter",
      "rating": 73,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.854,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dlimugvujls7dkfcpop6",
-     "jersey": "73"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/s8zq6662o8jyjqldghby",
+     "jersey": "52"
     },
     {
      "id": "mia-00-0036171",
@@ -524,7 +524,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 73,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.854,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tyrycew65usjz05doyaz",
      "jersey": "55"
@@ -697,7 +697,7 @@
      "pos": "QB",
      "role": "starter",
      "rating": 53,
-     "snapPct": 0.63,
+     "snapPct": 0.69,
      "note": "-0.13 EPA/dropback · -5.0 CPOE · 128 dropbacks",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kpw2uxlkjkqxd7ksychq",
      "jersey": "16"
@@ -718,9 +718,9 @@
      "pos": "RB",
      "role": "starter",
      "rating": 79,
-     "snapPct": 0.65,
+     "snapPct": 0.66,
      "targetShare": 0.098,
-     "tprr": 0.16,
+     "tprr": 0.157,
      "note": "4.3 YPC · 1.28 EPA/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/x9dlpy3i5fciajd4w9ij",
      "jersey": "38"
@@ -731,7 +731,7 @@
      "pos": "RB",
      "role": "rotational",
      "rating": 56,
-     "snapPct": 0.25,
+     "snapPct": 0.24,
      "targetShare": 0.006,
      "tprr": 0.04,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mbeg92ct8fvu93jq7mge",
@@ -743,9 +743,9 @@
      "pos": "WR",
      "role": "starter",
      "rating": 88,
-     "snapPct": 0.53,
+     "snapPct": 0.56,
      "targetShare": 0.067,
-     "tprr": 0.135,
+     "tprr": 0.128,
      "note": "0.32 EPA/target on 60 tgt/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/d27wez0jqd5vfcrjizpb",
      "jersey": "87"
@@ -769,9 +769,9 @@
      "pos": "WR",
      "role": "starter",
      "rating": 83,
-     "snapPct": 0.71,
+     "snapPct": 0.73,
      "targetShare": 0.1,
-     "tprr": 0.149,
+     "tprr": 0.145,
      "note": "0.24 EPA/target on 57 tgt/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbz7whjzsittudcecezw",
      "jersey": "13"
@@ -782,9 +782,9 @@
      "pos": "WR",
      "role": "rotational",
      "rating": 67,
-     "snapPct": 0.46,
+     "snapPct": 0.45,
      "targetShare": 0.055,
-     "tprr": 0.127,
+     "tprr": 0.13,
      "note": "0.29 EPA/target on 15 tgt/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zbnf3ujmwprzgjnwdtlo",
      "jersey": "86"
@@ -795,9 +795,9 @@
      "pos": "TE",
      "role": "starter",
      "rating": 94,
-     "snapPct": 0.64,
+     "snapPct": 0.65,
      "targetShare": 0.108,
-     "tprr": 0.179,
+     "tprr": 0.176,
      "note": "0.41 EPA/target on 70 tgt/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hfbzcsv4v7fdpohl42mk",
      "jersey": "85"
@@ -808,34 +808,34 @@
      "pos": "TE",
      "role": "rotational",
      "rating": 80,
-     "snapPct": 0.58,
+     "snapPct": 0.57,
      "targetShare": 0.067,
-     "tprr": 0.123,
+     "tprr": 0.125,
      "note": "0.25 EPA/target on 33 tgt/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/flj53cmijulfjxegejyc",
      "jersey": "82"
     },
     {
-     "id": "ne-00-0031330",
-     "name": "Morgan Moses",
+     "id": "ne-00-0040699",
+     "name": "Will Campbell",
      "pos": "LT",
      "role": "starter",
      "rating": 73,
-     "snapPct": 0.95,
+     "snapPct": 0.92,
      "pbwr": 0.854,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lsdwidoumfjykhoi63es",
-     "jersey": "76"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iwhxbgyjofmceiu0sess",
+     "jersey": "66"
     },
     {
-     "id": "ne-00-0034417",
-     "name": "Matt Pryor",
+     "id": "ne-00-0040147",
+     "name": "Jared Wilson",
      "pos": "OL",
      "role": "starter",
      "rating": 73,
-     "snapPct": 0.95,
+     "snapPct": 0.98,
      "pbwr": 0.854,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vtt6isfbfk59jtxbma2l",
-     "jersey": "65"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/olmh2nfn7nywivrlxzbg",
+     "jersey": "55"
     },
     {
      "id": "ne-00-0040574",
@@ -843,7 +843,7 @@
      "pos": "EDGE",
      "role": "starter",
      "rating": 88,
-     "snapPct": 0.73,
+     "snapPct": 0.74,
      "prwr": 0.073,
      "note": "0.89 sacks/g · 18 QB hits in 14 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/icxlmxdodansgs4udp27",
@@ -855,7 +855,7 @@
      "pos": "EDGE",
      "role": "rotational",
      "rating": 89,
-     "snapPct": 0.61,
+     "snapPct": 0.62,
      "prwr": 0.099,
      "note": "0.59 sacks/g · 33 QB hits in 16 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/srvoexno6ilcwzm11vgv",
@@ -879,7 +879,7 @@
      "pos": "DT",
      "role": "rotational",
      "rating": 75,
-     "snapPct": 0.45,
+     "snapPct": 0.44,
      "prwr": 0.082,
      "note": "0.41 sacks/g · 20 QB hits in 16 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/r2qnczxwkpqhk8is5jkv",
@@ -902,7 +902,7 @@
      "pos": "CB",
      "role": "starter",
      "rating": 68,
-     "snapPct": 0.95,
+     "snapPct": 0.96,
      "note": "19 PBU · 2 INT in 15 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iua1eh08ixdlgp2qisst",
      "jersey": "0"
@@ -1131,7 +1131,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 68,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.812,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/clf1wkkpzzsrnffv8wew",
      "jersey": "74"
@@ -1142,7 +1142,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 68,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.812,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/m4gfciqzvkhcmgcw299x",
      "jersey": "71"
@@ -1318,7 +1318,7 @@
      "rating": 73,
      "snapPct": 0.96,
      "note": "-0.02 EPA/dropback · 0.5 CPOE · 968 dropbacks",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qjswiunczrn5xmdiqhlz",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hcfyuh47s3um8k7gwq7z",
      "jersey": "11"
     },
     {
@@ -1440,7 +1440,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 70,
-     "snapPct": 0.95,
+     "snapPct": 0.96,
      "pbwr": 0.825,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/j91t0jvkrdhfmeoeeryr",
      "jersey": "79"
@@ -1451,7 +1451,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 70,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.825,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/avxt0i2490vqynqfd2qp",
      "jersey": "74"
@@ -1545,7 +1545,7 @@
      "rating": 89,
      "snapPct": 0.03,
      "note": "33/36 FG",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qso3kozia1inkthctwpc",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zchvlpng7x36vn4ehncw",
      "jersey": "35"
     }
    ],
@@ -1754,7 +1754,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 70,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.825,
      "headshotUrl": "https://static.www.nfl.com/image/private/f_auto,q_auto/league/icuytojhzdm0dqxoebo4",
      "jersey": "75"
@@ -1765,7 +1765,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 70,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.825,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jhxynr5fgpdtmkygyp4z",
      "jersey": "64"
@@ -2017,7 +2017,7 @@
      "targetShare": 0.13,
      "tprr": 0.16,
      "note": "0.14 EPA/target on 65 tgt/season",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/loaz6dx5hkl1r5nxi4sg",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gewglvesah4ng9bznotk",
      "jersey": "12"
     },
     {
@@ -2059,15 +2059,15 @@
      "jersey": "86"
     },
     {
-     "id": "cle-00-0035234",
-     "name": "Tytus Howard",
+     "id": "cle-00-0041049",
+     "name": "Austin Barber",
      "pos": "LT",
      "role": "starter",
      "rating": 65,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.784,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uqnplzhaeivbk5ycnx4l",
-     "jersey": "71"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rb5oxduysq2e7efhhbmn",
+     "jersey": "58"
     },
     {
      "id": "cle-00-0035526",
@@ -2075,7 +2075,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 65,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.784,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pbdmozb7amdd9ndvhhuj",
      "jersey": "74"
@@ -2369,21 +2369,21 @@
      "pos": "LT",
      "role": "starter",
      "rating": 76,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.884,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zdtvqdenhcfetm9tpmwh",
      "jersey": "76"
     },
     {
-     "id": "pit-00-0038645",
-     "name": "Spencer Anderson",
+     "id": "pit-00-0039896",
+     "name": "Zach Frazier",
      "pos": "OL",
      "role": "starter",
      "rating": 76,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.884,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gtpey4tnh0dkqjlux3gz",
-     "jersey": "74"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fsycb8xgssegoyy1rrrv",
+     "jersey": "54"
     },
     {
      "id": "pit-00-0033886",
@@ -2621,7 +2621,7 @@
      "snapPct": 0.03,
      "targetShare": 0.002,
      "tprr": 0.07,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n6b1tsy32fswbd0xgsim",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u7sld8wi9r3sllo3b5yk",
      "jersey": "88"
     },
     {
@@ -2676,15 +2676,15 @@
      "jersey": "83"
     },
     {
-     "id": "hou-00-0032071",
-     "name": "Trent Brown",
+     "id": "hou-00-0040745",
+     "name": "Aireontae Ersery",
      "pos": "LT",
      "role": "starter",
      "rating": 78,
-     "snapPct": 0.95,
+     "snapPct": 0.98,
      "pbwr": 0.895,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oeoenirusmk4hfbwdgvc",
-     "jersey": "77"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ww6vasew8bjgvcnxe2zp",
+     "jersey": "79"
     },
     {
      "id": "hou-00-0034495",
@@ -2692,7 +2692,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 78,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.895,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/c8cjwcedeyxnkv86rwo9",
      "jersey": "63"
@@ -2989,7 +2989,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 71,
-     "snapPct": 0.95,
+     "snapPct": 0.9,
      "pbwr": 0.835,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/auuzpzpq8mntuezs0lte",
      "jersey": "79"
@@ -3000,7 +3000,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 71,
-     "snapPct": 0.95,
+     "snapPct": 0.99,
      "pbwr": 0.835,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/re7h2acu4gbzqpsrzbss",
      "jersey": "71"
@@ -3300,21 +3300,21 @@
      "pos": "LT",
      "role": "starter",
      "rating": 75,
-     "snapPct": 0.95,
+     "snapPct": 0.92,
      "pbwr": 0.869,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oe5pfxi1iqbeskvwciii",
      "jersey": "70"
     },
     {
-     "id": "jax-00-0036327",
-     "name": "Ezra Cleveland",
+     "id": "jax-00-0041050",
+     "name": "Emmanuel Pregnon",
      "pos": "OL",
      "role": "starter",
      "rating": 75,
-     "snapPct": 0.95,
+     "snapPct": 0.99,
      "pbwr": 0.869,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/klbtf9vddho85uv3azli",
-     "jersey": "76"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ujjke8d6jxr3wrwsslqh",
+     "jersey": "75"
     },
     {
      "id": "jax-00-0035642",
@@ -3611,7 +3611,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 74,
-     "snapPct": 0.95,
+     "snapPct": 0.96,
      "pbwr": 0.865,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/boxltktohmx9eqfrjr9c",
      "jersey": "75"
@@ -3622,7 +3622,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 74,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.865,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/y87fcdsadseims2b8acl",
      "jersey": "51"
@@ -3916,15 +3916,15 @@
      "jersey": "83"
     },
     {
-     "id": "kc-00-0036557",
-     "name": "Jaylon Moore",
+     "id": "kc-00-0041019",
+     "name": "Kahlil Benson",
      "pos": "LT",
      "role": "starter",
      "rating": 71,
-     "snapPct": 0.95,
+     "snapPct": 0.99,
      "pbwr": 0.839,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cpsudx7fxgxdjmtfvahj",
-     "jersey": "77"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mglqsgzaszlg8qbiuagw",
+     "jersey": "70"
     },
     {
      "id": "kc-00-0036623",
@@ -3932,7 +3932,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 71,
-     "snapPct": 0.95,
+     "snapPct": 0.99,
      "pbwr": 0.839,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/avv8nnqnrgv3os85v9zm",
      "jersey": "52"
@@ -4019,15 +4019,14 @@
      "jersey": "27"
     },
     {
-     "id": "kc-00-0033303",
-     "name": "Harrison Butker",
+     "id": "kc-00-0029597",
+     "name": "Justin Tucker",
      "pos": "K",
      "role": "starter",
-     "rating": 49,
-     "snapPct": 0.03,
-     "note": "48/61 FG",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yphf8avl8ji0ncdohabz",
-     "jersey": "7"
+     "rating": 60,
+     "snapPct": 1,
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/thawkkxcbyuddwuidgb0",
+     "jersey": "25"
     }
    ],
    "rivals": [
@@ -4227,26 +4226,26 @@
      "jersey": "88"
     },
     {
-     "id": "lac-00-0035688",
-     "name": "Trey Pipkins",
+     "id": "lac-00-0039897",
+     "name": "Joe Alt",
      "pos": "LT",
      "role": "starter",
      "rating": 66,
-     "snapPct": 0.95,
+     "snapPct": 0.93,
      "pbwr": 0.792,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nhze2mywnxrcmwyck0x4",
-     "jersey": "79"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hul7ydlbropij2fjhvvy",
+     "jersey": "76"
     },
     {
-     "id": "lac-00-0036736",
-     "name": "Kayode Awosika",
+     "id": "lac-00-0041392",
+     "name": "Jake Slaughter",
      "pos": "OL",
      "role": "starter",
      "rating": 66,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.792,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gk8c2nrg4czmvjy2by3a",
-     "jersey": "74"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/m3tbps2o5cuy8ueeygjy",
+     "jersey": "66"
     },
     {
      "id": "lac-00-0039111",
@@ -4541,7 +4540,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 83,
-     "snapPct": 0.95,
+     "snapPct": 0.99,
      "pbwr": 0.942,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xhxwjnd0emn65lfom6z7",
      "jersey": "72"
@@ -4552,7 +4551,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 83,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.942,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fddsmma8dpk7kqufb6f1",
      "jersey": "69"
@@ -4846,7 +4845,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 66,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.797,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jaq8p0tiipizksjbt3aa",
      "jersey": "74"
@@ -4857,7 +4856,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 66,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.797,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wtff3ynyk6usevyirayk",
      "jersey": "70"
@@ -4900,7 +4899,7 @@
     },
     {
      "id": "lv-00-0034275",
-     "name": "Foley Fatukasi",
+     "name": "Folorunso Fatukasi",
      "pos": "DT",
      "role": "rotational",
      "rating": 69,
@@ -5155,7 +5154,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 75,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.868,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/al7gzhilxxfwtflukyei",
      "jersey": "68"
@@ -5166,7 +5165,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 75,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.868,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zkgccdubnxvforo1xaqt",
      "jersey": "69"
@@ -5468,7 +5467,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 76,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.876,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ezmoh6joqsserp3ogcqc",
      "jersey": "78"
@@ -5479,7 +5478,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 76,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.876,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gdosyozck6qewvzmpag2",
      "jersey": "73"
@@ -5747,7 +5746,7 @@
      "targetShare": 0.088,
      "tprr": 0.164,
      "note": "0.05 EPA/target on 57 tgt/season",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eaejonwaflt9drrs9ika",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kia454gkscmvdtkvz0mx",
      "jersey": "17"
     },
     {
@@ -5792,7 +5791,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 68,
-     "snapPct": 0.95,
+     "snapPct": 0.97,
      "pbwr": 0.809,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yvwuonp6lhw7ougn7q16",
      "jersey": "78"
@@ -6092,21 +6091,21 @@
      "pos": "LT",
      "role": "starter",
      "rating": 74,
-     "snapPct": 0.95,
+     "snapPct": 0.99,
      "pbwr": 0.862,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/knxy90rm9gohdrwufodf",
      "jersey": "74"
     },
     {
-     "id": "was-00-0033082",
-     "name": "Lucas Patrick",
+     "id": "was-00-0036618",
+     "name": "Sam Cosmi",
      "pos": "OL",
      "role": "starter",
      "rating": 74,
-     "snapPct": 0.95,
+     "snapPct": 0.99,
      "pbwr": 0.862,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gntnuixjpk3nsnpmp5gz",
-     "jersey": "63"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hje3hb60snyi7oworbbi",
+     "jersey": "76"
     },
     {
      "id": "was-00-0036940",
@@ -6342,7 +6341,7 @@
      "snapPct": 0.03,
      "targetShare": 0.002,
      "tprr": 0.077,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jx4io3owliw3l5xve6ta",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bwjpmojyh2t7lhjpl3uw",
      "jersey": "86"
     },
     {
@@ -6398,26 +6397,26 @@
      "jersey": "89"
     },
     {
-     "id": "det-00-0036905",
-     "name": "Larry Borom",
+     "id": "det-00-0041439",
+     "name": "Blake Miller",
      "pos": "LT",
      "role": "starter",
      "rating": 69,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.821,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xc2m1opfa6lte7bg0ir6",
-     "jersey": "79"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/l4asr5sgiqltqyw0fvf2",
+     "jersey": "76"
     },
     {
-     "id": "det-00-0038936",
-     "name": "Juice Scruggs",
+     "id": "det-00-0040728",
+     "name": "Tate Ratledge",
      "pos": "OL",
      "role": "starter",
      "rating": 69,
-     "snapPct": 0.95,
+     "snapPct": 0.97,
      "pbwr": 0.821,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ni0rm2lbpplykzufmm5q",
-     "jersey": "70"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oqps48sgef7jgn67tvzf",
+     "jersey": "69"
     },
     {
      "id": "det-00-0036964",
@@ -6468,17 +6467,15 @@
      "jersey": "91"
     },
     {
-     "id": "det-00-0039018",
-     "name": "Jack Campbell",
+     "id": "det-00-0029255",
+     "name": "Bobby Wagner",
      "pos": "LB",
      "role": "starter",
-     "rating": 72,
-     "snapPct": 0.97,
-     "note": "5 sacks · 4 PBU · 0 INT in 11 g",
-     "reported": "out",
-     "reportNote": "Reserve list (IR)",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gxyqaufhu1wgnomrm8ic",
-     "jersey": "46"
+     "rating": 81,
+     "snapPct": 0.99,
+     "note": "4.5 sacks · 4 PBU · 2 INT in 9 g",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/msulezmb9dk3klpgymoj",
+     "jersey": "52"
     },
     {
      "id": "det-00-0038125",
@@ -6492,15 +6489,15 @@
      "jersey": "21"
     },
     {
-     "id": "det-00-0033294",
-     "name": "Chuck Clark",
+     "id": "det-00-0039141",
+     "name": "Brian Branch",
      "pos": "S",
      "role": "starter",
-     "rating": 59,
-     "snapPct": 0.89,
-     "note": "7 PBU · 2 INT in 11 g",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zysqspeckaavbcyduzmz",
-     "jersey": "36"
+     "rating": 79,
+     "snapPct": 0.86,
+     "note": "14 PBU · 1 INT in 10 g",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zcri8hzscyasi2nhjdlk",
+     "jersey": "32"
     },
     {
      "id": "det-00-0039172",
@@ -6718,7 +6715,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 71,
-     "snapPct": 0.95,
+     "snapPct": 0.92,
      "pbwr": 0.84,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pk9a1riaxi1hhtjq3ma3",
      "jersey": "71"
@@ -6729,7 +6726,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 71,
-     "snapPct": 0.95,
+     "snapPct": 0.99,
      "pbwr": 0.84,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nnnc0zt9t2g7n5lfqitk",
      "jersey": "72"
@@ -6929,9 +6926,9 @@
      "pos": "RB",
      "role": "starter",
      "rating": 56,
-     "snapPct": 0.47,
+     "snapPct": 0.46,
      "targetShare": 0.022,
-     "tprr": 0.051,
+     "tprr": 0.052,
      "note": "4.4 YPC · -8.33 EPA/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xe3i1lsb3rsioqy61krt",
      "jersey": "27"
@@ -6982,9 +6979,9 @@
      "pos": "WR",
      "role": "starter",
      "rating": 64,
-     "snapPct": 0.85,
+     "snapPct": 0.84,
      "targetShare": 0.095,
-     "tprr": 0.12,
+     "tprr": 0.122,
      "note": "0.07 EPA/target on 63 tgt/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ty8e8iasniuuhto6qfdx",
      "jersey": "3"
@@ -6995,9 +6992,9 @@
      "pos": "WR",
      "role": "rotational",
      "rating": 46,
-     "snapPct": 0.38,
+     "snapPct": 0.37,
      "targetShare": 0.057,
-     "tprr": 0.16,
+     "tprr": 0.165,
      "note": "-0.22 EPA/target on 16 tgt/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gylfmv9ivsu0rsc1g5uo",
      "jersey": "13"
@@ -7008,9 +7005,9 @@
      "pos": "TE",
      "role": "starter",
      "rating": 87,
-     "snapPct": 0.67,
+     "snapPct": 0.68,
      "targetShare": 0.14,
-     "tprr": 0.224,
+     "tprr": 0.221,
      "note": "0.27 EPA/target on 68 tgt/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rs8o65x0u0n9xzde0fd6",
      "jersey": "87"
@@ -7021,7 +7018,7 @@
      "pos": "TE",
      "role": "rotational",
      "rating": 56,
-     "snapPct": 0.46,
+     "snapPct": 0.47,
      "targetShare": 0.016,
      "tprr": 0.04,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v03auprkmgp733ks9un4",
@@ -7033,7 +7030,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 68,
-     "snapPct": 0.95,
+     "snapPct": 0.99,
      "pbwr": 0.81,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ouq6nfernugv9rsvcvwm",
      "jersey": "75"
@@ -7044,7 +7041,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 68,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.81,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/odagwbftgcrgwjdful8y",
      "jersey": "64"
@@ -7067,7 +7064,7 @@
      "pos": "EDGE",
      "role": "rotational",
      "rating": 65,
-     "snapPct": 0.82,
+     "snapPct": 0.83,
      "prwr": 0.076,
      "note": "0.55 sacks/g · 20 QB hits in 20 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iuk83v6lpcijx2foknaw",
@@ -7079,7 +7076,7 @@
      "pos": "DT",
      "role": "starter",
      "rating": 88,
-     "snapPct": 0.6,
+     "snapPct": 0.62,
      "prwr": 0.068,
      "note": "0.63 sacks/g · 12 QB hits in 8 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/omsedg4telmr0fvhhegj",
@@ -7091,7 +7088,7 @@
      "pos": "DT",
      "role": "rotational",
      "rating": 76,
-     "snapPct": 0.23,
+     "snapPct": 0.22,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wyu25kuhccxyrvmzlur5",
      "jersey": "95"
     },
@@ -7101,7 +7098,7 @@
      "pos": "LB",
      "role": "starter",
      "rating": 85,
-     "snapPct": 0.95,
+     "snapPct": 0.92,
      "note": "7.5 sacks · 11 PBU · 0 INT in 14 g",
      "reported": "questionable",
      "reportNote": "Back · Questionable",
@@ -7114,7 +7111,7 @@
      "pos": "CB",
      "role": "starter",
      "rating": 94,
-     "snapPct": 0.89,
+     "snapPct": 0.9,
      "note": "20 PBU · 7 INT in 15 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/secfzfwznyhcgiow4rvq",
      "jersey": "7"
@@ -7344,7 +7341,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 79,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.909,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bdqemwus6h5ztqefbuve",
      "jersey": "58"
@@ -7355,7 +7352,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 79,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.909,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fstgjypwv8bcpfaae5mi",
      "jersey": "62"
@@ -7656,21 +7653,21 @@
      "pos": "LT",
      "role": "starter",
      "rating": 82,
-     "snapPct": 0.95,
+     "snapPct": 0.93,
      "pbwr": 0.934,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cwgpafrmgfydri6xmwxt",
      "jersey": "70"
     },
     {
-     "id": "atl-00-0033793",
-     "name": "Corey Levin",
+     "id": "atl-00-0035630",
+     "name": "Chris Lindstrom",
      "pos": "OL",
      "role": "starter",
      "rating": 82,
-     "snapPct": 0.95,
+     "snapPct": 0.98,
      "pbwr": 0.934,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gvjlnj9mvahmp42qphmw",
-     "jersey": "62"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/astznme04kczpjjb02of",
+     "jersey": "63"
     },
     {
      "id": "atl-00-0037815",
@@ -7969,7 +7966,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 71,
-     "snapPct": 0.95,
+     "snapPct": 0.99,
      "pbwr": 0.84,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w2jnttphyffiuxov70o3",
      "jersey": "63"
@@ -7980,7 +7977,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 71,
-     "snapPct": 0.95,
+     "snapPct": 0.94,
      "pbwr": 0.84,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gx5fgyuvhn06yvcg343w",
      "jersey": "68"
@@ -8279,7 +8276,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 75,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.875,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fg3yo80wen43bkpe8nvj",
      "jersey": "75"
@@ -8290,7 +8287,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 75,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.875,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ls5polgsz1ydcwjlf0ps",
      "jersey": "76"
@@ -8586,7 +8583,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 78,
-     "snapPct": 0.95,
+     "snapPct": 0.99,
      "pbwr": 0.895,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/j1gwbrodzkkdaqlpyqml",
      "jersey": "78"
@@ -8597,7 +8594,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 78,
-     "snapPct": 0.95,
+     "snapPct": 0.99,
      "pbwr": 0.895,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nkygbtdxvxhluyjumvxu",
      "jersey": "68"
@@ -8834,7 +8831,7 @@
      "targetShare": 0.083,
      "tprr": 0.148,
      "note": "0.22 EPA/target on 68 tgt/season",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ntgyhqg6hq7fanhhsqiw",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bx7cvgnszdejmr2durbb",
      "jersey": "19"
     },
     {
@@ -8894,7 +8891,7 @@
      "pos": "LT",
      "role": "starter",
      "rating": 78,
-     "snapPct": 0.95,
+     "snapPct": 0.94,
      "pbwr": 0.898,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/esqu9k1my3po3yxxkcjs",
      "jersey": "71"
@@ -8905,7 +8902,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 78,
-     "snapPct": 0.95,
+     "snapPct": 0.98,
      "pbwr": 0.898,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kmzgxqcnngnaoichwdm7",
      "jersey": "64"
@@ -8943,7 +8940,7 @@
      "snapPct": 0.76,
      "prwr": 0.11,
      "note": "0.60 sacks/g · 29 QB hits in 10 g",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sracvriikwkhdfa47cdn",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/egbaul34qzwkxmnn4e2b",
      "jersey": "99"
     },
     {
@@ -9200,15 +9197,15 @@
      "jersey": "89"
     },
     {
-     "id": "sea-00-0037812",
-     "name": "Abraham Lucas",
+     "id": "sea-00-0037821",
+     "name": "Charles Cross",
      "pos": "LT",
      "role": "starter",
      "rating": 71,
-     "snapPct": 0.95,
+     "snapPct": 0.98,
      "pbwr": 0.835,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uuarey3oymnwrxezyp4d",
-     "jersey": "72"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bfihltadsoacis5cqin8",
+     "jersey": "67"
     },
     {
      "id": "sea-00-0034342",
@@ -9216,9 +9213,9 @@
      "pos": "OL",
      "role": "starter",
      "rating": 71,
-     "snapPct": 0.95,
+     "snapPct": 0.99,
      "pbwr": 0.835,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oaoklavcn1ucrjt0yrth",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oluliz9j9jew3pgdip2f",
      "jersey": "53"
     },
     {
@@ -9512,21 +9509,21 @@
      "pos": "LT",
      "role": "starter",
      "rating": 75,
-     "snapPct": 0.95,
+     "snapPct": 0.99,
      "pbwr": 0.875,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/p7eblgie3na4hjdl6pzb",
      "jersey": "77"
     },
     {
-     "id": "lar-00-0034114",
-     "name": "Coleman Shelton",
+     "id": "lar-00-0036339",
+     "name": "Kevin Dotson",
      "pos": "OL",
      "role": "starter",
      "rating": 75,
-     "snapPct": 0.95,
+     "snapPct": 0.99,
      "pbwr": 0.875,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/aewvme2mltyuwnbdodlc",
-     "jersey": "65"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bpsw4ieqbgop8jnqalw9",
+     "jersey": "69"
     },
     {
      "id": "lar-00-0039137",
@@ -9821,15 +9818,15 @@
      "jersey": "84"
     },
     {
-     "id": "ari-00-0040382",
-     "name": "Josh Fryar",
+     "id": "ari-00-0041113",
+     "name": "Jayden Williams",
      "pos": "LT",
      "role": "starter",
      "rating": 68,
-     "snapPct": 0.95,
+     "snapPct": 0.62,
      "pbwr": 0.81,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b9mitmbbavxycpafysqu",
-     "jersey": "78"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/y6ju7uixfyiuetnzraux",
+     "jersey": "66"
     },
     {
      "id": "ari-00-0035258",
@@ -9837,7 +9834,7 @@
      "pos": "OL",
      "role": "starter",
      "rating": 68,
-     "snapPct": 0.95,
+     "snapPct": 1,
      "pbwr": 0.81,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ylkuycgg5mlekrd0e7uy",
      "jersey": "72"
