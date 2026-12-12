@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T23:39:51.236Z",
+ "generatedAt": "2026-12-12T14:53:28.132Z",
  "season": 2026,
  "week": 14,
  "phase": "regular",
@@ -227,6 +227,8 @@
      "snapPct": 0.71,
      "prwr": 0.105,
      "note": "0.83 sacks/g · 57 QB hits in 23 g",
+     "reported": "out",
+     "reportNote": "Knee · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cyhqf4lgtizbm9j7lged",
      "jersey": "15"
     },
@@ -413,6 +415,8 @@
      "targetShare": 0.061,
      "tprr": 0.108,
      "note": "3.9 YPC · -8.67 EPA/season",
+     "reported": "out",
+     "reportNote": "Ankle · Doubtful",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bv33rgypaauv7sealwkr",
      "jersey": "0"
     },
@@ -655,7 +659,7 @@
     "redZoneTd": 0.595,
     "redZoneAggression": 5.4,
     "halftimeAdjust": 5,
-    "playActionRate": 0.213,
+    "playActionRate": 0.208,
     "passRate": 0.551,
     "pace": 62.2
    },
@@ -687,7 +691,7 @@
     "nickelCorner": 4.9,
     "lbCoverage": 7.8,
     "secondaryAdjust": 5.2,
-    "blitzRate": 0.322,
+    "blitzRate": 0.328,
     "takeaways": 5.9
    },
    "players": [
@@ -1203,6 +1207,8 @@
      "rating": 68,
      "snapPct": 0.95,
      "note": "2 sacks · 13 PBU · 0 INT in 15 g",
+     "reported": "questionable",
+     "reportNote": "Toe · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/swkzk7agmeicvcws3wk0",
      "jersey": "44"
     },
@@ -1406,6 +1412,8 @@
      "targetShare": 0.1,
      "tprr": 0.145,
      "note": "0.18 EPA/target on 41 tgt/season",
+     "reported": "out",
+     "reportNote": "Illness · Doubtful",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gtktmsfcxc1eijwpwzyq",
      "jersey": "7"
     },
@@ -1465,6 +1473,8 @@
      "snapPct": 0.63,
      "prwr": 0.103,
      "note": "0.70 sacks/g · 18 QB hits in 10 g",
+     "reported": "out",
+     "reportNote": "Elbow · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ck1pofe4hwbbowzhb8uh",
      "jersey": "91"
     },
@@ -1965,6 +1975,8 @@
      "targetShare": 0.068,
      "tprr": 0.136,
      "note": "3.5 YPC · -18.68 EPA/season",
+     "reported": "out",
+     "reportNote": "Concussion · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ojtce2im0wp2ltyel0vc",
      "jersey": "10"
     },
@@ -2647,6 +2659,8 @@
      "targetShare": 0.057,
      "tprr": 0.149,
      "note": "0.3 EPA/target on 29 tgt/season",
+     "reported": "questionable",
+     "reportNote": "Shoulder · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nwfuoyhr6o2urgwox2nb",
      "jersey": "1"
     },
@@ -2683,6 +2697,8 @@
      "rating": 78,
      "snapPct": 0.98,
      "pbwr": 0.895,
+     "reported": "out",
+     "reportNote": "Groin · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ww6vasew8bjgvcnxe2zp",
      "jersey": "79"
     },
@@ -2753,6 +2769,8 @@
      "rating": 94,
      "snapPct": 0.62,
      "note": "1 sacks · 4 PBU · 1 INT in 3 g",
+     "reported": "out",
+     "reportNote": "Back · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/blagglfal0ujob4us9xc",
      "jersey": "35"
     },
@@ -2904,6 +2922,8 @@
      "targetShare": 0.016,
      "tprr": 0.075,
      "note": "5.0 YPC · 1.24 EPA/season",
+     "reported": "questionable",
+     "reportNote": "Hamstring · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/f4h7kmayu7kqncha3f6v",
      "jersey": "20"
     },
@@ -2980,6 +3000,8 @@
      "snapPct": 0.34,
      "targetShare": 0.02,
      "tprr": 0.062,
+     "reported": "out",
+     "reportNote": "Hamstring · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eti1fo2pwyhiihzpxiqo",
      "jersey": "86"
     },
@@ -3026,6 +3048,8 @@
      "snapPct": 0.57,
      "prwr": 0.098,
      "note": "0.45 sacks/g · 16 QB hits in 11 g",
+     "reported": "out",
+     "reportNote": "Ankle · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bfgh79r4mmjkiw91ptiq",
      "jersey": "98"
     },
@@ -3613,6 +3637,8 @@
      "rating": 74,
      "snapPct": 0.96,
      "pbwr": 0.865,
+     "reported": "out",
+     "reportNote": "Biceps · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/boxltktohmx9eqfrjr9c",
      "jersey": "75"
     },
@@ -4303,6 +4329,8 @@
      "rating": 81,
      "snapPct": 0.87,
      "note": "4 sacks · 8 PBU · 3 INT in 13 g",
+     "reported": "out",
+     "reportNote": "Knee · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jl1rn08ci17wub2xok8a",
      "jersey": "0"
     },
@@ -4823,6 +4851,8 @@
      "targetShare": 0.15,
      "tprr": 0.207,
      "note": "0.34 EPA/target on 80 tgt/season",
+     "reported": "questionable",
+     "reportNote": "Ankle · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/waorceny0ggpaeckaol8",
      "jersey": "89"
     },
@@ -5133,6 +5163,8 @@
      "targetShare": 0.093,
      "tprr": 0.144,
      "note": "0.33 EPA/target on 63 tgt/season",
+     "reported": "out",
+     "reportNote": "Shoulder · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bafepstxu7vvxb9v5vua",
      "jersey": "88"
     },
@@ -6030,6 +6062,8 @@
      "targetShare": 0.004,
      "tprr": 0.048,
      "note": "0.51 EPA/target on 9 tgt/season",
+     "reported": "out",
+     "reportNote": "Neck · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xtxiwlkniuldrqg65n3q",
      "jersey": "15"
     },
@@ -6043,6 +6077,8 @@
      "targetShare": 0.114,
      "tprr": 0.18,
      "note": "0.3 EPA/target on 56 tgt/season",
+     "reported": "out",
+     "reportNote": "Knee · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/noywrsgaqoqlv64c12yw",
      "jersey": "14"
     },
@@ -6128,6 +6164,8 @@
      "snapPct": 0.58,
      "prwr": 0.084,
      "note": "0.28 sacks/g · 24 QB hits in 18 g",
+     "reported": "out",
+     "reportNote": "Calf · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/epsvk3cdkn7m24ak0wsy",
      "jersey": "90"
     },
@@ -6303,6 +6341,8 @@
      "targetShare": 0.151,
      "tprr": 0.209,
      "note": "5.1 YPC · 28 EPA/season",
+     "reported": "questionable",
+     "reportNote": "Ankle · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
      "jersey": "0"
     },
@@ -6616,6 +6656,8 @@
      "targetShare": 0.035,
      "tprr": 0.072,
      "note": "3.7 YPC · -1.6 EPA/season",
+     "reported": "questionable",
+     "reportNote": "Finger · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uceokxeo0uqrqms3e3vl",
      "jersey": "8"
     },
@@ -6655,6 +6697,8 @@
      "targetShare": 0.031,
      "tprr": 0.162,
      "note": "0.06 EPA/target on 11 tgt/season",
+     "reported": "out",
+     "reportNote": "Rib · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/id9k0aylvgyq8lulabe3",
      "jersey": "23"
     },
@@ -6862,7 +6906,7 @@
     "redZoneTd": 0.508,
     "redZoneAggression": 4.8,
     "halftimeAdjust": 5.8,
-    "playActionRate": 0.301,
+    "playActionRate": 0.306,
     "passRate": 0.535,
     "pace": 60.7
    },
@@ -6894,7 +6938,7 @@
     "nickelCorner": 5.7,
     "lbCoverage": 7.7,
     "secondaryAdjust": 5.7,
-    "blitzRate": 0.624,
+    "blitzRate": 0.604,
     "takeaways": 7.6
    },
    "players": [
@@ -7241,6 +7285,8 @@
      "targetShare": 0.081,
      "tprr": 0.143,
      "note": "4.4 YPC · 7.49 EPA/season",
+     "reported": "questionable",
+     "reportNote": "Knee · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/owpmwzoilitcodc6cmxo",
      "jersey": "4"
     },
@@ -7319,6 +7365,8 @@
      "targetShare": 0.124,
      "tprr": 0.164,
      "note": "0.27 EPA/target on 72 tgt/season",
+     "reported": "out",
+     "reportNote": "Knee · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tdeidev1typrqjijtb3a",
      "jersey": "84"
     },
@@ -7631,6 +7679,8 @@
      "targetShare": 0.123,
      "tprr": 0.205,
      "note": "0.07 EPA/target on 86 tgt/season",
+     "reported": "questionable",
+     "reportNote": "Foot · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xczipzxvytnmvgznhhb4",
      "jersey": "8"
     },
@@ -7702,6 +7752,8 @@
      "snapPct": 0.57,
      "prwr": 0.092,
      "note": "0.64 sacks/g · 18 QB hits in 14 g",
+     "reported": "questionable",
+     "reportNote": "Knee · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/btoicy0v0yxovpyzwdae",
      "jersey": "95"
     },
@@ -7957,6 +8009,8 @@
      "targetShare": 0.095,
      "tprr": 0.196,
      "note": "0.47 EPA/target on 42 tgt/season",
+     "reported": "questionable",
+     "reportNote": "Knee · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t0advoaoix6fvhu6zs5e",
      "jersey": "88"
     },
@@ -8003,6 +8057,8 @@
      "snapPct": 0.67,
      "prwr": 0.098,
      "note": "0.50 sacks/g · 7 QB hits in 6 g",
+     "reported": "out",
+     "reportNote": "Ankle · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yj0r18rgx7oishozdalv",
      "jersey": "91"
     },
@@ -8153,6 +8209,8 @@
      "rating": 74,
      "snapPct": 0.99,
      "note": "-0.02 EPA/dropback · 0.5 CPOE · 810 dropbacks",
+     "reported": "out",
+     "reportNote": "Shoulder · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vu51ogqu4i3abbwpj2fl",
      "jersey": "6"
     },
@@ -8215,6 +8273,8 @@
      "snapPct": 0.08,
      "targetShare": 0.009,
      "tprr": 0.122,
+     "reported": "out",
+     "reportNote": "Knee · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/npjiglbaqpngbxyraftk",
      "jersey": "19"
     },
@@ -8313,6 +8373,8 @@
      "snapPct": 0.69,
      "prwr": 0.094,
      "note": "1.18 sacks/g · 23 QB hits in 14 g",
+     "reported": "questionable",
+     "reportNote": "Hip · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/od4geznzgsqdp7rcevdz",
      "jersey": "96"
     },
@@ -8379,6 +8441,8 @@
      "rating": 45,
      "snapPct": 0.03,
      "note": "21/27 FG",
+     "reported": "questionable",
+     "reportNote": "Hip · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fim3qvizom5q4y8uk6nf",
      "jersey": "39"
     }
@@ -8537,6 +8601,8 @@
      "targetShare": 0.121,
      "tprr": 0.159,
      "note": "0.08 EPA/target on 53 tgt/season",
+     "reported": "questionable",
+     "reportNote": "Shoulder · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ilkheljdx4hbjpisulke",
      "jersey": "14"
     },
@@ -8818,6 +8884,8 @@
      "targetShare": 0.145,
      "tprr": 0.272,
      "note": "0.39 EPA/target on 62 tgt/season",
+     "reported": "questionable",
+     "reportNote": "Achilles · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zc4ujpmndyxrbiyyjomz",
      "jersey": "5"
     },
@@ -8831,6 +8899,8 @@
      "targetShare": 0.083,
      "tprr": 0.148,
      "note": "0.22 EPA/target on 68 tgt/season",
+     "reported": "questionable",
+     "reportNote": "Shoulder · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bx7cvgnszdejmr2durbb",
      "jersey": "19"
     },
@@ -9215,6 +9285,8 @@
      "rating": 71,
      "snapPct": 0.99,
      "pbwr": 0.835,
+     "reported": "questionable",
+     "reportNote": "Knee · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oluliz9j9jew3pgdip2f",
      "jersey": "53"
     },
@@ -9546,6 +9618,8 @@
      "snapPct": 0.6,
      "prwr": 0.138,
      "note": "1.53 sacks/g · 44 QB hits in 17 g",
+     "reported": "questionable",
+     "reportNote": "Hamstring · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/y2d1lvpgfarfv76hjcqm",
      "jersey": "95"
     },
