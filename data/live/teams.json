@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T05:59:25.960Z",
+ "generatedAt": "2026-12-13T21:49:21.639Z",
  "season": 2026,
  "week": 14,
  "phase": "regular",
@@ -626,7 +626,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
-   "record": "1-11"
+   "record": "1-12"
   },
   {
    "id": "ne",
@@ -1247,7 +1247,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
-   "record": "4-8"
+   "record": "4-9"
   },
   {
    "id": "bal",
@@ -1563,7 +1563,7 @@
     "pit"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
-   "record": "4-8"
+   "record": "4-9"
   },
   {
    "id": "cin",
@@ -1874,7 +1874,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-   "record": "8-4"
+   "record": "9-4"
   },
   {
    "id": "cle",
@@ -2184,7 +2184,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-   "record": "7-5"
+   "record": "8-5"
   },
   {
    "id": "pit",
@@ -2809,7 +2809,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-   "record": "5-7"
+   "record": "5-8"
   },
   {
    "id": "ind",
@@ -3123,7 +3123,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-   "record": "3-9"
+   "record": "4-9"
   },
   {
    "id": "jax",
@@ -3224,6 +3224,8 @@
      "targetShare": 0.053,
      "tprr": 0.105,
      "note": "3.9 YPC · 3.43 EPA/season",
+     "reported": "questionable",
+     "reportNote": "Ankle · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ryjnphuyjbedmgpx5qqj",
      "jersey": "33"
     },
@@ -3250,6 +3252,8 @@
      "targetShare": 0.187,
      "tprr": 0.262,
      "note": "0.29 EPA/target on 89 tgt/season",
+     "reported": "out",
+     "reportNote": "Shoulder · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yn0hc5xrz5nqeccg8two",
      "jersey": "11"
     },
@@ -3563,17 +3567,16 @@
      "jersey": "14"
     },
     {
-     "id": "ten-00-0040522",
-     "name": "Xavier Restrepo",
+     "id": "ten-00-0036345",
+     "name": "K.J. Osborn",
      "pos": "WR",
      "role": "starter",
-     "rating": 58,
-     "snapPct": 0.23,
-     "targetShare": 0.029,
-     "tprr": 0.132,
-     "note": "0.16 EPA/target on 10 tgt/season",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/f8aoygwmzxztmfrmo8tc",
-     "jersey": "87"
+     "rating": 60,
+     "snapPct": 0.03,
+     "targetShare": 0.16,
+     "tprr": 0.19,
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ytgf9lftpnc3hqg81vhj",
+     "jersey": "8"
     },
     {
      "id": "ten-00-0040170",
@@ -3589,19 +3592,17 @@
      "jersey": "5"
     },
     {
-     "id": "ten-00-0040705",
-     "name": "Chimere Dike",
+     "id": "ten-00-0040522",
+     "name": "Xavier Restrepo",
      "pos": "WR",
      "role": "rotational",
-     "rating": 61,
-     "snapPct": 0.4,
-     "targetShare": 0.068,
-     "tprr": 0.181,
-     "note": "0.06 EPA/target on 53 tgt/season",
-     "reported": "out",
-     "reportNote": "Reserve list (IR)",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jcxkarajirurpxlxl1rj",
-     "jersey": "17"
+     "rating": 58,
+     "snapPct": 0.23,
+     "targetShare": 0.029,
+     "tprr": 0.132,
+     "note": "0.16 EPA/target on 10 tgt/season",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/f8aoygwmzxztmfrmo8tc",
+     "jersey": "87"
     },
     {
      "id": "ten-00-0040584",
@@ -3744,7 +3745,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-   "record": "2-10"
+   "record": "2-11"
   },
   {
    "id": "kc",
@@ -3942,15 +3943,15 @@
      "jersey": "83"
     },
     {
-     "id": "kc-00-0041019",
-     "name": "Kahlil Benson",
+     "id": "kc-00-0036557",
+     "name": "Jaylon Moore",
      "pos": "LT",
      "role": "starter",
      "rating": 71,
-     "snapPct": 0.99,
+     "snapPct": 0.87,
      "pbwr": 0.839,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mglqsgzaszlg8qbiuagw",
-     "jersey": "70"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cpsudx7fxgxdjmtfvahj",
+     "jersey": "77"
     },
     {
      "id": "kc-00-0036623",
@@ -4059,7 +4060,7 @@
     "buf"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-   "record": "9-3"
+   "record": "9-4"
   },
   {
    "id": "lac",
@@ -4676,7 +4677,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-   "record": "9-3"
+   "record": "10-3"
   },
   {
    "id": "lv",
@@ -5299,7 +5300,7 @@
     "dal"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-   "record": "4-8"
+   "record": "4-9"
   },
   {
    "id": "dal",
@@ -6053,21 +6054,6 @@
      "jersey": "3"
     },
     {
-     "id": "was-00-0039355",
-     "name": "Luke McCaffrey",
-     "pos": "WR",
-     "role": "starter",
-     "rating": 69,
-     "snapPct": 0.09,
-     "targetShare": 0.004,
-     "tprr": 0.048,
-     "note": "0.51 EPA/target on 9 tgt/season",
-     "reported": "out",
-     "reportNote": "Neck · Out",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xtxiwlkniuldrqg65n3q",
-     "jersey": "15"
-    },
-    {
      "id": "was-00-0041040",
      "name": "Antonio Williams",
      "pos": "WR",
@@ -6081,6 +6067,19 @@
      "reportNote": "Knee · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/noywrsgaqoqlv64c12yw",
      "jersey": "14"
+    },
+    {
+     "id": "was-00-0036626",
+     "name": "Dyami Brown",
+     "pos": "WR",
+     "role": "starter",
+     "rating": 49,
+     "snapPct": 0.46,
+     "targetShare": 0.039,
+     "tprr": 0.089,
+     "note": "-0.08 EPA/target on 28 tgt/season",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/addv9eheok1jj7amfkpb",
+     "jersey": "6"
     },
     {
      "id": "was-00-0037742",
@@ -6241,7 +6240,7 @@
     "dal"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-   "record": "5-6-1"
+   "record": "6-6-1"
   },
   {
    "id": "det",
@@ -6555,7 +6554,7 @@
     "gb"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-   "record": "9-3"
+   "record": "10-3"
   },
   {
    "id": "gb",
@@ -6688,19 +6687,16 @@
      "jersey": "9"
     },
     {
-     "id": "gb-00-0038090",
-     "name": "Skyy Moore",
+     "id": "gb-00-0040352",
+     "name": "Coleman Owen",
      "pos": "WR",
      "role": "starter",
-     "rating": 55,
-     "snapPct": 0.2,
-     "targetShare": 0.031,
-     "tprr": 0.162,
-     "note": "0.06 EPA/target on 11 tgt/season",
-     "reported": "out",
-     "reportNote": "Rib · Out",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/id9k0aylvgyq8lulabe3",
-     "jersey": "23"
+     "rating": 60,
+     "snapPct": 0.03,
+     "targetShare": 0.002,
+     "tprr": 0.06,
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cjnhiftygnypqumwfphq",
+     "jersey": "13"
     },
     {
      "id": "gb-00-0040667",
@@ -6716,17 +6712,19 @@
      "jersey": "0"
     },
     {
-     "id": "gb-00-0037091",
-     "name": "Bo Melton",
+     "id": "gb-00-0038090",
+     "name": "Skyy Moore",
      "pos": "WR",
      "role": "rotational",
-     "rating": 48,
-     "snapPct": 0.25,
-     "targetShare": 0.033,
-     "tprr": 0.139,
-     "note": "-0.17 EPA/target on 15 tgt/season",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/d7hxvsyeufobjykcxhls",
-     "jersey": "16"
+     "rating": 55,
+     "snapPct": 0.2,
+     "targetShare": 0.031,
+     "tprr": 0.162,
+     "note": "0.06 EPA/target on 11 tgt/season",
+     "reported": "out",
+     "reportNote": "Rib · Out",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/id9k0aylvgyq8lulabe3",
+     "jersey": "23"
     },
     {
      "id": "gb-00-0038996",
@@ -7502,7 +7500,7 @@
     "gb"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-   "record": "10-2"
+   "record": "11-2"
   },
   {
    "id": "atl",
@@ -7583,14 +7581,15 @@
      "jersey": "13"
     },
     {
-     "id": "atl-00-0041194",
-     "name": "Jack Strand",
+     "id": "atl-00-0035710",
+     "name": "Daniel Jones",
      "pos": "QB",
      "role": "depth",
-     "rating": 60,
-     "snapPct": 0.35,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oadw9h9otuauaiv1vxvz",
-     "jersey": "18"
+     "rating": 65,
+     "snapPct": 0.98,
+     "note": "-0.03 EPA/dropback · -1.6 CPOE · 786 dropbacks",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rocs8jdvjublqbwproy0",
+     "jersey": "6"
     },
     {
      "id": "atl-00-0038542",
@@ -7815,7 +7814,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
-   "record": "3-9"
+   "record": "3-10"
   },
   {
    "id": "car",
@@ -8132,7 +8131,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-   "record": "6-6"
+   "record": "7-6"
   },
   {
    "id": "no",
@@ -8448,7 +8447,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
-   "record": "3-9"
+   "record": "3-10"
   },
   {
    "id": "tb",
@@ -8757,7 +8756,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
-   "record": "4-8"
+   "record": "5-8"
   },
   {
    "id": "sf",
