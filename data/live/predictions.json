@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T00:42:29.528Z",
+ "generatedAt": "2026-12-18T01:26:45.657Z",
  "season": 2026,
  "model": {
   "weights": {
@@ -7311,8 +7311,8 @@
    "marketTotal": 50.5,
    "predictedAt": "2026-12-18T00:42:29.528Z",
    "updates": 16,
-   "status": "open",
-   "lockedAt": null,
+   "status": "locked",
+   "lockedAt": "2026-12-17T20:15:00-05:00",
    "result": null
   },
   {
