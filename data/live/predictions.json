@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T23:54:53.006Z",
+ "generatedAt": "2026-12-20T04:48:17.441Z",
  "season": 2026,
  "model": {
   "weights": {
@@ -7346,9 +7346,21 @@
    "marketTotal": 39.5,
    "predictedAt": "2026-12-19T19:08:57.588Z",
    "updates": 18,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-19T17:00:00-05:00",
-   "result": null
+   "result": {
+    "homeScore": 17,
+    "awayScore": 25,
+    "winner": "away",
+    "suCorrect": true,
+    "atsPick": "home",
+    "ats": "win",
+    "ouPick": "over",
+    "ou": "win",
+    "spreadError": -4.5,
+    "totalError": 1,
+    "brier": 0.1584
+   }
   },
   {
    "id": "2026_15_CHI_BUF",
@@ -7369,9 +7381,21 @@
    "marketTotal": 56.5,
    "predictedAt": "2026-12-19T23:54:53.006Z",
    "updates": 19,
-   "status": "open",
-   "lockedAt": null,
-   "result": null
+   "status": "final",
+   "lockedAt": "2026-12-19T20:20:00-05:00",
+   "result": {
+    "homeScore": 34,
+    "awayScore": 28,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "home",
+    "ats": "win",
+    "ouPick": "under",
+    "ou": "loss",
+    "spreadError": 2.5,
+    "totalError": 9.5,
+    "brier": 0.1552
+   }
   },
   {
    "id": "2026_15_ATL_WAS",
