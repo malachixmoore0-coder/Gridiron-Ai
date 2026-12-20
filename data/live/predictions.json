@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T19:22:50.734Z",
+ "generatedAt": "2026-12-20T23:25:30.562Z",
  "season": 2026,
  "model": {
   "weights": {
@@ -7416,9 +7416,21 @@
    "marketTotal": 41.5,
    "predictedAt": "2026-12-20T05:12:27.547Z",
    "updates": 19,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-20T13:00:00-05:00",
-   "result": null
+   "result": {
+    "homeScore": 21,
+    "awayScore": 22,
+    "winner": "away",
+    "suCorrect": true,
+    "atsPick": "away",
+    "ats": "win",
+    "ouPick": "over",
+    "ou": "win",
+    "spreadError": -0.5,
+    "totalError": -1.1,
+    "brier": 0.2421
+   }
   },
   {
    "id": "2026_15_BAL_PIT",
@@ -7439,9 +7451,21 @@
    "marketTotal": 40.5,
    "predictedAt": "2026-12-20T05:12:27.547Z",
    "updates": 19,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-20T13:00:00-05:00",
-   "result": null
+   "result": {
+    "homeScore": 13,
+    "awayScore": 13,
+    "winner": "away",
+    "suCorrect": false,
+    "atsPick": "home",
+    "ats": "loss",
+    "ouPick": "over",
+    "ou": "loss",
+    "spreadError": -7.5,
+    "totalError": -19.6,
+    "brier": 0.4679
+   }
   },
   {
    "id": "2026_15_CIN_CAR",
@@ -7462,9 +7486,21 @@
    "marketTotal": 55.5,
    "predictedAt": "2026-12-20T05:12:27.547Z",
    "updates": 19,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-20T13:00:00-05:00",
-   "result": null
+   "result": {
+    "homeScore": 45,
+    "awayScore": 20,
+    "winner": "home",
+    "suCorrect": false,
+    "atsPick": null,
+    "ats": null,
+    "ouPick": "under",
+    "ou": "loss",
+    "spreadError": 28,
+    "totalError": 13.4,
+    "brier": 0.3399
+   }
   },
   {
    "id": "2026_15_CLE_NYG",
@@ -7485,9 +7521,21 @@
    "marketTotal": 41.5,
    "predictedAt": "2026-12-20T05:12:27.547Z",
    "updates": 19,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-20T13:00:00-05:00",
-   "result": null
+   "result": {
+    "homeScore": 21,
+    "awayScore": 13,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "away",
+    "ats": "loss",
+    "ouPick": null,
+    "ou": null,
+    "spreadError": 6,
+    "totalError": -7.9,
+    "brier": 0.1936
+   }
   },
   {
    "id": "2026_15_IND_TEN",
@@ -7508,9 +7556,21 @@
    "marketTotal": 47.5,
    "predictedAt": "2026-12-20T05:12:27.547Z",
    "updates": 19,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-20T13:00:00-05:00",
-   "result": null
+   "result": {
+    "homeScore": 20,
+    "awayScore": 14,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "home",
+    "ats": "win",
+    "ouPick": "under",
+    "ou": "win",
+    "spreadError": 6.5,
+    "totalError": -10.7,
+    "brier": 0.247
+   }
   },
   {
    "id": "2026_15_JAX_HOU",
@@ -7531,9 +7591,21 @@
    "marketTotal": 40.5,
    "predictedAt": "2026-12-20T05:12:27.547Z",
    "updates": 19,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-20T13:00:00-05:00",
-   "result": null
+   "result": {
+    "homeScore": 10,
+    "awayScore": 16,
+    "winner": "away",
+    "suCorrect": true,
+    "atsPick": "away",
+    "ats": "win",
+    "ouPick": "over",
+    "ou": "loss",
+    "spreadError": -5.5,
+    "totalError": -18.3,
+    "brier": 0.2294
+   }
   },
   {
    "id": "2026_15_MIA_GB",
@@ -7554,9 +7626,21 @@
    "marketTotal": 43.5,
    "predictedAt": "2026-12-20T05:12:27.547Z",
    "updates": 19,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-20T13:00:00-05:00",
-   "result": null
+   "result": {
+    "homeScore": 28,
+    "awayScore": 7,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "away",
+    "ats": "loss",
+    "ouPick": "over",
+    "ou": "loss",
+    "spreadError": 13.5,
+    "totalError": -9.7,
+    "brier": 0.0829
+   }
   },
   {
    "id": "2026_15_NO_TB",
@@ -7577,9 +7661,21 @@
    "marketTotal": 42.5,
    "predictedAt": "2026-12-20T05:12:27.547Z",
    "updates": 19,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-20T13:00:00-05:00",
-   "result": null
+   "result": {
+    "homeScore": 20,
+    "awayScore": 32,
+    "winner": "away",
+    "suCorrect": false,
+    "atsPick": "away",
+    "ats": "win",
+    "ouPick": "under",
+    "ou": "loss",
+    "spreadError": -17.5,
+    "totalError": 10.8,
+    "brier": 0.4251
+   }
   },
   {
    "id": "2026_15_NYJ_ARI",
@@ -7600,8 +7696,8 @@
    "marketTotal": 42.5,
    "predictedAt": "2026-12-20T19:22:50.734Z",
    "updates": 20,
-   "status": "open",
-   "lockedAt": null,
+   "status": "locked",
+   "lockedAt": "2026-12-20T16:05:00-05:00",
    "result": null
   },
   {
@@ -7623,8 +7719,8 @@
    "marketTotal": 51.5,
    "predictedAt": "2026-12-20T19:22:50.734Z",
    "updates": 20,
-   "status": "open",
-   "lockedAt": null,
+   "status": "locked",
+   "lockedAt": "2026-12-20T16:25:00-05:00",
    "result": null
   },
   {
@@ -7646,8 +7742,8 @@
    "marketTotal": 44.5,
    "predictedAt": "2026-12-20T19:22:50.734Z",
    "updates": 20,
-   "status": "open",
-   "lockedAt": null,
+   "status": "locked",
+   "lockedAt": "2026-12-20T16:25:00-05:00",
    "result": null
   },
   {
