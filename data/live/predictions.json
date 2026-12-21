@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T02:28:29.147Z",
+ "generatedAt": "2026-12-21T09:44:52.327Z",
  "season": 2026,
  "model": {
   "weights": {
@@ -7801,9 +7801,21 @@
    "marketTotal": 46.5,
    "predictedAt": "2026-12-21T00:27:38.580Z",
    "updates": 21,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-20T20:20:00-05:00",
-   "result": null
+   "result": {
+    "homeScore": 24,
+    "awayScore": 27,
+    "winner": "away",
+    "suCorrect": true,
+    "atsPick": "away",
+    "ats": "win",
+    "ouPick": "over",
+    "ou": "win",
+    "spreadError": -1.5,
+    "totalError": 2.7,
+    "brier": 0.219
+   }
   },
   {
    "id": "2026_15_NE_KC",
