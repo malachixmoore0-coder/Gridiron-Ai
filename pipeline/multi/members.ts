@@ -36,6 +36,7 @@ const fromSide = (t: EspnSide): EspnTeamRow => ({
   name: t.name,
   short: t.short,
   group: '',
+  divisionId: null,
   colors: t.colors,
   logoUrl: t.logoUrl,
   record: null,

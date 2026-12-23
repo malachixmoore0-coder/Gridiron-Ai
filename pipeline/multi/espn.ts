@@ -18,6 +18,11 @@ export interface EspnTeamRow {
   name: string;
   short: string;
   group: string;
+  /**
+   * The id of the group this team's conference sits inside — the division, for
+   * the college leagues. ESPN's scoreboard needs it to serve a whole slate.
+   */
+  divisionId: string | null;
   colors: { primary: string; secondary: string };
   logoUrl: string | null;
   record: string | null;
@@ -206,6 +211,7 @@ export async function loadTeams(path: string): Promise<EspnTeamRow[]> {
       name: String(t.displayName ?? t.name ?? t.abbreviation),
       short: String(t.shortDisplayName ?? t.name ?? t.abbreviation),
       group: String(t.groups?.parent?.name ?? t.groups?.name ?? standing?.group ?? ''),
+      divisionId: t.groups?.parent?.id != null ? String(t.groups.parent.id) : null,
       colors: { primary: hex(t.color, '#2A3646'), secondary: hex(t.alternateColor, '#8FA1B4') },
       logoUrl: t.logos?.[0]?.href ?? null,
       record: summary,
@@ -280,8 +286,36 @@ export function probableOf(competitor: any, comp: any, side: 'home' | 'away'): E
  */
 export class ScoreboardUnavailable extends Error {}
 
-export async function loadScoreboard(path: string, dates: string, limit = 400): Promise<EspnEvent[]> {
-  const url = `${SITE}/${path}/scoreboard?limit=${limit}&dates=${dates}`;
+/**
+ * How many events a scoreboard read asks for. Also the tripwire for a silently
+ * truncated answer: see `truncated` below.
+ */
+export const SCOREBOARD_LIMIT = 400;
+
+export async function loadScoreboard(
+  path: string,
+  dates: string,
+  limit = SCOREBOARD_LIMIT,
+  groups: string | null = null,
+): Promise<EspnEvent[]> {
+  /*
+   * `groups` is the difference between a slate and a highlight reel.
+   *
+   * Without it ESPN's college scoreboards return only the games it considers
+   * notable — in practice the ones involving ranked teams. Every college league
+   * in this feed was running at about a tenth of its real schedule because of
+   * it: 513 men's college basketball games on file against a season of roughly
+   * five and a half thousand, never more than eighteen on a day that really has
+   * well over a hundred. The professional leagues were all but complete, which
+   * is what made it look like nothing was wrong.
+   *
+   * The value is not hard-coded, because a number guessed from memory is how
+   * this sort of thing comes back. It is read off ESPN's own team payload: a
+   * team's group is its conference, and that conference's parent is the
+   * division the scoreboard wants.
+   */
+  const url = `${SITE}/${path}/scoreboard?limit=${limit}&dates=${dates}`
+    + (groups ? `&groups=${encodeURIComponent(groups)}` : '');
   const json = await fetchJson<any>(url, `${path} scoreboard ${dates}`, 22000);
   if (json == null) {
     // fetchJson has just recorded why, against this exact url. Reading it back
@@ -403,7 +437,13 @@ function priceOf(side: any): number | null {
  * needs to know which kind of nothing it is looking at before deciding the
  * season is over.
  */
-export interface Range { events: EspnEvent[]; failed: number; chunks: number }
+export interface Range {
+  events: EspnEvent[];
+  failed: number;
+  chunks: number;
+  /** How many reads came back full and forced a smaller window. */
+  truncated: number;
+}
 
 /**
  * How a window of dates is asked for.
@@ -455,11 +495,18 @@ function chunksFor(from: Date, to: Date, g: Granularity, chunkDays: number): str
   return out;
 }
 
-export async function loadRange(path: string, from: Date, to: Date, chunkDays = 14): Promise<Range> {
+export async function loadRange(
+  path: string,
+  from: Date,
+  to: Date,
+  chunkDays = 14,
+  groups: string | null = null,
+): Promise<Range> {
   const out: EspnEvent[] = [];
   const seen = new Set<string>();
   let failed = 0;
   let chunks = 0;
+  let truncated = 0;
 
   for (;;) {
     const dates = chunksFor(from, to, granularity, chunkDays);
@@ -469,7 +516,21 @@ export async function loadRange(path: string, from: Date, to: Date, chunkDays = 
 
     for (const d of dates) {
       try {
-        for (const e of await loadScoreboard(path, d)) {
+        const got = await loadScoreboard(path, d, SCOREBOARD_LIMIT, groups);
+        /*
+         * A read that comes back exactly full was almost certainly cut off at
+         * the limit, and a cut-off answer looks identical to a complete one.
+         * College basketball plays well over a hundred games on a Saturday, so
+         * a fortnight in one request can run past four hundred and lose the
+         * rest in silence. Asking in smaller pieces is the fix, and the same
+         * ladder that handles a refused date syntax already knows how.
+         */
+        if (got.length >= SCOREBOARD_LIMIT && NEXT[granularity]) {
+          truncated += 1;
+          rejected = true;
+          break;
+        }
+        for (const e of got) {
           if (!seen.has(e.id)) { seen.add(e.id); out.push(e); }
         }
       } catch (e) {
@@ -484,11 +545,13 @@ export async function loadRange(path: string, from: Date, to: Date, chunkDays = 
 
     if (!rejected) break;
     const next = NEXT[granularity]!;
-    console.warn(`    ESPN refused ${granularity} date syntax — falling back to ${next}`);
+    console.warn(truncated
+      ? `    a ${granularity} read came back full at ${SCOREBOARD_LIMIT} events — too big a window, falling back to ${next}`
+      : `    ESPN refused ${granularity} date syntax — falling back to ${next}`);
     granularity = next;
     out.length = 0;
     seen.clear();
   }
 
-  return { events: out.sort((a, b) => a.date.localeCompare(b.date)), failed, chunks };
+  return { events: out.sort((a, b) => a.date.localeCompare(b.date)), failed, chunks, truncated };
 }

@@ -189,9 +189,28 @@ async function buildLeague(meta: LeagueMeta): Promise<void> {
 
   const from = new Date(now); from.setUTCDate(from.getUTCDate() - LOOKBACK_DAYS);
   const to = new Date(now); to.setUTCDate(to.getUTCDate() + HORIZON_DAYS + 8);
-  const range = await loadRange(meta.espn as string, from, to);
+  /*
+   * The division the scoreboard should serve. Read off the teams rather than
+   * written down here: a team's group is its conference, and that conference's
+   * parent is the division. Without it ESPN's college scoreboards hand back
+   * only the games involving ranked teams, which is why every college league in
+   * this feed was carrying about a tenth of its real schedule.
+   *
+   * The commonest value wins, so one team filed oddly cannot decide it, and a
+   * league whose teams carry no parent (every professional one) passes null and
+   * asks exactly as it always has.
+   */
+  const divisions = new Map<string, number>();
+  for (const t of teams) if (t.divisionId) divisions.set(t.divisionId, (divisions.get(t.divisionId) ?? 0) + 1);
+  const division = [...divisions.entries()].sort((a, b) => b[1] - a[1])[0] ?? null;
+  const divisionGroup = division && division[1] >= teams.length / 2 ? division[0] : null;
+  if (divisionGroup) console.log(`  asking the scoreboard for division ${divisionGroup} (${division![1]}/${teams.length} teams agree)`);
+
+  const range = await loadRange(meta.espn as string, from, to, 14, divisionGroup);
   const events = range.events;
-  console.log(`  ${teams.length} teams · ${events.length} events${range.failed ? ` · ${range.failed}/${range.chunks} scoreboard reads FAILED` : ''}`);
+  console.log(`  ${teams.length} teams · ${events.length} events`
+    + (range.failed ? ` · ${range.failed}/${range.chunks} scoreboard reads FAILED` : '')
+    + (range.truncated ? ` · ${range.truncated} read(s) came back full and were re-asked in smaller windows` : ''));
 
   // Ratings carry forward from the last run, regressed toward the mean.
   const prevTeams = readJson<SportTeamsFile>(path.join(dir, 'teams.json'));

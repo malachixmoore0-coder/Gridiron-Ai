@@ -844,7 +844,7 @@ console.log('\n— League membership');
     colors: { primary: '#000000', secondary: '#ffffff' }, placeholder,
   });
   const row = (id: string, abbr: string): EspnTeamRow => ({
-    id, abbr, name: abbr, short: abbr, group: '', colors: { primary: '#000000', secondary: '#ffffff' },
+    id, abbr, name: abbr, short: abbr, group: '', divisionId: null, colors: { primary: '#000000', secondary: '#ffffff' },
     logoUrl: null, record: null, rank: null,
   });
   const ev = (home: EspnSide, away: EspnSide, date = '2026-03-01T00:00:00Z') =>
