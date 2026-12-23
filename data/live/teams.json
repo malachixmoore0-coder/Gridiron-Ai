@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T10:16:50.278Z",
+ "generatedAt": "2026-12-23T19:04:33.656Z",
  "season": 2026,
  "week": 16,
  "phase": "regular",
@@ -43,7 +43,7 @@
     "passEfficiency": 7.9,
     "rushEfficiency": 8.1,
     "explosiveness": 8.9,
-    "qb": 8.55,
+    "qb": 8.5,
     "pbwr": 0.654,
     "slotEfficiency": 7.9,
     "teSpeed": 7.88,
@@ -353,7 +353,7 @@
     "passEfficiency": 3.6,
     "rushEfficiency": 4.5,
     "explosiveness": 5.4,
-    "qb": 4.92,
+    "qb": 5,
     "pbwr": 0.606,
     "slotEfficiency": 3.9,
     "teSpeed": 5.44,
@@ -363,11 +363,11 @@
      "Multiple": 3.8
     },
     "vsCoverage": {
-     "Cover-1": 4.3,
-     "Cover-2": 3.8,
-     "Cover-3": 3.9,
-     "Quarters": 3.8,
-     "Cover-2 Man": 4.2
+     "Cover-1": 4.4,
+     "Cover-2": 3.9,
+     "Cover-3": 4,
+     "Quarters": 3.9,
+     "Cover-2 Man": 4.3
     }
    },
    "defense": {
@@ -664,7 +664,7 @@
     "passEfficiency": 7.1,
     "rushEfficiency": 4.3,
     "explosiveness": 6.7,
-    "qb": 3.71,
+    "qb": 3.75,
     "pbwr": 0.593,
     "slotEfficiency": 7.9,
     "teSpeed": 8.89,
@@ -973,7 +973,7 @@
     "passEfficiency": 4.8,
     "rushEfficiency": 4.4,
     "explosiveness": 5.2,
-    "qb": 5.89,
+    "qb": 6,
     "pbwr": 0.565,
     "slotEfficiency": 5.2,
     "teSpeed": 5.64,
@@ -983,11 +983,11 @@
      "Multiple": 4.6
     },
     "vsCoverage": {
-     "Cover-1": 4.6,
-     "Cover-2": 5.1,
-     "Cover-3": 4.7,
-     "Quarters": 5,
-     "Cover-2 Man": 4.9
+     "Cover-1": 4.7,
+     "Cover-2": 5.2,
+     "Cover-3": 4.8,
+     "Quarters": 5.1,
+     "Cover-2 Man": 5
     }
    },
    "defense": {
@@ -1283,7 +1283,7 @@
     "passEfficiency": 4.8,
     "rushEfficiency": 6.5,
     "explosiveness": 7,
-    "qb": 5.16,
+    "qb": 5.25,
     "pbwr": 0.583,
     "slotEfficiency": 4.3,
     "teSpeed": 3.2,
@@ -1594,7 +1594,7 @@
     "passEfficiency": 6.9,
     "rushEfficiency": 5.7,
     "explosiveness": 5.9,
-    "qb": 9.52,
+    "qb": 9.5,
     "pbwr": 0.587,
     "slotEfficiency": 5.4,
     "teSpeed": 6.05,
@@ -1905,7 +1905,7 @@
     "passEfficiency": 4.1,
     "rushEfficiency": 3.7,
     "explosiveness": 3.8,
-    "qb": 3.23,
+    "qb": 3,
     "pbwr": 0.529,
     "slotEfficiency": 4.5,
     "teSpeed": 7.06,
@@ -2217,7 +2217,7 @@
     "passEfficiency": 4.1,
     "rushEfficiency": 6.1,
     "explosiveness": 5,
-    "qb": 6.61,
+    "qb": 5,
     "pbwr": 0.625,
     "slotEfficiency": 4.7,
     "teSpeed": 6.86,
@@ -2227,11 +2227,11 @@
      "Multiple": 4.7
     },
     "vsCoverage": {
-     "Cover-1": 5.4,
-     "Cover-2": 5.5,
-     "Cover-3": 5.6,
-     "Quarters": 5,
-     "Cover-2 Man": 5.2
+     "Cover-1": 4.9,
+     "Cover-2": 5.1,
+     "Cover-3": 5.1,
+     "Quarters": 4.6,
+     "Cover-2 Man": 4.8
     }
    },
    "defense": {
@@ -2246,25 +2246,24 @@
    },
    "players": [
     {
-     "id": "pit-00-0034771",
-     "name": "Mason Rudolph",
-     "pos": "QB",
-     "role": "starter",
-     "rating": 78,
-     "snapPct": 0.54,
-     "note": "-0.05 EPA/dropback · 4.0 CPOE · 179 dropbacks",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oadtxde6hxz1jgrs618o",
-     "jersey": "2"
-    },
-    {
      "id": "pit-00-0040203",
      "name": "Will Howard",
      "pos": "QB",
-     "role": "depth",
-     "rating": 56,
-     "snapPct": 0.35,
+     "role": "starter",
+     "rating": 60,
+     "snapPct": 1,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wzt7xj9ownxfit5igpcd",
      "jersey": "18"
+    },
+    {
+     "id": "pit-00-0041565",
+     "name": "Drew Allar",
+     "pos": "QB",
+     "role": "depth",
+     "rating": 63,
+     "snapPct": 0.35,
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sphuqnfrtzwsgeugeycz",
+     "jersey": "16"
     },
     {
      "id": "pit-00-0037228",
@@ -2527,7 +2526,7 @@
     "passEfficiency": 6.2,
     "rushEfficiency": 2.8,
     "explosiveness": 4.5,
-    "qb": 7.34,
+    "qb": 7.25,
     "pbwr": 0.646,
     "slotEfficiency": 5.8,
     "teSpeed": 6.45,
@@ -3147,7 +3146,7 @@
     "passEfficiency": 6.2,
     "rushEfficiency": 6,
     "explosiveness": 5.6,
-    "qb": 7.1,
+    "qb": 7,
     "pbwr": 0.629,
     "slotEfficiency": 5.5,
     "teSpeed": 8.08,
@@ -3458,7 +3457,7 @@
     "passEfficiency": 4,
     "rushEfficiency": 5.1,
     "explosiveness": 3.6,
-    "qb": 3.95,
+    "qb": 4,
     "pbwr": 0.619,
     "slotEfficiency": 4,
     "teSpeed": 4.22,
@@ -3764,7 +3763,7 @@
     "passEfficiency": 6.5,
     "rushEfficiency": 7.2,
     "explosiveness": 6.1,
-    "qb": 7.82,
+    "qb": 7.75,
     "pbwr": 0.594,
     "slotEfficiency": 7.6,
     "teSpeed": 9.09,
@@ -4078,7 +4077,7 @@
     "passEfficiency": 3.5,
     "rushEfficiency": 3.6,
     "explosiveness": 4.2,
-    "qb": 4.68,
+    "qb": 4.75,
     "pbwr": 0.549,
     "slotEfficiency": 4,
     "teSpeed": 3,
@@ -4386,7 +4385,7 @@
     "passEfficiency": 5.8,
     "rushEfficiency": 5.4,
     "explosiveness": 4.2,
-    "qb": 6.37,
+    "qb": 6.5,
     "pbwr": 0.686,
     "slotEfficiency": 7.1,
     "teSpeed": 4.02,
@@ -4693,7 +4692,7 @@
     "passEfficiency": 4.9,
     "rushEfficiency": 1.9,
     "explosiveness": 4.5,
-    "qb": 2.74,
+    "qb": 2.75,
     "pbwr": 0.55,
     "slotEfficiency": 5.2,
     "teSpeed": 8.48,
@@ -5000,7 +4999,7 @@
     "passEfficiency": 4.3,
     "rushEfficiency": 4,
     "explosiveness": 3.6,
-    "qb": 2.98,
+    "qb": 3.5,
     "pbwr": 0.61,
     "slotEfficiency": 3,
     "teSpeed": 7.67,
@@ -5010,11 +5009,11 @@
      "Multiple": 4
     },
     "vsCoverage": {
-     "Cover-1": 3.6,
-     "Cover-2": 3.1,
-     "Cover-3": 3.6,
-     "Quarters": 3.3,
-     "Cover-2 Man": 3.2
+     "Cover-1": 3.8,
+     "Cover-2": 3.3,
+     "Cover-3": 3.8,
+     "Quarters": 3.5,
+     "Cover-2 Man": 3.4
     }
    },
    "defense": {
@@ -5029,26 +5028,25 @@
    },
    "players": [
     {
-     "id": "phi-00-0039398",
-     "name": "Joe Milton III",
-     "pos": "QB",
-     "role": "starter",
-     "rating": 55,
-     "snapPct": 0.94,
-     "note": "-0.09 EPA/dropback · -4.4 CPOE · 204 dropbacks",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q1lvxvmbqvuugstosnv1",
-     "jersey": "14"
-    },
-    {
      "id": "phi-00-0038400",
      "name": "Tanner McKee",
      "pos": "QB",
-     "role": "depth",
+     "role": "starter",
      "rating": 59,
      "snapPct": 0.67,
      "note": "-0.12 EPA/dropback · -0.6 CPOE · 183 dropbacks",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oveivzhzv13jrfvkp8zg",
      "jersey": "16"
+    },
+    {
+     "id": "phi-00-0040891",
+     "name": "Cole Payton",
+     "pos": "QB",
+     "role": "depth",
+     "rating": 60,
+     "snapPct": 0.03,
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qt8hajjwkvpynr8nwepz",
+     "jersey": "18"
     },
     {
      "id": "phi-00-0034844",
@@ -5313,7 +5311,7 @@
     "passEfficiency": 7.6,
     "rushEfficiency": 7.3,
     "explosiveness": 4.8,
-    "qb": 8.79,
+    "qb": 8.75,
     "pbwr": 0.627,
     "slotEfficiency": 6.5,
     "teSpeed": 5.03,
@@ -5323,11 +5321,11 @@
      "Multiple": 7.3
     },
     "vsCoverage": {
-     "Cover-1": 8.3,
-     "Cover-2": 8.8,
-     "Cover-3": 8.8,
-     "Quarters": 8.5,
-     "Cover-2 Man": 8.2
+     "Cover-1": 8.2,
+     "Cover-2": 8.7,
+     "Cover-3": 8.7,
+     "Quarters": 8.4,
+     "Cover-2 Man": 8.1
     }
    },
    "defense": {
@@ -5628,7 +5626,7 @@
     "passEfficiency": 6,
     "rushEfficiency": 5.4,
     "explosiveness": 5.3,
-    "qb": 3.47,
+    "qb": 3.25,
     "pbwr": 0.543,
     "slotEfficiency": 4.8,
     "teSpeed": 6.25,
@@ -5936,7 +5934,7 @@
     "passEfficiency": 5.1,
     "rushEfficiency": 5.9,
     "explosiveness": 5.2,
-    "qb": 5.4,
+    "qb": 5.5,
     "pbwr": 0.615,
     "slotEfficiency": 5.1,
     "teSpeed": 3.41,
@@ -5946,11 +5944,11 @@
      "Multiple": 5.3
     },
     "vsCoverage": {
-     "Cover-1": 5.6,
-     "Cover-2": 5.1,
-     "Cover-3": 5.6,
-     "Quarters": 5.3,
-     "Cover-2 Man": 5.2
+     "Cover-1": 5.7,
+     "Cover-2": 5.2,
+     "Cover-3": 5.7,
+     "Quarters": 5.4,
+     "Cover-2 Man": 5.3
     }
    },
    "defense": {
@@ -6252,7 +6250,7 @@
     "passEfficiency": 7.7,
     "rushEfficiency": 7.1,
     "explosiveness": 8.7,
-    "qb": 9.03,
+    "qb": 9,
     "pbwr": 0.578,
     "slotEfficiency": 7.8,
     "teSpeed": 8.28,
@@ -6564,7 +6562,7 @@
     "passEfficiency": 7.5,
     "rushEfficiency": 3.9,
     "explosiveness": 7.5,
-    "qb": 9.27,
+    "qb": 9.25,
     "pbwr": 0.602,
     "slotEfficiency": 6.4,
     "teSpeed": 3.61,
@@ -6878,7 +6876,7 @@
     "passEfficiency": 3.4,
     "rushEfficiency": 5,
     "explosiveness": 5.5,
-    "qb": 6.13,
+    "qb": 6.25,
     "pbwr": 0.553,
     "slotEfficiency": 4.9,
     "teSpeed": 6.66,
@@ -7185,7 +7183,7 @@
     "passEfficiency": 6.3,
     "rushEfficiency": 6.8,
     "explosiveness": 7,
-    "qb": 6.85,
+    "qb": 6.75,
     "pbwr": 0.652,
     "slotEfficiency": 6.8,
     "teSpeed": 7.47,
@@ -7498,7 +7496,7 @@
     "passEfficiency": 3.3,
     "rushEfficiency": 6.5,
     "explosiveness": 6.2,
-    "qb": 4.19,
+    "qb": 4.25,
     "pbwr": 0.68,
     "slotEfficiency": 2.9,
     "teSpeed": 4.63,
@@ -7508,11 +7506,11 @@
      "Multiple": 4.7
     },
     "vsCoverage": {
-     "Cover-1": 4.2,
-     "Cover-2": 4.7,
-     "Cover-3": 4.3,
-     "Quarters": 4.6,
-     "Cover-2 Man": 4.5
+     "Cover-1": 4.3,
+     "Cover-2": 4.8,
+     "Cover-3": 4.4,
+     "Quarters": 4.7,
+     "Cover-2 Man": 4.6
     }
    },
    "defense": {
@@ -7809,7 +7807,7 @@
     "passEfficiency": 6.1,
     "rushEfficiency": 7.4,
     "explosiveness": 6.8,
-    "qb": 7.58,
+    "qb": 7.5,
     "pbwr": 0.593,
     "slotEfficiency": 6.6,
     "teSpeed": 5.84,
@@ -8122,7 +8120,7 @@
     "passEfficiency": 4.7,
     "rushEfficiency": 3.5,
     "explosiveness": 2.7,
-    "qb": 5.65,
+    "qb": 5.75,
     "pbwr": 0.63,
     "slotEfficiency": 4.6,
     "teSpeed": 7.27,
@@ -8432,7 +8430,7 @@
     "passEfficiency": 3.9,
     "rushEfficiency": 6.4,
     "explosiveness": 4.5,
-    "qb": 4.44,
+    "qb": 4.5,
     "pbwr": 0.643,
     "slotEfficiency": 3.7,
     "teSpeed": 4.83,
@@ -8586,15 +8584,15 @@
      "jersey": "87"
     },
     {
-     "id": "tb-00-0036406",
-     "name": "Tristan Wirfs",
+     "id": "tb-00-0037835",
+     "name": "Luke Goedeke",
      "pos": "LT",
      "role": "starter",
      "rating": 78,
-     "snapPct": 0.99,
+     "snapPct": 1,
      "pbwr": 0.893,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/j1gwbrodzkkdaqlpyqml",
-     "jersey": "78"
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sqxcnkcippzfz3mx2thm",
+     "jersey": "67"
     },
     {
      "id": "tb-00-0036132",
@@ -8632,28 +8630,26 @@
      "jersey": "0"
     },
     {
+     "id": "tb-00-0040384",
+     "name": "Elijah Simmons",
+     "pos": "DT",
+     "role": "starter",
+     "rating": 60,
+     "snapPct": 0.21,
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dnimueujvnjhpcj7xpti",
+     "jersey": "92"
+    },
+    {
      "id": "tb-00-0034773",
      "name": "Vita Vea",
      "pos": "DT",
-     "role": "starter",
+     "role": "rotational",
      "rating": 75,
      "snapPct": 0.7,
      "prwr": 0.082,
      "note": "0.44 sacks/g · 21 QB hits in 16 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dbumwcqqltdqv9pxkno0",
      "jersey": "50"
-    },
-    {
-     "id": "tb-00-0031957",
-     "name": "Rakeem Nunez-Roches",
-     "pos": "DT",
-     "role": "rotational",
-     "rating": 68,
-     "snapPct": 0.3,
-     "prwr": 0.071,
-     "note": "0.50 sacks/g · 5 QB hits in 6 g",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/udm7hafj1u08xj2blkta",
-     "jersey": "56"
     },
     {
      "id": "tb-00-0033914",
@@ -8742,7 +8738,7 @@
     "passEfficiency": 9,
     "rushEfficiency": 7.2,
     "explosiveness": 8,
-    "qb": 9.76,
+    "qb": 9.75,
     "pbwr": 0.643,
     "slotEfficiency": 9.5,
     "teSpeed": 8.69,
@@ -9055,7 +9051,7 @@
     "passEfficiency": 6.7,
     "rushEfficiency": 4.5,
     "explosiveness": 6,
-    "qb": 8.06,
+    "qb": 8,
     "pbwr": 0.583,
     "slotEfficiency": 5.5,
     "teSpeed": 5.23,
@@ -9364,7 +9360,7 @@
     "passEfficiency": 6.7,
     "rushEfficiency": 8,
     "explosiveness": 6.7,
-    "qb": 8.31,
+    "qb": 8.25,
     "pbwr": 0.623,
     "slotEfficiency": 7,
     "teSpeed": 4.42,
