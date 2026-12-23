@@ -19,7 +19,7 @@ import path from 'node:path';
 import process from 'node:process';
 import { GENERIC_LEAGUES, profileFor, type LeagueMeta } from '../../src/sports/types';
 import type { SportGame, SportGroup, SportPredictionRecord, SportPredictionsFile, SportScheduleFile, SportTeam, SportTeamsFile } from '../../src/sports/feed';
-import { loadRange, loadTeams, type EspnEvent } from './espn';
+import { discoverDivision, loadRange, loadTeams, type EspnEvent } from './espn';
 import { reconcileMembers } from './members';
 import { isPostseason, seriesFromGames, simulateBracket, type BracketTeam } from './bracket';
 import { buildRatings } from './ratings';
@@ -190,21 +190,31 @@ async function buildLeague(meta: LeagueMeta): Promise<void> {
   const from = new Date(now); from.setUTCDate(from.getUTCDate() - LOOKBACK_DAYS);
   const to = new Date(now); to.setUTCDate(to.getUTCDate() + HORIZON_DAYS + 8);
   /*
-   * The division the scoreboard should serve. Read off the teams rather than
-   * written down here: a team's group is its conference, and that conference's
-   * parent is the division. Without it ESPN's college scoreboards hand back
-   * only the games involving ranked teams, which is why every college league in
-   * this feed was carrying about a tenth of its real schedule.
+   * The division filter, found by asking rather than by reasoning about ESPN's
+   * JSON. Without one, its college scoreboards serve only the games involving
+   * ranked teams — about fifteen a day where a real slate is well over a
+   * hundred, which is why every college league here was carrying roughly a
+   * tenth of its schedule.
    *
-   * The commonest value wins, so one team filed oddly cannot decide it, and a
-   * league whose teams carry no parent (every professional one) passes null and
-   * asks exactly as it always has.
+   * Only the college leagues are probed. That their scoreboards need a division
+   * is structural; which number means Division I is not something to remember,
+   * so three extra requests settle it on the evidence and the run prints what
+   * won. A professional league is never probed and asks exactly as it always
+   * has.
    */
-  const divisions = new Map<string, number>();
-  for (const t of teams) if (t.divisionId) divisions.set(t.divisionId, (divisions.get(t.divisionId) ?? 0) + 1);
-  const division = [...divisions.entries()].sort((a, b) => b[1] - a[1])[0] ?? null;
-  const divisionGroup = division && division[1] >= teams.length / 2 ? division[0] : null;
-  if (divisionGroup) console.log(`  asking the scoreboard for division ${divisionGroup} (${division![1]}/${teams.length} teams agree)`);
+  let divisionGroup: string | null = null;
+  if (/college|ncaa/i.test(meta.espn as string)) {
+    // A recent Saturday: the busiest day college sport has, and the one where a
+    // filtered slate differs most obviously from a whole one.
+    const probe = new Date(now);
+    probe.setUTCDate(probe.getUTCDate() - ((probe.getUTCDay() + 1) % 7) - 1);
+    const key = probe.toISOString().slice(0, 10).replace(/-/g, '');
+    const found = await discoverDivision(meta.espn as string, key);
+    divisionGroup = found.groups;
+    console.log(divisionGroup
+      ? `  division ${divisionGroup} serves the whole slate: ${found.baseline} games on ${key} unfiltered, ${found.best} with it`
+      : `  no division filter helped on ${key} (${found.baseline} games either way) — asking unfiltered`);
+  }
 
   const range = await loadRange(meta.espn as string, from, to, 14, divisionGroup);
   const events = range.events;

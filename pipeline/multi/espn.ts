@@ -495,6 +495,47 @@ function chunksFor(from: Date, to: Date, g: Granularity, chunkDays: number): str
   return out;
 }
 
+/**
+ * Find the `groups` value that makes a college scoreboard serve its whole
+ * slate, by asking.
+ *
+ * The first attempt at this read the division off the team payload — a team's
+ * conference, and that conference's parent. It was a reasonable guess about the
+ * shape of ESPN's JSON and it was wrong: no league resolved anything, the line
+ * never printed, and college basketball stayed exactly where it was. College
+ * baseball improved in the same run for an unrelated reason, which is the sort
+ * of coincidence that turns a wrong explanation into a believed one.
+ *
+ * So this does not reason about the payload at all. It asks the scoreboard for
+ * one busy day with no filter, asks again with each candidate, and keeps
+ * whichever answers with materially more games. If none does, it returns null
+ * and the league is read exactly as it always was. A wrong candidate costs one
+ * request and is discarded on the evidence; a right one is proved before it is
+ * used, and the run says which won.
+ */
+export async function discoverDivision(
+  path: string,
+  probeDate: string,
+  candidates: string[] = ['50', '80', '90'],
+): Promise<{ groups: string | null; baseline: number; best: number }> {
+  const count = async (groups: string | null) => {
+    try { return (await loadScoreboard(path, probeDate, SCOREBOARD_LIMIT, groups)).length; }
+    catch { return -1; }
+  };
+  const baseline = await count(null);
+  if (baseline < 0) return { groups: null, baseline: 0, best: 0 };
+
+  let bestGroups: string | null = null;
+  let best = baseline;
+  for (const c of candidates) {
+    const n = await count(c);
+    // A clear margin, not a nose: a filter that changes nothing is not the one,
+    // and one or two extra games is noise rather than a division.
+    if (n > best * 1.2 && n > best + 3) { best = n; bestGroups = c; }
+  }
+  return { groups: bestGroups, baseline, best };
+}
+
 export async function loadRange(
   path: string,
   from: Date,

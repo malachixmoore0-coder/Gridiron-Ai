@@ -12,7 +12,7 @@
  * So the three cases are pinned here against a fake scoreboard: the feed
  * refusing, the feed answering with no games, and the feed answering with some.
  */
-import { loadRange, SCOREBOARD_LIMIT, ScoreboardUnavailable } from '../pipeline/multi/espn';
+import { discoverDivision, loadRange, SCOREBOARD_LIMIT, ScoreboardUnavailable } from '../pipeline/multi/espn';
 
 let failures = 0;
 const check = (ok: boolean, what: string) => {
@@ -119,6 +119,65 @@ asked = []; askedGroups = [];
 stub('games');
 await loadRange('baseball/mlb', from, to);
 check(askedGroups.every((g) => g === null), 'a league without one asks exactly as it always did');
+
+// ---- finding the division by asking ----------------------------------------
+// The first version of this reasoned about ESPN's team payload and was simply
+// wrong about its shape, so nothing fired and nothing said so. Asking cannot be
+// wrong about the shape: the filter that returns more games wins, or none does.
+{
+  // A feed where groups=50 unlocks the full slate and the others do nothing.
+  globalThis.fetch = (async (url: string) => {
+    const g = new URL(url).searchParams.get('groups');
+    const n = g === '50' ? 120 : 14;
+    return { ok: true, status: 200, json: async () => ({
+      events: Array.from({ length: n }, (_, i) => ({
+        id: `${g ?? 'none'}-${i}`, date: '2026-12-20T23:05Z',
+        competitions: [{ date: '2026-12-20T23:05Z', status: { type: { state: 'pre', completed: false } },
+          venue: { fullName: 'Arena', address: { city: 'Town' } },
+          competitors: [{ homeAway: 'home', team: { id: '10', abbreviation: 'HOM' } }, { homeAway: 'away', team: { id: '20', abbreviation: 'AWY' } }] }],
+      })),
+    }) } as Response;
+  }) as typeof fetch;
+  const found = await discoverDivision('basketball/mens-college-basketball', '20261220');
+  check(found.groups === '50', `the division that serves the whole slate is found (${found.groups})`);
+  check(found.baseline === 14 && found.best === 120, `and the evidence for it is reported (${found.baseline} -> ${found.best})`);
+}
+{
+  // A feed where no filter changes anything: nothing must be adopted.
+  globalThis.fetch = (async () => ({ ok: true, status: 200, json: async () => ({
+    events: Array.from({ length: 30 }, (_, i) => ({
+      id: `x${i}`, date: '2026-12-20T23:05Z',
+      competitions: [{ date: '2026-12-20T23:05Z', status: { type: { state: 'pre', completed: false } },
+        venue: { fullName: 'Arena', address: { city: 'Town' } },
+        competitors: [{ homeAway: 'home', team: { id: '10', abbreviation: 'HOM' } }, { homeAway: 'away', team: { id: '20', abbreviation: 'AWY' } }] }],
+    })),
+  }) }) as Response) as typeof fetch;
+  const none = await discoverDivision('baseball/mlb', '20261220');
+  check(none.groups === null, 'a filter that changes nothing is not adopted');
+}
+{
+  // A nose ahead is noise, not a division.
+  globalThis.fetch = (async (url: string) => {
+    const g = new URL(url).searchParams.get('groups');
+    const n = g === '50' ? 32 : 30;
+    return { ok: true, status: 200, json: async () => ({
+      events: Array.from({ length: n }, (_, i) => ({
+        id: `${g ?? 'none'}-${i}`, date: '2026-12-20T23:05Z',
+        competitions: [{ date: '2026-12-20T23:05Z', status: { type: { state: 'pre', completed: false } },
+          venue: { fullName: 'Arena', address: { city: 'Town' } },
+          competitors: [{ homeAway: 'home', team: { id: '10', abbreviation: 'HOM' } }, { homeAway: 'away', team: { id: '20', abbreviation: 'AWY' } }] }],
+      })),
+    }) } as Response;
+  }) as typeof fetch;
+  const narrow = await discoverDivision('basketball/mens-college-basketball', '20261220');
+  check(narrow.groups === null, `two games more is noise, not a division (${narrow.groups})`);
+}
+{
+  // A feed that refuses the probe entirely must not claim to have found one.
+  globalThis.fetch = (async () => ({ ok: false, status: 503, json: async () => ({}) }) as Response) as typeof fetch;
+  const dead2 = await discoverDivision('basketball/mens-college-basketball', '20261220');
+  check(dead2.groups === null, 'a refusing feed yields no division rather than a guess');
+}
 
 globalThis.fetch = realFetch;
   console.log(failures ? `\n${failures} check(s) FAILED` : '\nAll feed checks passed.');
