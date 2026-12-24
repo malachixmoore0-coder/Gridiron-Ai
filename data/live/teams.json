@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T01:31:48.988Z",
+ "generatedAt": "2026-12-24T10:33:26.622Z",
  "season": 2026,
  "week": 16,
  "phase": "regular",
@@ -2433,6 +2433,8 @@
      "snapPct": 0.61,
      "prwr": 0.082,
      "note": "0.38 sacks/g · 18 QB hits in 16 g",
+     "reported": "out",
+     "reportNote": "Reserve list (IR)",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gmc2bdwzpvi0bkklmpjw",
      "jersey": "95"
     },
@@ -2650,6 +2652,8 @@
      "targetShare": 0.063,
      "tprr": 0.161,
      "note": "0.32 EPA/target on 39 tgt/season",
+     "reported": "questionable",
+     "reportNote": "Abdomen · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nwfuoyhr6o2urgwox2nb",
      "jersey": "1"
     },
@@ -2675,6 +2679,8 @@
      "snapPct": 0.22,
      "targetShare": 0.018,
      "tprr": 0.087,
+     "reported": "out",
+     "reportNote": "Concussion · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bbmetjgefc5y3xo4f7pc",
      "jersey": "83"
     },
@@ -2709,6 +2715,8 @@
      "snapPct": 0.95,
      "prwr": 0.07,
      "note": "0.38 sacks/g · 8 QB hits in 12 g",
+     "reported": "out",
+     "reportNote": "Hand · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/epsdr0zqlm2vrhizwama",
      "jersey": "39"
     },
@@ -2733,6 +2741,8 @@
      "snapPct": 0.66,
      "prwr": 0.07,
      "note": "0.17 sacks/g · 6 QB hits in 9 g",
+     "reported": "out",
+     "reportNote": "Hip · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eq4tm507scoqfdmk96fc",
      "jersey": "72"
     },
@@ -3460,7 +3470,7 @@
     "qb": 4,
     "pbwr": 0.619,
     "slotEfficiency": 4,
-    "teSpeed": 4.22,
+    "teSpeed": 4.42,
     "vsFront": {
      "4-3": 4,
      "3-4": 4.8,
@@ -4388,7 +4398,7 @@
     "qb": 6.5,
     "pbwr": 0.686,
     "slotEfficiency": 7.1,
-    "teSpeed": 4.02,
+    "teSpeed": 4.22,
     "vsFront": {
      "4-3": 6,
      "3-4": 5.3,
@@ -5049,17 +5059,17 @@
      "jersey": "18"
     },
     {
-     "id": "phi-00-0034844",
-     "name": "Saquon Barkley",
+     "id": "phi-00-0038555",
+     "name": "Tank Bigsby",
      "pos": "RB",
      "role": "starter",
-     "rating": 49,
-     "snapPct": 0.4,
-     "targetShare": 0.028,
-     "tprr": 0.073,
-     "note": "4.2 YPC · -10.47 EPA/season",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qcayrzjpura2zydszonh",
-     "jersey": "26"
+     "rating": 80,
+     "snapPct": 0.24,
+     "targetShare": 0.009,
+     "tprr": 0.04,
+     "note": "4.8 YPC · -1.67 EPA/season",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vfkdjfpiyrcuzahrmfvn",
+     "jersey": "8"
     },
     {
      "id": "phi-00-0039746",
@@ -5071,6 +5081,8 @@
      "targetShare": 0.022,
      "tprr": 0.057,
      "note": "3.5 YPC · -7.57 EPA/season",
+     "reported": "out",
+     "reportNote": "Abdomen · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pvpaepncsdfgzdubkuhg",
      "jersey": "28"
     },
@@ -5122,6 +5134,8 @@
      "targetShare": 0.087,
      "tprr": 0.134,
      "note": "0.16 EPA/target on 29 tgt/season",
+     "reported": "out",
+     "reportNote": "Knee · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pe71oe4eoyyfnq80fkxc",
      "jersey": "80"
     },
@@ -5206,6 +5220,8 @@
      "snapPct": 0.78,
      "prwr": 0.099,
      "note": "0.55 sacks/g · 19 QB hits in 20 g",
+     "reported": "questionable",
+     "reportNote": "Neck · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lzctlmzr184bc1mix5qs",
      "jersey": "98"
     },
@@ -5314,7 +5330,7 @@
     "qb": 8.75,
     "pbwr": 0.627,
     "slotEfficiency": 6.5,
-    "teSpeed": 5.03,
+    "teSpeed": 4.02,
     "vsFront": {
      "4-3": 7.6,
      "3-4": 7.7,
@@ -5439,23 +5455,10 @@
      "jersey": "18"
     },
     {
-     "id": "dal-00-0038041",
-     "name": "Jake Ferguson",
-     "pos": "TE",
-     "role": "starter",
-     "rating": 74,
-     "snapPct": 0.56,
-     "targetShare": 0.045,
-     "tprr": 0.086,
-     "note": "0.11 EPA/target on 65 tgt/season",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xpykb0tbosfwsn6dqstb",
-     "jersey": "87"
-    },
-    {
      "id": "dal-00-0039530",
      "name": "Brevyn Spann-Ford",
      "pos": "TE",
-     "role": "rotational",
+     "role": "starter",
      "rating": 61,
      "snapPct": 0.57,
      "targetShare": 0.053,
@@ -5463,6 +5466,19 @@
      "note": "0.11 EPA/target on 23 tgt/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sko2pmuqociwa92ep1ad",
      "jersey": "89"
+    },
+    {
+     "id": "dal-00-0038547",
+     "name": "Luke Schoonmaker",
+     "pos": "TE",
+     "role": "rotational",
+     "rating": 66,
+     "snapPct": 0.21,
+     "targetShare": 0.012,
+     "tprr": 0.059,
+     "note": "0.25 EPA/target on 15 tgt/season",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/g1slhy5joxxfeudlzrh9",
+     "jersey": "86"
     },
     {
      "id": "dal-00-0036036",
@@ -7499,7 +7515,7 @@
     "qb": 4.25,
     "pbwr": 0.68,
     "slotEfficiency": 2.9,
-    "teSpeed": 4.63,
+    "teSpeed": 4.83,
     "vsFront": {
      "4-3": 4.3,
      "3-4": 4,
@@ -8433,7 +8449,7 @@
     "qb": 4.5,
     "pbwr": 0.643,
     "slotEfficiency": 3.7,
-    "teSpeed": 4.83,
+    "teSpeed": 5.03,
     "vsFront": {
      "4-3": 4,
      "3-4": 4.8,
@@ -8648,6 +8664,8 @@
      "snapPct": 0.7,
      "prwr": 0.082,
      "note": "0.44 sacks/g · 21 QB hits in 16 g",
+     "reported": "out",
+     "reportNote": "Reserve list (IR)",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dbumwcqqltdqv9pxkno0",
      "jersey": "50"
     },
@@ -9363,7 +9381,7 @@
     "qb": 8.25,
     "pbwr": 0.623,
     "slotEfficiency": 7,
-    "teSpeed": 4.42,
+    "teSpeed": 4.63,
     "vsFront": {
      "4-3": 5.9,
      "3-4": 7.8,
