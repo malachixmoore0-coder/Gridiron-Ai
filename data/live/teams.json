@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T01:24:15.617Z",
+ "generatedAt": "2026-12-25T10:42:54.842Z",
  "season": 2026,
  "week": 16,
  "phase": "regular",
@@ -49,7 +49,7 @@
     "teSpeed": 7.88,
     "vsFront": {
      "4-3": 7.8,
-     "3-4": 7.8,
+     "3-4": 7.9,
      "Multiple": 7.8
     },
     "vsCoverage": {
@@ -61,8 +61,8 @@
     }
    },
    "defense": {
-    "passDefense": 6.2,
-    "rushDefense": 3.3,
+    "passDefense": 6.1,
+    "rushDefense": 3.2,
     "prwr": 0.459,
     "nickelCorner": 5.9,
     "lbCoverage": 6.3,
@@ -227,6 +227,8 @@
      "snapPct": 0.71,
      "prwr": 0.105,
      "note": "0.83 sacks/g · 57 QB hits in 23 g",
+     "reported": "questionable",
+     "reportNote": "Knee · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cyhqf4lgtizbm9j7lged",
      "jersey": "15"
     },
@@ -341,9 +343,9 @@
     "baseCoverage": "Cover-3",
     "thirdDownOff": 0.331,
     "thirdDownDef": 0.546,
-    "fourthDownGoRate": 0.771,
+    "fourthDownGoRate": 0.77,
     "redZoneTd": 0.507,
-    "redZoneAggression": 4.9,
+    "redZoneAggression": 5,
     "halftimeAdjust": 4.6,
     "playActionRate": 0.239,
     "passRate": 0.501,
@@ -358,7 +360,7 @@
     "slotEfficiency": 3.9,
     "teSpeed": 5.44,
     "vsFront": {
-     "4-3": 3.9,
+     "4-3": 4,
      "3-4": 2.9,
      "Multiple": 3.8
     },
@@ -372,7 +374,7 @@
    },
    "defense": {
     "passDefense": 3.2,
-    "rushDefense": 4.7,
+    "rushDefense": 4.6,
     "prwr": 0.403,
     "nickelCorner": 4,
     "lbCoverage": 3.2,
@@ -961,7 +963,7 @@
     "baseCoverage": "Cover-1",
     "thirdDownOff": 0.353,
     "thirdDownDef": 0.621,
-    "fourthDownGoRate": 0.726,
+    "fourthDownGoRate": 0.725,
     "redZoneTd": 0.451,
     "redZoneAggression": 4.1,
     "halftimeAdjust": 5.6,
@@ -978,7 +980,7 @@
     "slotEfficiency": 5.2,
     "teSpeed": 5.64,
     "vsFront": {
-     "4-3": 4.8,
+     "4-3": 4.9,
      "3-4": 4.4,
      "Multiple": 4.6
     },
@@ -1274,7 +1276,7 @@
     "fourthDownGoRate": 0.791,
     "redZoneTd": 0.573,
     "redZoneAggression": 5.7,
-    "halftimeAdjust": 3.9,
+    "halftimeAdjust": 3.8,
     "playActionRate": 0.244,
     "passRate": 0.528,
     "pace": 60.7
@@ -1301,14 +1303,14 @@
     }
    },
    "defense": {
-    "passDefense": 5.2,
+    "passDefense": 5.1,
     "rushDefense": 6.2,
     "prwr": 0.439,
     "nickelCorner": 5.6,
     "lbCoverage": 6.2,
     "secondaryAdjust": 4.1,
     "blitzRate": 0.288,
-    "takeaways": 3.6
+    "takeaways": 3.7
    },
    "players": [
     {
@@ -1619,7 +1621,7 @@
     "lbCoverage": 3.9,
     "secondaryAdjust": 4.8,
     "blitzRate": 0.183,
-    "takeaways": 5.9
+    "takeaways": 6
    },
    "players": [
     {
@@ -1638,7 +1640,7 @@
      "name": "Joe Flacco",
      "pos": "QB",
      "role": "depth",
-     "rating": 57,
+     "rating": 58,
      "snapPct": 0.06,
      "note": "-0.09 EPA/dropback · -2.9 CPOE · 436 dropbacks",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dre1d2f2d6dxqohzn5l2",
@@ -1654,6 +1656,8 @@
      "targetShare": 0.128,
      "tprr": 0.198,
      "note": "4.2 YPC · -9.85 EPA/season",
+     "reported": "questionable",
+     "reportNote": "Ankle · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tch3y6jlj7khvyi9jg0c",
      "jersey": "30"
     },
@@ -1815,6 +1819,8 @@
      "snapPct": 0.61,
      "prwr": 0.082,
      "note": "0.44 sacks/g · 22 QB hits in 17 g",
+     "reported": "questionable",
+     "reportNote": "Not injury related - resting player · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pkrndcps9i443i4wyshq",
      "jersey": "93"
     },
@@ -1905,7 +1911,7 @@
     "passEfficiency": 4.1,
     "rushEfficiency": 3.7,
     "explosiveness": 3.8,
-    "qb": 3,
+    "qb": 3.25,
     "pbwr": 0.529,
     "slotEfficiency": 4.5,
     "teSpeed": 7.06,
@@ -1938,7 +1944,7 @@
      "name": "Shedeur Sanders",
      "pos": "QB",
      "role": "starter",
-     "rating": 58,
+     "rating": 59,
      "snapPct": 0.58,
      "note": "-0.12 EPA/dropback · -1.1 CPOE · 359 dropbacks",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/joe08hz6to2madpko8zl",
@@ -1973,7 +1979,7 @@
      "name": "Raheim Sanders",
      "pos": "RB",
      "role": "rotational",
-     "rating": 79,
+     "rating": 80,
      "snapPct": 0.29,
      "targetShare": 0.024,
      "tprr": 0.09,
@@ -2168,7 +2174,7 @@
      "name": "Andre Szmyt",
      "pos": "K",
      "role": "starter",
-     "rating": 83,
+     "rating": 84,
      "snapPct": 0.03,
      "note": "53/59 FG",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tkah6glpysuyq2a54gts",
@@ -2216,7 +2222,7 @@
    "offense": {
     "passEfficiency": 4.1,
     "rushEfficiency": 6.1,
-    "explosiveness": 5,
+    "explosiveness": 5.1,
     "qb": 5,
     "pbwr": 0.625,
     "slotEfficiency": 4.7,
@@ -2238,7 +2244,7 @@
     "passDefense": 6.7,
     "rushDefense": 7.3,
     "prwr": 0.405,
-    "nickelCorner": 7.2,
+    "nickelCorner": 7.1,
     "lbCoverage": 5.8,
     "secondaryAdjust": 6.7,
     "blitzRate": 0.302,
@@ -2405,7 +2411,7 @@
      "name": "Alex Highsmith",
      "pos": "EDGE",
      "role": "rotational",
-     "rating": 93,
+     "rating": 94,
      "snapPct": 0.63,
      "prwr": 0.104,
      "note": "0.88 sacks/g · 31 QB hits in 17 g",
@@ -2425,18 +2431,16 @@
      "jersey": "97"
     },
     {
-     "id": "pit-00-0039110",
-     "name": "Keeanu Benton",
+     "id": "pit-00-0040188",
+     "name": "Yahya Black",
      "pos": "DT",
      "role": "rotational",
-     "rating": 71,
-     "snapPct": 0.61,
-     "prwr": 0.082,
-     "note": "0.38 sacks/g · 18 QB hits in 16 g",
-     "reported": "out",
-     "reportNote": "Reserve list (IR)",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gmc2bdwzpvi0bkklmpjw",
-     "jersey": "95"
+     "rating": 45,
+     "snapPct": 0.42,
+     "prwr": 0.064,
+     "note": "0.10 sacks/g · 5 QB hits in 10 g",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ndy8wevnmpdrin3espb5",
+     "jersey": "94"
     },
     {
      "id": "pit-00-0036323",
@@ -2465,7 +2469,7 @@
      "name": "Jaquan Brisker",
      "pos": "S",
      "role": "starter",
-     "rating": 70,
+     "rating": 71,
      "snapPct": 0.98,
      "note": "14 PBU · 3 INT in 14 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ng47khcomgkkfrmelstp",
@@ -2514,27 +2518,27 @@
     "offScheme": "Vertical",
     "defFront": "4-3",
     "baseCoverage": "Cover-3",
-    "thirdDownOff": 0.397,
-    "thirdDownDef": 0.623,
-    "fourthDownGoRate": 0.669,
-    "redZoneTd": 0.517,
+    "thirdDownOff": 0.395,
+    "thirdDownDef": 0.635,
+    "fourthDownGoRate": 0.67,
+    "redZoneTd": 0.525,
     "redZoneAggression": 4.3,
     "halftimeAdjust": 5.4,
     "playActionRate": 0.213,
-    "passRate": 0.611,
-    "pace": 66.9
+    "passRate": 0.599,
+    "pace": 67
    },
    "offense": {
-    "passEfficiency": 6.2,
-    "rushEfficiency": 2.8,
+    "passEfficiency": 6.1,
+    "rushEfficiency": 2.9,
     "explosiveness": 4.5,
     "qb": 7.25,
     "pbwr": 0.646,
-    "slotEfficiency": 5.8,
+    "slotEfficiency": 5.6,
     "teSpeed": 6.45,
     "vsFront": {
      "4-3": 4.7,
-     "3-4": 6.3,
+     "3-4": 6,
      "Multiple": 4.6
     },
     "vsCoverage": {
@@ -2546,14 +2550,14 @@
     }
    },
    "defense": {
-    "passDefense": 7,
-    "rushDefense": 5.6,
-    "prwr": 0.424,
-    "nickelCorner": 6.5,
-    "lbCoverage": 7.7,
+    "passDefense": 7.2,
+    "rushDefense": 5.8,
+    "prwr": 0.423,
+    "nickelCorner": 6.6,
+    "lbCoverage": 7.8,
     "secondaryAdjust": 5.4,
     "blitzRate": 0.259,
-    "takeaways": 4.9
+    "takeaways": 4.6
    },
    "players": [
     {
@@ -2563,7 +2567,7 @@
      "role": "starter",
      "rating": 83,
      "snapPct": 0.99,
-     "note": "0.07 EPA/dropback · 0.5 CPOE · 994 dropbacks",
+     "note": "0.07 EPA/dropback · 0.4 CPOE · 1022 dropbacks",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tt4zrtxlhifaljhj0rn7",
      "jersey": "7"
     },
@@ -2585,9 +2589,9 @@
      "role": "starter",
      "rating": 44,
      "snapPct": 0.57,
-     "targetShare": 0.068,
-     "tprr": 0.128,
-     "note": "3.6 YPC · -15.98 EPA/season",
+     "targetShare": 0.067,
+     "tprr": 0.127,
+     "note": "3.6 YPC · -16.1 EPA/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ksk0fjj4bl9jvfh2s0rm",
      "jersey": "4"
     },
@@ -2596,11 +2600,11 @@
      "name": "Emari Demercado",
      "pos": "RB",
      "role": "rotational",
-     "rating": 81,
+     "rating": 77,
      "snapPct": 0.12,
-     "targetShare": 0.01,
-     "tprr": 0.087,
-     "note": "6.1 YPC · -5.9 EPA/season",
+     "targetShare": 0.012,
+     "tprr": 0.109,
+     "note": "5.7 YPC · -6.36 EPA/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wojuvwuzqhesa93iwlzd",
      "jersey": "21"
     },
@@ -2609,11 +2613,11 @@
      "name": "Nico Collins",
      "pos": "WR",
      "role": "starter",
-     "rating": 92,
+     "rating": 91,
      "snapPct": 0.79,
      "targetShare": 0.147,
      "tprr": 0.2,
-     "note": "0.26 EPA/target on 106 tgt/season",
+     "note": "0.24 EPA/target on 109 tgt/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pyevyueqikk1vbkh9ju1",
      "jersey": "12"
     },
@@ -2625,7 +2629,7 @@
      "rating": 60,
      "snapPct": 0.03,
      "targetShare": 0.002,
-     "tprr": 0.058,
+     "tprr": 0.055,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u7sld8wi9r3sllo3b5yk",
      "jersey": "88"
     },
@@ -2634,11 +2638,11 @@
      "name": "Xavier Hutchinson",
      "pos": "WR",
      "role": "starter",
-     "rating": 69,
+     "rating": 64,
      "snapPct": 0.66,
-     "targetShare": 0.134,
-     "tprr": 0.218,
-     "note": "0.09 EPA/target on 70 tgt/season",
+     "targetShare": 0.137,
+     "tprr": 0.221,
+     "note": "0.06 EPA/target on 73 tgt/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ozdgoi4ync5i38s1fpb7",
      "jersey": "19"
     },
@@ -2649,8 +2653,8 @@
      "role": "rotational",
      "rating": 79,
      "snapPct": 0.42,
-     "targetShare": 0.063,
-     "tprr": 0.161,
+     "targetShare": 0.06,
+     "tprr": 0.152,
      "note": "0.32 EPA/target on 39 tgt/season",
      "reported": "questionable",
      "reportNote": "Abdomen · Questionable",
@@ -2664,8 +2668,8 @@
      "role": "starter",
      "rating": 87,
      "snapPct": 0.58,
-     "targetShare": 0.116,
-     "tprr": 0.215,
+     "targetShare": 0.112,
+     "tprr": 0.207,
      "note": "0.2 EPA/target on 90 tgt/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hikxxqqislrmtqirbua5",
      "jersey": "86"
@@ -2677,8 +2681,8 @@
      "role": "rotational",
      "rating": 67,
      "snapPct": 0.22,
-     "targetShare": 0.018,
-     "tprr": 0.087,
+     "targetShare": 0.017,
+     "tprr": 0.082,
      "reported": "out",
      "reportNote": "Concussion · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bbmetjgefc5y3xo4f7pc",
@@ -2728,7 +2732,7 @@
      "rating": 94,
      "snapPct": 0.74,
      "prwr": 0.113,
-     "note": "0.90 sacks/g · 49 QB hits in 26 g",
+     "note": "0.91 sacks/g · 50 QB hits in 27 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ar9k2r2btzzb10zc0xja",
      "jersey": "51"
     },
@@ -2774,9 +2778,9 @@
      "name": "Kamari Lassiter",
      "pos": "CB",
      "role": "starter",
-     "rating": 79,
+     "rating": 77,
      "snapPct": 1,
-     "note": "32 PBU · 6 INT in 24 g",
+     "note": "33 PBU · 6 INT in 25 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sv9troecdibo5fbjwa64",
      "jersey": "3"
     },
@@ -2785,9 +2789,9 @@
      "name": "Calen Bullock",
      "pos": "S",
      "role": "starter",
-     "rating": 93,
+     "rating": 90,
      "snapPct": 0.98,
-     "note": "19 PBU · 7 INT in 15 g",
+     "note": "20 PBU · 7 INT in 16 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/idt9btvxildag5quk1ad",
      "jersey": "2"
     },
@@ -2796,15 +2800,15 @@
      "name": "Ka'imi Fairbairn",
      "pos": "K",
      "role": "starter",
-     "rating": 88,
+     "rating": 83,
      "snapPct": 0.03,
-     "note": "74/81 FG",
+     "note": "75/84 FG",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nbrs7doetqydf2rzhjjl",
      "jersey": "15"
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-   "record": "5-9"
+   "record": "6-9"
   },
   {
    "id": "ind",
@@ -2833,7 +2837,7 @@
     "baseCoverage": "Cover-2",
     "thirdDownOff": 0.376,
     "thirdDownDef": 0.643,
-    "fourthDownGoRate": 0.737,
+    "fourthDownGoRate": 0.736,
     "redZoneTd": 0.592,
     "redZoneAggression": 5.4,
     "halftimeAdjust": 4.9,
@@ -3058,16 +3062,15 @@
      "jersey": "95"
     },
     {
-     "id": "ind-00-0035674",
-     "name": "Jerry Tillery",
+     "id": "ind-00-0035026",
+     "name": "Kevin Givens",
      "pos": "DT",
      "role": "rotational",
-     "rating": 86,
-     "snapPct": 0.37,
-     "prwr": 0.066,
-     "note": "0.83 sacks/g · 3 QB hits in 3 g",
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/adkznhyv3d6vkrnlyzbl",
-     "jersey": "94"
+     "rating": 60,
+     "snapPct": 0.26,
+     "prwr": 0.065,
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dpbmpsyvi88lpb4xebly",
+     "jersey": "74"
     },
     {
      "id": "ind-00-0041518",
@@ -3311,15 +3314,17 @@
      "jersey": "87"
     },
     {
-     "id": "jax-00-0034817",
-     "name": "Geron Christian",
+     "id": "jax-00-0036655",
+     "name": "Cole Van Lanen",
      "pos": "LT",
      "role": "starter",
      "rating": 68,
-     "snapPct": 0.35,
+     "snapPct": 0.91,
      "pbwr": 0.829,
-     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/op7pv7rqvcvolr41t285",
-     "jersey": "79"
+     "reported": "out",
+     "reportNote": "Reserve list (IR)",
+     "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oe5pfxi1iqbeskvwciii",
+     "jersey": "70"
     },
     {
      "id": "jax-00-0041050",
@@ -3373,7 +3378,7 @@
      "name": "Jordan Davis",
      "pos": "DT",
      "role": "rotational",
-     "rating": 79,
+     "rating": 80,
      "snapPct": 0.51,
      "prwr": 0.072,
      "note": "0.60 sacks/g · 11 QB hits in 10 g",
@@ -3418,7 +3423,7 @@
      "name": "Cam Little",
      "pos": "K",
      "role": "starter",
-     "rating": 85,
+     "rating": 87,
      "snapPct": 0.03,
      "note": "61/67 FG",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mc9goepr7mglrx6ek1fi",
@@ -3691,7 +3696,7 @@
      "name": "Anthony Hill Jr.",
      "pos": "LB",
      "role": "starter",
-     "rating": 73,
+     "rating": 74,
      "snapPct": 0.99,
      "note": "1 sacks · 3 PBU · 0 INT in 5 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rcozyv4kil96dw8aovh4",
@@ -3779,7 +3784,7 @@
     "teSpeed": 9.09,
     "vsFront": {
      "4-3": 7,
-     "3-4": 6.5,
+     "3-4": 6.6,
      "Multiple": 6.5
     },
     "vsCoverage": {
@@ -3796,7 +3801,7 @@
     "prwr": 0.419,
     "nickelCorner": 8.9,
     "lbCoverage": 5,
-    "secondaryAdjust": 6.3,
+    "secondaryAdjust": 6.4,
     "blitzRate": 0.295,
     "takeaways": 4.6
    },
@@ -3919,7 +3924,7 @@
      "name": "Noah Gray",
      "pos": "TE",
      "role": "rotational",
-     "rating": 59,
+     "rating": 58,
      "snapPct": 0.6,
      "targetShare": 0.067,
      "tprr": 0.117,
@@ -4013,7 +4018,7 @@
      "name": "Nohl Williams",
      "pos": "CB",
      "role": "starter",
-     "rating": 78,
+     "rating": 79,
      "snapPct": 0.93,
      "note": "23 PBU · 3 INT in 16 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pf22yjk2vhk7gc6ogh8z",
@@ -4075,7 +4080,7 @@
     "baseCoverage": "Quarters",
     "thirdDownOff": 0.392,
     "thirdDownDef": 0.598,
-    "fourthDownGoRate": 0.58,
+    "fourthDownGoRate": 0.579,
     "redZoneTd": 0.545,
     "redZoneAggression": 3.8,
     "halftimeAdjust": 5.6,
@@ -4084,24 +4089,24 @@
     "pace": 64.6
    },
    "offense": {
-    "passEfficiency": 3.5,
+    "passEfficiency": 3.6,
     "rushEfficiency": 3.6,
     "explosiveness": 4.2,
     "qb": 4.75,
     "pbwr": 0.549,
-    "slotEfficiency": 4,
+    "slotEfficiency": 4.1,
     "teSpeed": 3,
     "vsFront": {
      "4-3": 3.8,
      "3-4": 3.2,
-     "Multiple": 3.5
+     "Multiple": 3.6
     },
     "vsCoverage": {
-     "Cover-1": 3.2,
-     "Cover-2": 3.7,
-     "Cover-3": 3.3,
-     "Quarters": 3.6,
-     "Cover-2 Man": 3.5
+     "Cover-1": 3.3,
+     "Cover-2": 3.8,
+     "Cover-3": 3.4,
+     "Quarters": 3.7,
+     "Cover-2 Man": 3.6
     }
    },
    "defense": {
@@ -4346,7 +4351,7 @@
      "name": "Cameron Dicker",
      "pos": "K",
      "role": "starter",
-     "rating": 87,
+     "rating": 88,
      "snapPct": 0.03,
      "note": "62/68 FG",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fvkop13kntnwv3amucpf",
@@ -4383,7 +4388,7 @@
     "baseCoverage": "Cover-1",
     "thirdDownOff": 0.378,
     "thirdDownDef": 0.627,
-    "fourthDownGoRate": 0.682,
+    "fourthDownGoRate": 0.681,
     "redZoneTd": 0.668,
     "redZoneAggression": 5.7,
     "halftimeAdjust": 6.4,
@@ -4474,7 +4479,7 @@
      "name": "Pat Bryant",
      "pos": "WR",
      "role": "starter",
-     "rating": 89,
+     "rating": 88,
      "snapPct": 0.62,
      "targetShare": 0.096,
      "tprr": 0.166,
@@ -4566,6 +4571,8 @@
      "rating": 83,
      "snapPct": 0.94,
      "pbwr": 0.936,
+     "reported": "questionable",
+     "reportNote": "Ankle · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fddsmma8dpk7kqufb6f1",
      "jersey": "69"
     },
@@ -4623,6 +4630,8 @@
      "rating": 53,
      "snapPct": 0.94,
      "note": "5 sacks · 8 PBU · 0 INT in 15 g",
+     "reported": "out",
+     "reportNote": "Ankle · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/majblawsimvtv3k2xd6j",
      "jersey": "49"
     },
@@ -4690,7 +4699,7 @@
     "baseCoverage": "Cover-3",
     "thirdDownOff": 0.4,
     "thirdDownDef": 0.518,
-    "fourthDownGoRate": 0.78,
+    "fourthDownGoRate": 0.779,
     "redZoneTd": 0.507,
     "redZoneAggression": 5,
     "halftimeAdjust": 5.8,
@@ -4707,7 +4716,7 @@
     "slotEfficiency": 5.2,
     "teSpeed": 8.48,
     "vsFront": {
-     "4-3": 4.3,
+     "4-3": 4.4,
      "3-4": 4,
      "Multiple": 3.6
     },
@@ -4995,46 +5004,46 @@
     "offScheme": "Spread",
     "defFront": "3-4",
     "baseCoverage": "Quarters",
-    "thirdDownOff": 0.357,
-    "thirdDownDef": 0.588,
-    "fourthDownGoRate": 0.801,
-    "redZoneTd": 0.664,
-    "redZoneAggression": 6.5,
+    "thirdDownOff": 0.346,
+    "thirdDownDef": 0.591,
+    "fourthDownGoRate": 0.782,
+    "redZoneTd": 0.644,
+    "redZoneAggression": 6.3,
     "halftimeAdjust": 3.3,
     "playActionRate": 0.192,
-    "passRate": 0.53,
+    "passRate": 0.522,
     "pace": 60.1
    },
    "offense": {
-    "passEfficiency": 4.3,
-    "rushEfficiency": 4,
-    "explosiveness": 3.6,
-    "qb": 3.5,
-    "pbwr": 0.61,
+    "passEfficiency": 4.1,
+    "rushEfficiency": 3.9,
+    "explosiveness": 3.5,
+    "qb": 3,
+    "pbwr": 0.611,
     "slotEfficiency": 3,
     "teSpeed": 7.67,
     "vsFront": {
-     "4-3": 3.5,
-     "3-4": 4.5,
-     "Multiple": 4
+     "4-3": 3.1,
+     "3-4": 4.4,
+     "Multiple": 3.8
     },
     "vsCoverage": {
-     "Cover-1": 3.8,
-     "Cover-2": 3.3,
-     "Cover-3": 3.8,
-     "Quarters": 3.5,
-     "Cover-2 Man": 3.4
+     "Cover-1": 3.5,
+     "Cover-2": 3,
+     "Cover-3": 3.5,
+     "Quarters": 3.2,
+     "Cover-2 Man": 3.1
     }
    },
    "defense": {
-    "passDefense": 5,
-    "rushDefense": 4.2,
-    "prwr": 0.404,
-    "nickelCorner": 5,
-    "lbCoverage": 5.8,
-    "secondaryAdjust": 4.1,
-    "blitzRate": 0.24,
-    "takeaways": 3
+    "passDefense": 5.1,
+    "rushDefense": 4.4,
+    "prwr": 0.403,
+    "nickelCorner": 5.3,
+    "lbCoverage": 5.6,
+    "secondaryAdjust": 4,
+    "blitzRate": 0.241,
+    "takeaways": 2.8
    },
    "players": [
     {
@@ -5042,9 +5051,9 @@
      "name": "Tanner McKee",
      "pos": "QB",
      "role": "starter",
-     "rating": 59,
+     "rating": 55,
      "snapPct": 0.67,
-     "note": "-0.12 EPA/dropback · -0.6 CPOE · 183 dropbacks",
+     "note": "-0.16 EPA/dropback · -1.6 CPOE · 212 dropbacks",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oveivzhzv13jrfvkp8zg",
      "jersey": "16"
     },
@@ -5065,9 +5074,9 @@
      "role": "starter",
      "rating": 80,
      "snapPct": 0.24,
-     "targetShare": 0.009,
-     "tprr": 0.04,
-     "note": "4.8 YPC · -1.67 EPA/season",
+     "targetShare": 0.012,
+     "tprr": 0.054,
+     "note": "4.9 YPC · -2.4 EPA/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vfkdjfpiyrcuzahrmfvn",
      "jersey": "8"
     },
@@ -5078,8 +5087,8 @@
      "role": "rotational",
      "rating": 49,
      "snapPct": 0.41,
-     "targetShare": 0.022,
-     "tprr": 0.057,
+     "targetShare": 0.021,
+     "tprr": 0.054,
      "note": "3.5 YPC · -7.57 EPA/season",
      "reported": "out",
      "reportNote": "Abdomen · Out",
@@ -5091,11 +5100,11 @@
      "name": "DeVonta Smith",
      "pos": "WR",
      "role": "starter",
-     "rating": 91,
+     "rating": 90,
      "snapPct": 0.85,
-     "targetShare": 0.16,
-     "tprr": 0.196,
-     "note": "0.25 EPA/target on 100 tgt/season",
+     "targetShare": 0.163,
+     "tprr": 0.201,
+     "note": "0.23 EPA/target on 104 tgt/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k724kq3hyv7jc0y9s03x",
      "jersey": "6"
     },
@@ -5106,8 +5115,8 @@
      "role": "starter",
      "rating": 60,
      "snapPct": 0.04,
-     "targetShare": 0.006,
-     "tprr": 0.146,
+     "targetShare": 0.005,
+     "tprr": 0.138,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jgvgr3prtme8ua28bfxi",
      "jersey": "85"
     },
@@ -5116,11 +5125,11 @@
      "name": "Makai Lemon",
      "pos": "WR",
      "role": "starter",
-     "rating": 74,
+     "rating": 73,
      "snapPct": 0.82,
-     "targetShare": 0.145,
-     "tprr": 0.185,
-     "note": "0.1 EPA/target on 78 tgt/season",
+     "targetShare": 0.149,
+     "tprr": 0.19,
+     "note": "0.09 EPA/target on 85 tgt/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ys2i2o7c0bl36xvlrojz",
      "jersey": "9"
     },
@@ -5131,8 +5140,8 @@
      "role": "rotational",
      "rating": 66,
      "snapPct": 0.68,
-     "targetShare": 0.087,
-     "tprr": 0.134,
+     "targetShare": 0.082,
+     "tprr": 0.127,
      "note": "0.16 EPA/target on 29 tgt/season",
      "reported": "out",
      "reportNote": "Knee · Out",
@@ -5144,11 +5153,11 @@
      "name": "Dallas Goedert",
      "pos": "TE",
      "role": "starter",
-     "rating": 90,
+     "rating": 91,
      "snapPct": 0.68,
      "targetShare": 0.082,
-     "tprr": 0.126,
-     "note": "0.33 EPA/target on 63 tgt/season",
+     "tprr": 0.127,
+     "note": "0.33 EPA/target on 65 tgt/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bafepstxu7vvxb9v5vua",
      "jersey": "88"
     },
@@ -5161,7 +5170,7 @@
      "snapPct": 0.28,
      "targetShare": 0.03,
      "tprr": 0.111,
-     "note": "-0.15 EPA/target on 16 tgt/season",
+     "note": "-0.19 EPA/target on 17 tgt/season",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/c9rjqit3q5tm9hzkm5ay",
      "jersey": "87"
     },
@@ -5172,7 +5181,7 @@
      "role": "starter",
      "rating": 74,
      "snapPct": 0.98,
-     "pbwr": 0.86,
+     "pbwr": 0.861,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/al7gzhilxxfwtflukyei",
      "jersey": "68"
     },
@@ -5183,7 +5192,7 @@
      "role": "starter",
      "rating": 74,
      "snapPct": 0.97,
-     "pbwr": 0.86,
+     "pbwr": 0.861,
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zkgccdubnxvforo1xaqt",
      "jersey": "69"
     },
@@ -5192,10 +5201,10 @@
      "name": "Nolan Smith",
      "pos": "EDGE",
      "role": "starter",
-     "rating": 74,
+     "rating": 72,
      "snapPct": 0.6,
      "prwr": 0.089,
-     "note": "0.61 sacks/g · 22 QB hits in 18 g",
+     "note": "0.58 sacks/g · 23 QB hits in 19 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mutic3dzmrlfruwqlgcb",
      "jersey": "3"
     },
@@ -5204,10 +5213,10 @@
      "name": "Arnold Ebiketie",
      "pos": "EDGE",
      "role": "rotational",
-     "rating": 49,
+     "rating": 48,
      "snapPct": 0.5,
      "prwr": 0.076,
-     "note": "0.25 sacks/g · 8 QB hits in 8 g",
+     "note": "0.22 sacks/g · 9 QB hits in 9 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jia6cmwobjo9tbywt3ml",
      "jersey": "17"
     },
@@ -5216,10 +5225,10 @@
      "name": "Jalen Carter",
      "pos": "DT",
      "role": "starter",
-     "rating": 82,
+     "rating": 79,
      "snapPct": 0.78,
      "prwr": 0.099,
-     "note": "0.55 sacks/g · 19 QB hits in 20 g",
+     "note": "0.52 sacks/g · 20 QB hits in 21 g",
      "reported": "questionable",
      "reportNote": "Neck · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lzctlmzr184bc1mix5qs",
@@ -5230,10 +5239,10 @@
      "name": "Moro Ojomo",
      "pos": "DT",
      "role": "rotational",
-     "rating": 80,
+     "rating": 78,
      "snapPct": 0.66,
      "prwr": 0.091,
-     "note": "0.44 sacks/g · 23 QB hits in 16 g",
+     "note": "0.41 sacks/g · 24 QB hits in 17 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pifqoqquxxvoqwah8khm",
      "jersey": "97"
     },
@@ -5242,9 +5251,9 @@
      "name": "Jihaad Campbell",
      "pos": "LB",
      "role": "starter",
-     "rating": 74,
+     "rating": 72,
      "snapPct": 0.87,
-     "note": "2 sacks · 4 PBU · 1 INT in 8 g",
+     "note": "2 sacks · 5 PBU · 1 INT in 9 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/njvl2eabvfekcqqa4jmq",
      "jersey": "11"
     },
@@ -5275,9 +5284,9 @@
      "name": "Jake Elliott",
      "pos": "K",
      "role": "starter",
-     "rating": 54,
+     "rating": 55,
      "snapPct": 0.03,
-     "note": "35/43 FG",
+     "note": "37/45 FG",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gxy1mhbnz1p2nufkg8qz",
      "jersey": "4"
     }
@@ -5286,7 +5295,7 @@
     "dal"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-   "record": "4-10"
+   "record": "4-11"
   },
   {
    "id": "dal",
@@ -5333,7 +5342,7 @@
     "teSpeed": 4.02,
     "vsFront": {
      "4-3": 7.6,
-     "3-4": 7.7,
+     "3-4": 7.8,
      "Multiple": 7.3
     },
     "vsCoverage": {
@@ -5420,7 +5429,7 @@
      "name": "KaVontae Turpin",
      "pos": "WR",
      "role": "starter",
-     "rating": 73,
+     "rating": 74,
      "snapPct": 0.15,
      "targetShare": 0.023,
      "tprr": 0.166,
@@ -5630,7 +5639,7 @@
     "baseCoverage": "Cover-3",
     "thirdDownOff": 0.399,
     "thirdDownDef": 0.593,
-    "fourthDownGoRate": 0.828,
+    "fourthDownGoRate": 0.827,
     "redZoneTd": 0.595,
     "redZoneAggression": 6.2,
     "halftimeAdjust": 5.1,
@@ -5642,12 +5651,12 @@
     "passEfficiency": 6,
     "rushEfficiency": 5.4,
     "explosiveness": 5.3,
-    "qb": 3.25,
+    "qb": 3.5,
     "pbwr": 0.543,
     "slotEfficiency": 4.8,
     "teSpeed": 6.25,
     "vsFront": {
-     "4-3": 5.5,
+     "4-3": 5.6,
      "3-4": 5.9,
      "Multiple": 5.5
     },
@@ -5660,7 +5669,7 @@
     }
    },
    "defense": {
-    "passDefense": 4.9,
+    "passDefense": 4.8,
     "rushDefense": 3.9,
     "prwr": 0.414,
     "nickelCorner": 6.5,
@@ -5686,7 +5695,7 @@
      "name": "Jameis Winston",
      "pos": "QB",
      "role": "depth",
-     "rating": 55,
+     "rating": 56,
      "snapPct": 0.39,
      "note": "-0.04 EPA/dropback · -5.5 CPOE · 255 dropbacks",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/e5qyxnibbyawi0pvfpjl",
@@ -5890,7 +5899,7 @@
      "name": "Jevon Holland",
      "pos": "S",
      "role": "starter",
-     "rating": 90,
+     "rating": 91,
      "snapPct": 0.98,
      "note": "13 PBU · 6 INT in 12 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/z5pg2azijnijyvqexm4r",
@@ -5947,7 +5956,7 @@
     "pace": 61.6
    },
    "offense": {
-    "passEfficiency": 5.1,
+    "passEfficiency": 5.2,
     "rushEfficiency": 5.9,
     "explosiveness": 5.2,
     "qb": 5.5,
@@ -6049,6 +6058,8 @@
      "targetShare": 0.069,
      "tprr": 0.116,
      "note": "0.04 EPA/target on 30 tgt/season",
+     "reported": "out",
+     "reportNote": "Quadricep · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bmozbzdxgnnwdniuvgnn",
      "jersey": "13"
     },
@@ -6149,6 +6160,8 @@
      "snapPct": 0.58,
      "prwr": 0.084,
      "note": "0.28 sacks/g · 24 QB hits in 18 g",
+     "reported": "out",
+     "reportNote": "Calf · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/epsvk3cdkn7m24ak0wsy",
      "jersey": "90"
     },
@@ -6254,7 +6267,7 @@
     "baseCoverage": "Cover-1",
     "thirdDownOff": 0.398,
     "thirdDownDef": 0.585,
-    "fourthDownGoRate": 0.768,
+    "fourthDownGoRate": 0.767,
     "redZoneTd": 0.659,
     "redZoneAggression": 6.3,
     "halftimeAdjust": 5.4,
@@ -6272,7 +6285,7 @@
     "teSpeed": 8.28,
     "vsFront": {
      "4-3": 7.9,
-     "3-4": 7.2,
+     "3-4": 7.3,
      "Multiple": 7.4
     },
     "vsCoverage": {
@@ -6457,7 +6470,7 @@
      "name": "DJ Wonnum",
      "pos": "EDGE",
      "role": "rotational",
-     "rating": 92,
+     "rating": 93,
      "snapPct": 0.65,
      "prwr": 0.071,
      "note": "1.00 sacks/g · 19 QB hits in 12 g",
@@ -6566,7 +6579,7 @@
     "baseCoverage": "Quarters",
     "thirdDownOff": 0.415,
     "thirdDownDef": 0.571,
-    "fourthDownGoRate": 0.82,
+    "fourthDownGoRate": 0.819,
     "redZoneTd": 0.593,
     "redZoneAggression": 6.1,
     "halftimeAdjust": 4.7,
@@ -6597,7 +6610,7 @@
    },
    "defense": {
     "passDefense": 5.6,
-    "rushDefense": 5.6,
+    "rushDefense": 5.5,
     "prwr": 0.415,
     "nickelCorner": 4.4,
     "lbCoverage": 6.2,
@@ -6910,7 +6923,7 @@
     }
    },
    "defense": {
-    "passDefense": 8.6,
+    "passDefense": 8.5,
     "rushDefense": 6.2,
     "prwr": 0.505,
     "nickelCorner": 5.6,
@@ -7150,7 +7163,7 @@
      "name": "Will Reichard",
      "pos": "K",
      "role": "starter",
-     "rating": 84,
+     "rating": 85,
      "snapPct": 0.03,
      "note": "62/69 FG",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kgctxvtvo8sn1zyh2m1c",
@@ -7196,7 +7209,7 @@
     "pace": 68.8
    },
    "offense": {
-    "passEfficiency": 6.3,
+    "passEfficiency": 6.4,
     "rushEfficiency": 6.8,
     "explosiveness": 7,
     "qb": 6.75,
@@ -7204,16 +7217,16 @@
     "slotEfficiency": 6.8,
     "teSpeed": 7.47,
     "vsFront": {
-     "4-3": 6.9,
+     "4-3": 6.8,
      "3-4": 6.3,
-     "Multiple": 6.3
+     "Multiple": 6.4
     },
     "vsCoverage": {
-     "Cover-1": 6.7,
-     "Cover-2": 7.2,
-     "Cover-3": 7.2,
-     "Quarters": 6.9,
-     "Cover-2 Man": 6.6
+     "Cover-1": 6.8,
+     "Cover-2": 7.3,
+     "Cover-3": 7.3,
+     "Quarters": 7,
+     "Cover-2 Man": 6.7
     }
    },
    "defense": {
@@ -7221,7 +7234,7 @@
     "rushDefense": 4.3,
     "prwr": 0.418,
     "nickelCorner": 7.3,
-    "lbCoverage": 7,
+    "lbCoverage": 7.1,
     "secondaryAdjust": 5.6,
     "blitzRate": 0.311,
     "takeaways": 7.4
@@ -7430,6 +7443,8 @@
      "role": "starter",
      "rating": 60,
      "snapPct": 0.03,
+     "reported": "out",
+     "reportNote": "Hamstring · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k2zuyityluxdisfkkbbo",
      "jersey": "47"
     },
@@ -7452,6 +7467,8 @@
      "rating": 79,
      "snapPct": 0.94,
      "note": "9 PBU · 4 INT in 11 g",
+     "reported": "questionable",
+     "reportNote": "Concussion · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lkqxlsmgrd6zfnxvwfph",
      "jersey": "31"
     },
@@ -7500,7 +7517,7 @@
     "baseCoverage": "Cover-3",
     "thirdDownOff": 0.334,
     "thirdDownDef": 0.589,
-    "fourthDownGoRate": 0.737,
+    "fourthDownGoRate": 0.736,
     "redZoneTd": 0.601,
     "redZoneAggression": 5.5,
     "halftimeAdjust": 6.1,
@@ -7531,13 +7548,13 @@
    },
    "defense": {
     "passDefense": 5.2,
-    "rushDefense": 5.3,
+    "rushDefense": 5.2,
     "prwr": 0.437,
-    "nickelCorner": 5,
+    "nickelCorner": 4.9,
     "lbCoverage": 5,
     "secondaryAdjust": 5.8,
     "blitzRate": 0.287,
-    "takeaways": 5.2
+    "takeaways": 5.3
    },
    "players": [
     {
@@ -7593,7 +7610,7 @@
      "name": "Drake London",
      "pos": "WR",
      "role": "starter",
-     "rating": 91,
+     "rating": 92,
      "snapPct": 0.85,
      "targetShare": 0.22,
      "tprr": 0.277,
@@ -7774,7 +7791,7 @@
      "name": "Jake Moody",
      "pos": "K",
      "role": "starter",
-     "rating": 55,
+     "rating": 54,
      "snapPct": 0.03,
      "note": "22/27 FG",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gqbsbsxlmlqlfxnipitu",
@@ -7811,7 +7828,7 @@
     "baseCoverage": "Cover-2",
     "thirdDownOff": 0.389,
     "thirdDownDef": 0.526,
-    "fourthDownGoRate": 0.75,
+    "fourthDownGoRate": 0.749,
     "redZoneTd": 0.678,
     "redZoneAggression": 6.3,
     "halftimeAdjust": 6.6,
@@ -7825,7 +7842,7 @@
     "explosiveness": 6.8,
     "qb": 7.5,
     "pbwr": 0.593,
-    "slotEfficiency": 6.6,
+    "slotEfficiency": 6.7,
     "teSpeed": 5.84,
     "vsFront": {
      "4-3": 6.9,
@@ -7971,7 +7988,7 @@
      "name": "Darren Waller",
      "pos": "TE",
      "role": "rotational",
-     "rating": 91,
+     "rating": 90,
      "snapPct": 0.51,
      "targetShare": 0.083,
      "tprr": 0.173,
@@ -8134,7 +8151,7 @@
    },
    "offense": {
     "passEfficiency": 4.7,
-    "rushEfficiency": 3.5,
+    "rushEfficiency": 3.4,
     "explosiveness": 2.7,
     "qb": 5.75,
     "pbwr": 0.63,
@@ -8143,7 +8160,7 @@
     "vsFront": {
      "4-3": 4.4,
      "3-4": 4.4,
-     "Multiple": 4
+     "Multiple": 3.9
     },
     "vsCoverage": {
      "Cover-1": 4.4,
@@ -8386,7 +8403,7 @@
      "name": "Julian Blackmon",
      "pos": "S",
      "role": "starter",
-     "rating": 91,
+     "rating": 92,
      "snapPct": 0.98,
      "note": "5 PBU · 3 INT in 5 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zvqun3mf31fdm9m7pmp8",
@@ -8434,7 +8451,7 @@
     "baseCoverage": "Cover-1",
     "thirdDownOff": 0.406,
     "thirdDownDef": 0.611,
-    "fourthDownGoRate": 0.821,
+    "fourthDownGoRate": 0.82,
     "redZoneTd": 0.566,
     "redZoneAggression": 5.8,
     "halftimeAdjust": 5.1,
@@ -8448,10 +8465,10 @@
     "explosiveness": 4.5,
     "qb": 4.5,
     "pbwr": 0.643,
-    "slotEfficiency": 3.7,
+    "slotEfficiency": 3.8,
     "teSpeed": 5.03,
     "vsFront": {
-     "4-3": 4,
+     "4-3": 4.1,
      "3-4": 4.8,
      "Multiple": 5
     },
@@ -8527,7 +8544,7 @@
      "name": "Emeka Egbuka",
      "pos": "WR",
      "role": "starter",
-     "rating": 65,
+     "rating": 66,
      "snapPct": 0.84,
      "targetShare": 0.154,
      "tprr": 0.196,
@@ -8744,9 +8761,9 @@
     "baseCoverage": "Cover-3",
     "thirdDownOff": 0.513,
     "thirdDownDef": 0.6,
-    "fourthDownGoRate": 0.737,
+    "fourthDownGoRate": 0.736,
     "redZoneTd": 0.75,
-    "redZoneAggression": 6.8,
+    "redZoneAggression": 6.9,
     "halftimeAdjust": 5.3,
     "playActionRate": 0.219,
     "passRate": 0.559,
@@ -9057,7 +9074,7 @@
     "baseCoverage": "Cover-2",
     "thirdDownOff": 0.422,
     "thirdDownDef": 0.665,
-    "fourthDownGoRate": 0.666,
+    "fourthDownGoRate": 0.665,
     "redZoneTd": 0.57,
     "redZoneAggression": 4.7,
     "halftimeAdjust": 6.2,
@@ -9128,6 +9145,8 @@
      "targetShare": 0.032,
      "tprr": 0.058,
      "note": "4.1 YPC · -0.24 EPA/season",
+     "reported": "out",
+     "reportNote": "Concussion · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cuuyog0lpxfaj0y0huvp",
      "jersey": "26"
     },
@@ -9310,6 +9329,8 @@
      "rating": 74,
      "snapPct": 0.95,
      "note": "18 PBU · 3 INT in 14 g",
+     "reported": "out",
+     "reportNote": "Knee · Out",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/df0ybhz5czunkbhgdefc",
      "jersey": "29"
     },
@@ -9366,7 +9387,7 @@
     "baseCoverage": "Cover-3",
     "thirdDownOff": 0.423,
     "thirdDownDef": 0.642,
-    "fourthDownGoRate": 0.752,
+    "fourthDownGoRate": 0.751,
     "redZoneTd": 0.622,
     "redZoneAggression": 5.8,
     "halftimeAdjust": 6.2,
@@ -9572,6 +9593,8 @@
      "snapPct": 0.6,
      "prwr": 0.138,
      "note": "1.56 sacks/g · 45 QB hits in 18 g",
+     "reported": "questionable",
+     "reportNote": "Knee · Questionable",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/y2d1lvpgfarfv76hjcqm",
      "jersey": "95"
     },
@@ -9615,7 +9638,7 @@
      "name": "Trent McDuffie",
      "pos": "CB",
      "role": "starter",
-     "rating": 79,
+     "rating": 80,
      "snapPct": 0.97,
      "note": "21 PBU · 3 INT in 15 g",
      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xaq30zfwnliekwqzoank",
@@ -9680,7 +9703,7 @@
     "thirdDownDef": 0.557,
     "fourthDownGoRate": 0.709,
     "redZoneTd": 0.484,
-    "redZoneAggression": 4.3,
+    "redZoneAggression": 4.2,
     "halftimeAdjust": 5.9,
     "playActionRate": 0.191,
     "passRate": 0.55,
@@ -9695,7 +9718,7 @@
     "slotEfficiency": 4.2,
     "teSpeed": 9.3,
     "vsFront": {
-     "4-3": 4.6,
+     "4-3": 4.7,
      "3-4": 3.9,
      "Multiple": 4
     },
@@ -9713,9 +9736,9 @@
     "prwr": 0.39,
     "nickelCorner": 3.8,
     "lbCoverage": 3,
-    "secondaryAdjust": 4.9,
+    "secondaryAdjust": 5,
     "blitzRate": 0.312,
-    "takeaways": 4.5
+    "takeaways": 4.6
    },
    "players": [
     {
@@ -9836,7 +9859,7 @@
      "name": "Elijah Higgins",
      "pos": "TE",
      "role": "rotational",
-     "rating": 55,
+     "rating": 54,
      "snapPct": 0.46,
      "targetShare": 0.043,
      "tprr": 0.099,
