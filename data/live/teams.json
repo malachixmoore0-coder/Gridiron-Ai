@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T18:46:04.397Z",
+ "generatedAt": "2026-12-26T01:16:03.186Z",
  "season": 2026,
  "week": 16,
  "phase": "regular",
@@ -314,7 +314,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-   "record": "12-2"
+   "record": "13-2"
   },
   {
    "id": "mia",
@@ -4670,7 +4670,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-   "record": "11-3"
+   "record": "11-4"
   },
   {
    "id": "lv",
@@ -6864,7 +6864,7 @@
     "chi"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-   "record": "8-6"
+   "record": "8-7"
   },
   {
    "id": "min",
@@ -7488,7 +7488,7 @@
     "gb"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-   "record": "11-3"
+   "record": "12-3"
   },
   {
    "id": "atl",
