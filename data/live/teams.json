@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T19:51:33.916Z",
+ "generatedAt": "2026-12-27T22:33:07.100Z",
  "season": 2026,
  "week": 16,
  "phase": "regular",
@@ -627,7 +627,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
-   "record": "1-13"
+   "record": "1-14"
   },
   {
    "id": "ne",
@@ -943,7 +943,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-   "record": "8-6"
+   "record": "8-7"
   },
   {
    "id": "nyj",
@@ -1255,7 +1255,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
-   "record": "5-9"
+   "record": "6-9"
   },
   {
    "id": "bal",
@@ -1568,7 +1568,7 @@
     "pit"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
-   "record": "4-9-1"
+   "record": "5-9-1"
   },
   {
    "id": "cin",
@@ -2195,7 +2195,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-   "record": "8-6"
+   "record": "8-7"
   },
   {
    "id": "pit",
@@ -2506,7 +2506,7 @@
     "bal"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-   "record": "8-5-1"
+   "record": "8-6-1"
   },
   {
    "id": "hou",
@@ -4384,7 +4384,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-   "record": "2-12"
+   "record": "3-12"
   },
   {
    "id": "den",
@@ -7840,7 +7840,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
-   "record": "4-10"
+   "record": "4-11"
   },
   {
    "id": "car",
@@ -8158,7 +8158,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-   "record": "8-6"
+   "record": "9-6"
   },
   {
    "id": "no",
@@ -8472,7 +8472,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
-   "record": "4-10"
+   "record": "5-10"
   },
   {
    "id": "tb",
@@ -8783,7 +8783,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
-   "record": "5-9"
+   "record": "6-9"
   },
   {
    "id": "sf",
@@ -10042,7 +10042,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
-   "record": "4-10"
+   "record": "4-11"
   }
  ]
 }
