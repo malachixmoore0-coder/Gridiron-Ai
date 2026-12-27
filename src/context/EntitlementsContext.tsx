@@ -22,6 +22,7 @@ import { Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { getMigrated, key } from '@/utils/storageKey';
 import { Entitlements, RANK, TIER_BY_ID, TIERS, TRIAL_DAYS, TRIAL_TIER, Tier, TierId, Cycle } from '@/monetize/tiers';
+import { OWNER_ENTITLEMENTS, isOwner } from '@/monetize/owner';
 import { checkoutUrl, openLink, paymentsLive } from '@/monetize/checkout';
 import { redeemOnServer, serverEntitlement, verifyCheckout, verificationLive, type GrantSource } from '@/monetize/verify';
 
@@ -99,6 +100,10 @@ interface State {
   verified: boolean;
   /** Whether a verifier exists at all, so the UI can word it honestly. */
   verifiable: boolean;
+  /** True when the signed-in account owns the build and has everything. */
+  owner: boolean;
+  /** Called by EntitlementSync when the session changes. */
+  setOwnerEmail: (email: string | null | undefined) => void;
   /** Reconcile with the server for this session token. Safe to call often. */
   sync: (token: string | null) => Promise<void>;
   /** Spend one unit of the daily meter. False = out of sims. */
@@ -119,6 +124,12 @@ const Ctx = createContext<State | null>(null);
 export function EntitlementsProvider({ children }: { children: React.ReactNode }) {
   const [s, setS] = useState<Persisted>(DEFAULTS);
   const [loaded, setLoaded] = useState(false);
+  /**
+   * Set from the signed-in session by EntitlementSync. Not persisted on
+   * purpose: it is re-derived from the session on every launch, so clearing the
+   * account clears it, and nothing on disk can claim it.
+   */
+  const [owner, setOwner] = useState(false);
 
   useEffect(() => {
     (async () => {
@@ -178,7 +189,13 @@ export function EntitlementsProvider({ children }: { children: React.ReactNode }
   const trialActive = s.trialStartedAt != null && Date.now() - s.trialStartedAt < TRIAL_DAYS * DAY;
   const effectiveId: TierId = trialActive && RANK[TRIAL_TIER] > RANK[s.tier] ? TRIAL_TIER : s.tier;
   const tier = TIER_BY_ID[effectiveId] ?? TIERS[0];
-  const ent = tier.entitlements;
+  /*
+   * The owner's account gets everything, over whatever tier is on file. It sits
+   * here rather than in the stored tier so it cannot be written to disk, cannot
+   * outlive the session it came from, and cannot be confused with something
+   * bought: `tierId` and `paid` still describe the real tier underneath.
+   */
+  const ent: Entitlements = owner ? OWNER_ENTITLEMENTS : tier.entitlements;
 
   const value: State = useMemo(() => ({
     loaded,
@@ -194,6 +211,8 @@ export function EntitlementsProvider({ children }: { children: React.ReactNode }
     },
     verified: s.verifiedAt != null,
     verifiable: verificationLive,
+    owner,
+    setOwnerEmail: (email) => setOwner(isOwner(email)),
     sync: async (token) => {
       tokenRef.current = token;
       if (!verificationLive) return;
@@ -256,7 +275,7 @@ export function EntitlementsProvider({ children }: { children: React.ReactNode }
     setTier: (t) => save({ ...s, tier: t, since: Date.now() }),
     markSeen: (k) => save({ ...s, seen: [...new Set([...s.seen, k])] }),
     hasSeen: (k) => s.seen.includes(k),
-  }), [loaded, s, tier, ent, effectiveId, trialActive, save]);
+  }), [loaded, s, tier, ent, effectiveId, trialActive, save, owner]);
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

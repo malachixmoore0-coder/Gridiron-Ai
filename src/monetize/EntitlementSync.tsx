@@ -22,6 +22,15 @@ export function EntitlementSync() {
   const ent = useEntitlements();
   const social = useSocial();
   const token = social.session?.token ?? null;
+  const email = social.session?.email ?? null;
+
+  /*
+   * Tell the entitlements layer who is signed in, so the account that owns the
+   * build gets everything without redeeming a code. This is the bridge because
+   * the social provider sits inside the entitlements one and cannot be read
+   * from it directly. Signing out passes null and the override lifts.
+   */
+  useEffect(() => { ent.setOwnerEmail(email); }, [email, ent.setOwnerEmail]);
 
   useEffect(() => {
     if (!ent.verifiable) return;

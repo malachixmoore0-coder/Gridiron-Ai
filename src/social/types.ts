@@ -83,6 +83,12 @@ export interface Session {
   provider: AuthProvider;
   /** Present only when a real backend issued it. */
   token?: string | null;
+  /**
+   * The address this session signed in with, when the backend knows it. Stays
+   * on the device — it is used to recognise the account that owns the build,
+   * and is never sent anywhere or written to a profile.
+   */
+  email?: string | null;
 }
 
 export type FeedScope = 'following' | 'everyone' | 'picks';

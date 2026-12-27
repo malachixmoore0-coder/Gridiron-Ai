@@ -121,6 +121,9 @@ export class SupabaseBackend implements Backend {
       userId: user.id,
       provider: (user.app_metadata?.provider as Session['provider']) ?? 'email',
       token: token ?? null,
+      // Kept on the device so the build can recognise its owner. Never written
+      // to a profile row and never sent anywhere.
+      email: user.email ?? null,
     };
     try { await this.ensureProfile(user); }
     catch (e) { this.problem = (e as Error).message; }

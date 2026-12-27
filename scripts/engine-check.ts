@@ -18,6 +18,8 @@ import { applyArchive, emptyWeather, hasObservation, hourKey, noteForecast, note
 import { computeWeatherSplits, type ObservedGame } from '../pipeline/multi/weatherSplits';
 import { reconcileMembers } from '../pipeline/multi/members';
 import { anatomy, anatomyLabels, ladderLabel, parlay, type ParlayLeg } from '../src/utils/edge';
+import { OWNER_ENTITLEMENTS, digest, isOwner } from '../src/monetize/owner';
+import { TIER_BY_ID } from '../src/monetize/tiers';
 import { gameProbability, isPostseason, seriesFromGames, simulateBracket, type BracketTeam, type PlayoffGame, type SeriesState } from '../pipeline/multi/bracket';
 import type { EspnEvent, EspnSide, EspnTeamRow } from '../pipeline/multi/espn';
 import { fractionRemaining, liveWinProbability, type LiveState } from '../src/sports/live';
@@ -1170,6 +1172,45 @@ console.log('\n— Parlay anatomy');
   const ia = anatomy([leg('A', 60, -110, 'g1'), leg('B', 55, -110, 'g2'), leg('C', 70, -110, 'g3')])!;
   check(Math.abs(ia.ladder[2].prob - independentOnly.prob) < 1e-9,
     'parlay: with no shared game the ladder and the price are the same number');
+}
+
+// ---- the account that owns the build ---------------------------------------
+console.log('\n— Owner access');
+{
+  /*
+   * The address is deliberately absent from this file as well as from the
+   * module. Writing it here would publish it just as surely — the repository is
+   * public — which would undo the only reason the digest exists.
+   *
+   * So the real account is checked only when the address is supplied from
+   * outside, and the rest is checked against made-up ones: the comparison has
+   * to be exact, and it has to ignore case and stray spaces.
+   */
+  const supplied = process.env.SIMTOAD_OWNER_EMAIL;
+  if (supplied) {
+    check(isOwner(supplied), 'owner: the supplied owner address is recognised');
+    check(isOwner(`  ${supplied.toUpperCase()}  `), 'owner: case and stray spaces do not matter');
+  } else {
+    console.log('  – owner: set SIMTOAD_OWNER_EMAIL to check the real account against the digest');
+  }
+  check(!isOwner('someone@example.com'), 'owner: an unrelated address is not the owner');
+  check(!isOwner('owner@example.co'), 'owner: nor one a character away from anything');
+  check(!isOwner(null) && !isOwner(undefined) && !isOwner(''), 'owner: a signed-out session is never the owner');
+  // Case and spacing are normalised, shown on an address that is not anybody's.
+  check(digest('A@B.COM ') !== digest('A@B.COM'), 'owner: the raw digest is whitespace-sensitive, which is why isOwner trims');
+  check(isOwner('x@y.z') === isOwner('  X@Y.Z  '), 'owner: and isOwner normalises both the same way');
+  check(digest('anything').length === 8 && !/[^0-9a-f]/.test(digest('anything')), 'owner: the stored form is an 8-character digest');
+
+  const e = OWNER_ENTITLEMENTS;
+  check(e.simsPerDay === Infinity && e.edgeBoardDepth === Infinity && e.follows === Infinity, 'owner: nothing is metered');
+  check(e.props && e.lab && e.calibration && e.lineMoves && e.customWeights && e.apiAccess, 'owner: every gated surface is open');
+  /*
+   * The one that would have gone unnoticed: Desk sells eight legs, and the
+   * performance tracker is built around fifteen. Spreading the top tier here
+   * would have silently inherited the eight.
+   */
+  check(e.parlayLegs === 15, `owner: fifteen legs, not the tier's eight (${e.parlayLegs})`);
+  check(e.parlayLegs > TIER_BY_ID.franchise.entitlements.parlayLegs, 'owner: and more than the top paid tier');
 }
 
 console.log(failures ? `\n${failures} check(s) FAILED` : '\nAll engine checks passed.');
