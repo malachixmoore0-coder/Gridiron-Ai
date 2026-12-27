@@ -20,6 +20,7 @@ import { reconcileMembers } from '../pipeline/multi/members';
 import { anatomy, anatomyLabels, ladderLabel, parlay, type ParlayLeg } from '../src/utils/edge';
 import { OWNER_ENTITLEMENTS, digest, isOwner } from '../src/monetize/owner';
 import { MAX_LEGS, buildTicket, calibrationOf, gradeTicket, performanceOf, type Candidate, type Ticket, type TicketLeg } from '../src/utils/tickets';
+import { midProb, parseMarket, readPlayer, readSeries } from '../pipeline/sources/kalshi';
 import { TIER_BY_ID } from '../src/monetize/tiers';
 import { gameProbability, isPostseason, seriesFromGames, simulateBracket, type BracketTeam, type PlayoffGame, type SeriesState } from '../pipeline/multi/bracket';
 import type { EspnEvent, EspnSide, EspnTeamRow } from '../pipeline/multi/espn';
@@ -1311,6 +1312,66 @@ console.log('\n— Building for a target payout');
   // The correction lands once on the ticket, not once per leg.
   const half = buildTicket(pool, 10, 15, { factor: 0.5, reliability: 1, basis: 't' });
   check(Math.abs(half.adjusted - half.prob * 0.5) < 1e-9, 'build: and lands once, not compounded through every leg');
+}
+
+// ---- player props from the exchange ----------------------------------------
+console.log('\n— Kalshi props');
+{
+  check(readSeries('KXNBAPTS')?.stat === 'points' && readSeries('KXNBAPTS')?.league === 'nba', 'kalshi: a points series is read');
+  check(readSeries('KXWNBAREB')?.league === 'wnba', 'kalshi: the WNBA is not read as the NBA');
+  check(readSeries('KXNCAAMBPTS')?.league === 'mbb', 'kalshi: college is not read as the pro league');
+  /*
+   * The ordering traps. PASS is a prefix of PASSYDS and PASSTDS, and REC is a
+   * prefix of RECYDS — matching the short one first would file receiving yards
+   * as receptions and passing touchdowns as passing yards.
+   */
+  check(readSeries('KXNFLRECYDS')?.stat === 'receiving yards', 'kalshi: receiving yards is not receptions');
+  check(readSeries('KXNFLREC')?.stat === 'receptions', 'kalshi: and receptions is still receptions');
+  check(readSeries('KXNFLPASSYDS')?.stat === 'passing yards' && readSeries('KXNFLPASSTDS')?.stat === 'passing touchdowns',
+    'kalshi: passing yards and passing touchdowns are told apart');
+  /*
+   * Variants ask a different question — head to head, precise, protected — and
+   * filing them as the plain prop would mix two markets in one column.
+   */
+  check(readSeries('KXNFLRECYDSH2H') === null, 'kalshi: a head-to-head variant is not the plain prop');
+  check(readSeries('KXNFLPASSYDSPRECISE') === null && readSeries('KXNFLRECPROT') === null, 'kalshi: nor is precise or protected');
+  check(readSeries('KXWTATOURNWIN') === null, 'kalshi: a league this feed does not carry is skipped');
+  check(readSeries('') === null && readSeries('nonsense') === null, 'kalshi: rubbish yields nothing');
+
+  // Prices are decimal strings of dollars; a contract at 16c is a 16% market.
+  check(midProb('0.1500', '0.1600') === 0.155, `kalshi: the mid of the quotes is the probability (${midProb('0.1500', '0.1600')})`);
+  check(midProb('0.8400', '0.8500') === 0.845, 'kalshi: and at the other end too');
+  check(midProb('0.0000', '0.1600') === 0.16, 'kalshi: one side alone is still information');
+  check(midProb('0.0000', '0.0000') === null, 'kalshi: a market with neither gets no number rather than a zero');
+  check(midProb(undefined, undefined) === null && midProb('1.0000', '1.0000') === null, 'kalshi: and nothing impossible is accepted');
+
+  // A real market, exactly as the exchange sent it.
+  const real = {
+    ticker: 'KXNBAPTS-26DEC27MILORL-MILBBURRIES0-20',
+    event_ticker: 'KXNBAPTS-26DEC27MILORL',
+    title: 'Brayden Burries: 20+ points',
+    yes_sub_title: 'Brayden Burries: 20+',
+    floor_strike: 19.5,
+    strike_type: 'greater',
+    status: 'active',
+    yes_bid_dollars: '0.1500',
+    yes_ask_dollars: '0.1600',
+    close_time: '2026-12-29T23:00:00Z',
+  };
+  const p = parseMarket(real, 'KXNBAPTS')!;
+  check(!!p, 'kalshi: a live market parses');
+  check(p.player === 'Brayden Burries', `kalshi: the player is taken from the market's own words (${p.player})`);
+  check(p.line === 19.5 && p.stat === 'points', `kalshi: with its line and stat (${p.line} ${p.stat})`);
+  check(p.prob === 0.155, `kalshi: and the market's own probability (${p.prob})`);
+  // A settled market's price is its result, not a forecast.
+  check(parseMarket({ ...real, status: 'settled' }, 'KXNBAPTS') === null, 'kalshi: a settled market is not a price');
+  /*
+   * Strike type decides the side. Reading anything but "greater" as an over
+   * would invert every one of them while still looking plausible on screen.
+   */
+  check(parseMarket({ ...real, strike_type: 'less' }, 'KXNBAPTS') === null, 'kalshi: a non-over strike is not read as an over');
+  check(readPlayer({ yes_sub_title: 'Tari Eason: 5+' }) === 'Tari Eason', 'kalshi: the name stops at the colon');
+  check(readPlayer({ title: 'Someone Else: 10+ points' }) === 'Someone Else', 'kalshi: the title is used when there is no subtitle');
 }
 
 console.log(failures ? `\n${failures} check(s) FAILED` : '\nAll engine checks passed.');

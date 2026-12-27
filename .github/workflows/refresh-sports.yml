@@ -135,6 +135,18 @@ jobs:
         if: ${{ github.event.inputs.probe == '' && github.event.inputs.schools == '' && github.event.inputs.soccer == '' && (github.event.inputs.leagues == '' || contains(github.event.inputs.leagues, 'pga')) }}
         run: npm run data:golf
 
+      # Player props from Kalshi's public read API. No key, no account.
+      #
+      # Allowed to fail without taking the refresh down with it: the exchange
+      # being briefly unreachable should not cost a board of scores and
+      # projections. The script still exits non-zero when it matches no series
+      # at all, so a rename shows up red in this step rather than as props
+      # quietly thinning out.
+      - name: Player props (Kalshi)
+        if: ${{ github.event.inputs.probe == '' && github.event.inputs.schools == '' }}
+        continue-on-error: true
+        run: npm run data:props
+
       - name: Commit
         if: always()
         run: |

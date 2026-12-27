@@ -25,7 +25,8 @@
     "test:feed": "tsx scripts/feed-check.ts",
     "parks:check": "tsx scripts/parks-check.ts",
     "weather:check": "tsx scripts/weather-check.ts",
-    "conviction": "tsx scripts/conviction-check.ts"
+    "conviction": "tsx scripts/conviction-check.ts",
+    "data:props": "tsx scripts/kalshi-props.ts"
   },
   "dependencies": {
     "@expo/metro-runtime": "~3.2.1",
