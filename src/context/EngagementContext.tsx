@@ -11,6 +11,7 @@
  *      leads with. A user with follows set has a reason to open on a Tuesday.
  */
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
+import { gradeTicket, performanceOf, MAX_LEGS, type Ticket, type TicketLeg, type TicketPerformance } from '@/utils/tickets';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { getMigrated, key } from '@/utils/storageKey';
 import type { LeagueId } from '@/league/types';
@@ -57,11 +58,13 @@ interface Persisted {
   picks: SavedPick[];
   /** Nudges already dismissed, so nothing asks twice. */
   dismissed: string[];
+  /** Parlays kept whole, so they can be graded and scored as one thing. */
+  tickets?: Ticket[];
 }
 
 const today = () => new Date().toISOString().slice(0, 10);
 const yesterday = () => new Date(Date.now() - 86_400_000).toISOString().slice(0, 10);
-const DEFAULTS: Persisted = { streak: 0, best: 0, lastOpen: null, opens: 0, follows: [], picks: [], dismissed: [] };
+const DEFAULTS: Persisted = { streak: 0, best: 0, lastOpen: null, opens: 0, follows: [], picks: [], dismissed: [], tickets: [] };
 
 export interface CardSummary { open: number; graded: number; won: number; lost: number; push: number; hitRate: number | null; units: number; }
 
@@ -72,6 +75,11 @@ interface State {
   opens: number;
   follows: string[];
   picks: SavedPick[];
+  tickets: Ticket[];
+  /** How this person's parlays have actually done, and what that says about the model. */
+  parlay: TicketPerformance;
+  saveTicket: (t: Omit<Ticket, 'id' | 'savedAt' | 'status'>) => void;
+  removeTicket: (id: string) => void;
   summary: CardSummary;
   badges: Badge[];
   isFollowing: (teamId: string) => boolean;
@@ -177,6 +185,8 @@ export function EngagementProvider({ children }: { children: React.ReactNode }) 
     opens: s.opens,
     follows: s.follows,
     picks: s.picks,
+    tickets: s.tickets ?? [],
+    parlay: performanceOf(s.tickets ?? []),
     summary,
     badges,
     isFollowing: (id) => s.follows.includes(id),
@@ -204,8 +214,39 @@ export function EngagementProvider({ children }: { children: React.ReactNode }) 
         changed = true;
         return { ...p, status: gradePick(p, f.awayScore, f.homeScore), settledAt: Date.now() };
       });
-      if (changed) save({ ...s, picks });
+
+      /*
+       * Tickets settle from the same finals, leg by leg. A leg is graded by the
+       * same rule a standalone pick is, so a parlay and a single on the same
+       * number can never disagree about what happened.
+       */
+      let ticketsChanged = false;
+      const tickets = (s.tickets ?? []).map((t) => {
+        if (t.status !== 'open') return t;
+        const legs = t.legs.map((l) => {
+          if (l.status !== 'open') return l;
+          const f = finals.get(l.gameId);
+          if (!f || !l.pickId) return l;
+          const src = s.picks.find((p) => p.id === l.pickId);
+          if (!src) return l;
+          ticketsChanged = true;
+          return { ...l, status: gradePick(src, f.awayScore, f.homeScore) as TicketLeg['status'] };
+        });
+        const next = gradeTicket({ ...t, legs });
+        if (next.status !== t.status) ticketsChanged = true;
+        return next;
+      });
+
+      if (changed || ticketsChanged) save({ ...s, picks, tickets });
     },
+    saveTicket: (t) => {
+      // The cap is the product's, not a storage detail: a ticket longer than
+      // the tracker measures could never be scored against the rest.
+      const legs = t.legs.slice(0, MAX_LEGS);
+      const fresh: Ticket = { ...t, legs, id: `tk_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`, savedAt: Date.now(), status: 'open' };
+      save({ ...s, tickets: [fresh, ...(s.tickets ?? [])].slice(0, 300) });
+    },
+    removeTicket: (id) => save({ ...s, tickets: (s.tickets ?? []).filter((t) => t.id !== id) }),
     dismiss: (k) => save({ ...s, dismissed: [...new Set([...s.dismissed, k])] }),
     dismissed: (k) => s.dismissed.includes(k),
   }), [loaded, s, summary, badges, save]);

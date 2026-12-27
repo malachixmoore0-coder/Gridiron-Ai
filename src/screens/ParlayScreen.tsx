@@ -26,6 +26,7 @@ import { colors, numeric, radius, spacing, type as T, clearance } from '@/theme'
 import { useActiveLeague } from '@/league/LeagueContext';
 import { LeagueSwitch } from '@/components/LeagueSwitch';
 import { useEntitlements } from '@/context/EntitlementsContext';
+import { useEngagement } from '@/context/EngagementContext';
 import { anatomy, anatomyLabels, ladderLabel, bestQuote, buildEdges, fmtOdds, legsFor, parlay, quotesFor, SAME_GAME_RHO, type BookQuote, type ParlayLeg } from '@/utils/edge';
 import { Locked, TierPill } from '@/components/Pro';
 
@@ -34,6 +35,7 @@ interface Props { onUpgrade: () => void; onBack: () => void; }
 export function ParlayScreen({ onUpgrade, onBack }: Props) {
   const view = useActiveLeague();
   const ent = useEntitlements();
+  const eng = useEngagement();
   const [picked, setPicked] = useState<ParlayLeg[]>([]);
   const [openGame, setOpenGame] = useState<string | null>(null);
   const [showAnatomy, setShowAnatomy] = useState(false);
@@ -229,6 +231,58 @@ export function ParlayScreen({ onUpgrade, onBack }: Props) {
               );
             })()}
 
+            {/*
+              * Keeping the ticket is what makes any of the rest measurable. A
+              * parlay nobody wrote down cannot be graded, and without graded
+              * parlays the calibration below has nothing to say.
+              */}
+            <View style={styles.ticketRow}>
+              <TouchableOpacity
+                style={styles.keep}
+                activeOpacity={0.85}
+                onPress={() => {
+                  eng.saveTicket({
+                    legs: picked.map((l) => ({ pickId: l.key, gameId: l.gameId, label: l.label, prob: l.prob, american: l.american, status: 'open' })),
+                    modelProb: priced.prob,
+                    bookMultiple: anatomy(picked, priced)?.bookMultiple ?? null,
+                    stake: 1,
+                  });
+                  setPicked([]);
+                }}
+                accessibilityRole="button"
+                accessibilityLabel="Keep this ticket and track how it does"
+              >
+                <Ionicons name="bookmark-outline" size={13} color={colors.green} />
+                <Text style={styles.keepText}>Track this ticket</Text>
+              </TouchableOpacity>
+            </View>
+
+            {eng.parlay.settled > 0 && (
+              <View style={styles.record}>
+                <Text style={styles.anatomyHead}>Your parlays so far</Text>
+                <Text style={styles.anatomyLine}>
+                  <Text style={styles.anatomyLineKey}>{eng.parlay.won}-{eng.parlay.lost}</Text>
+                  {`  from ${eng.parlay.settled} settled`}
+                  {eng.parlay.roi != null ? `  ·  ${eng.parlay.roi >= 0 ? '+' : ''}${(eng.parlay.roi * 100).toFixed(0)}% on turnover` : ''}
+                  {eng.parlay.open ? `  ·  ${eng.parlay.open} still live` : ''}
+                </Text>
+                <Text style={styles.anatomyLine}>
+                  {`The model expected ${eng.parlay.expected.toFixed(1)} of them to come in; ${eng.parlay.actual} did.`}
+                </Text>
+                {/*
+                  * The number this is all for, and the one it would be easiest to
+                  * overstate. Ten losing long shots are what ten long shots
+                  * normally look like, so the correction stays near 1 until the
+                  * sample contains enough expected wins to mean something.
+                  */}
+                <Text style={styles.anatomyLine}>
+                  {eng.parlay.calibration.reliability < 0.25
+                    ? `Too early to correct the model from this: ${eng.parlay.calibration.basis}. Long shots lose almost every time whether the price is right or not, so it takes a good many before the record says anything.`
+                    : `Your tickets come in ${eng.parlay.calibration.factor < 1 ? 'less' : 'more'} often than the model says — the builder below marks its numbers by ${Math.abs(1 - eng.parlay.calibration.factor) * 100 < 1 ? 'under a' : `${Math.round(Math.abs(1 - eng.parlay.calibration.factor) * 100)}%`} accordingly (${eng.parlay.calibration.basis}).`}
+                </Text>
+              </View>
+            )}
+
             <TouchableOpacity style={styles.clear} activeOpacity={0.8} onPress={() => setPicked([])}>
               <Text style={styles.clearText}>Clear slip</Text>
             </TouchableOpacity>
@@ -382,6 +436,10 @@ const styles = StyleSheet.create({
   ladderFill: { height: 5, borderRadius: 3, backgroundColor: colors.green },
   ladderPct: { color: colors.inkDim, fontSize: 11, width: 74, textAlign: 'right' },
   anatomyLine: { color: colors.inkDim, fontSize: 11, lineHeight: 16, marginBottom: 3 },
+  ticketRow: { flexDirection: 'row', marginTop: spacing.md },
+  keep: { flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: spacing.md, paddingVertical: 8, borderRadius: radius.md, backgroundColor: colors.card, borderWidth: 1, borderColor: colors.border },
+  keepText: { color: colors.green, fontSize: 11, fontWeight: '800' },
+  record: { marginTop: spacing.md, paddingTop: spacing.md, borderTopWidth: 1, borderTopColor: colors.divider },
   anatomyLineKey: { color: colors.ink, fontWeight: '700' },
   clear: { alignSelf: 'flex-start', marginTop: spacing.sm },
   clearText: { color: colors.inkGhost, fontSize: 11, fontWeight: '800' },

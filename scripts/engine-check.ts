@@ -19,6 +19,7 @@ import { computeWeatherSplits, type ObservedGame } from '../pipeline/multi/weath
 import { reconcileMembers } from '../pipeline/multi/members';
 import { anatomy, anatomyLabels, ladderLabel, parlay, type ParlayLeg } from '../src/utils/edge';
 import { OWNER_ENTITLEMENTS, digest, isOwner } from '../src/monetize/owner';
+import { MAX_LEGS, buildTicket, calibrationOf, gradeTicket, performanceOf, type Candidate, type Ticket, type TicketLeg } from '../src/utils/tickets';
 import { TIER_BY_ID } from '../src/monetize/tiers';
 import { gameProbability, isPostseason, seriesFromGames, simulateBracket, type BracketTeam, type PlayoffGame, type SeriesState } from '../pipeline/multi/bracket';
 import type { EspnEvent, EspnSide, EspnTeamRow } from '../pipeline/multi/espn';
@@ -1211,6 +1212,105 @@ console.log('\n— Owner access');
    */
   check(e.parlayLegs === 15, `owner: fifteen legs, not the tier's eight (${e.parlayLegs})`);
   check(e.parlayLegs > TIER_BY_ID.franchise.entitlements.parlayLegs, 'owner: and more than the top paid tier');
+}
+
+// ---- parlays, kept and scored ----------------------------------------------
+console.log('\n— Ticket grading');
+{
+  const leg = (status: TicketLeg['status'], prob = 0.6): TicketLeg =>
+    ({ gameId: `g${Math.random()}`, label: 'L', prob, american: -110, status });
+  const tk = (legs: TicketLeg[], modelProb = 0.2): Ticket =>
+    ({ id: 't', legs, modelProb, bookMultiple: 6, stake: 1, savedAt: 0, status: 'open' });
+
+  check(gradeTicket(tk([leg('won'), leg('won')])).status === 'won', 'ticket: every leg in is a win');
+  check(gradeTicket(tk([leg('won'), leg('lost')])).status === 'lost', 'ticket: one leg out is a loss');
+  check(gradeTicket(tk([leg('won'), leg('open')])).status === 'open', 'ticket: an unsettled leg leaves it open');
+  /*
+   * A pushed leg is voided by the book and the parlay pays on the rest. Calling
+   * it a loss would blame the model for a number that landed exactly on the
+   * line, and would quietly depress every calibration figure below.
+   */
+  check(gradeTicket(tk([leg('won'), leg('push')])).status === 'won', 'ticket: a push is removed, not lost');
+  check(gradeTicket(tk([leg('push'), leg('lost')])).status === 'lost', 'ticket: and does not rescue a loser');
+  check(gradeTicket(tk([leg('push'), leg('push')])).status === 'void', 'ticket: all pushes is void, not won');
+  // A loss is final even with legs still to play: the parlay is already dead.
+  check(gradeTicket(tk([leg('lost'), leg('open')])).status === 'lost', 'ticket: a dead parlay does not wait for the rest');
+
+  console.log('\n— Calibration from your own tickets');
+  const many = (n: number, prob: number, wins: number): Ticket[] =>
+    Array.from({ length: n }, (_, i) => ({
+      id: `t${i}`, legs: [leg(i < wins ? 'won' : 'lost', prob)], modelProb: prob,
+      bookMultiple: 1 / prob, stake: 1, savedAt: 0,
+      status: i < wins ? 'won' : 'lost',
+    } as Ticket));
+
+  /*
+   * The trap this exists to avoid. Ten tickets priced at 4% expect 0.4 wins
+   * between them, so zero winners is the overwhelmingly likely outcome whether
+   * the model is right or hopeless. A raw ratio reads 0 and declares the model
+   * worthless on no evidence at all.
+   */
+  const thin = calibrationOf(many(10, 0.04, 0));
+  check(thin.factor > 0.9, `calibration: ten losing long shots prove nothing (factor ${thin.factor})`);
+  check(thin.reliability < 0.1, `calibration: and it says so (reliability ${thin.reliability})`);
+
+  // A sample with real information in it is allowed to move the number.
+  const rich = calibrationOf(many(40, 0.5, 10));
+  check(rich.factor < 0.75, `calibration: ten wins from twenty expected is a real miss (factor ${rich.factor})`);
+  check(rich.reliability > 0.9, `calibration: carried by a sample that can tell (reliability ${rich.reliability})`);
+  const honest = calibrationOf(many(40, 0.5, 20));
+  check(Math.abs(honest.factor - 1) < 0.05, `calibration: a model that is right is left alone (factor ${honest.factor})`);
+  check(calibrationOf([]).factor === 1 && calibrationOf([]).reliability === 0, 'calibration: no history means no correction');
+
+  console.log('\n— Performance');
+  const perf = performanceOf([
+    ...many(3, 0.5, 2),
+    { id: 'o', legs: [leg('open')], modelProb: 0.3, bookMultiple: 3, stake: 1, savedAt: 0, status: 'open' },
+  ]);
+  check(perf.settled === 3 && perf.won === 2 && perf.open === 1, `performance: settled and open are counted apart (${perf.settled}/${perf.open})`);
+  check(perf.roi != null && perf.roi > 0, `performance: two winners at even money is profit (roi ${perf.roi?.toFixed(2)})`);
+  check(perf.byLegs.length === 1 && perf.byLegs[0].legs === 1, 'performance: tickets are banded by how many legs they carried');
+  check(performanceOf([]).roi === null, 'performance: nothing settled means no ROI, not zero');
+}
+
+console.log('\n— Building for a target payout');
+{
+  const c = (label: string, prob: number, multiple: number): Candidate => ({ gameId: label, label, prob, multiple });
+  /*
+   * The question a long parlay actually asks: of all the ways to reach a
+   * payout, which is likeliest? Reaching for the longest prices is the obvious
+   * answer and the wrong one.
+   */
+  const pool = [
+    c('solid', 0.80, 1.25),   // gives up little, buys little
+    c('fair', 0.50, 2.00),    // the efficient middle
+    c('long', 0.20, 5.00),    // buys a lot, costs a lot
+    c('lotto', 0.02, 50.0),   // terrible value per unit of payout
+    c('lock', 0.99, 1.01),    // buys essentially nothing
+  ];
+  const built = buildTicket(pool, 10);
+  check(built.reachedTarget && built.multiple >= 10, `build: the target is reached (${built.multiple.toFixed(1)}x)`);
+  check(!built.legs.some((l) => l.label === 'lock'), 'build: a 99% leg buys nothing and is not used');
+  // The efficient legs beat the lottery ticket on probability for the same payout.
+  const lottoOnly = pool.filter((p) => p.label === 'lotto').reduce((a, p) => a * p.prob, 1);
+  check(built.prob > lottoOnly, `build: the chosen set beats simply taking the longest price (${built.prob.toFixed(4)} vs ${lottoOnly.toFixed(4)})`);
+
+  // Nothing is added once the target is met: overshooting is probability spent
+  // on a payout nobody asked for.
+  const small = buildTicket(pool, 2);
+  check(small.multiple >= 2 && small.legs.length <= 2, `build: a modest target takes few legs (${small.legs.length})`);
+  check(small.prob > built.prob, 'build: and is likelier than the bigger one');
+
+  // Caps and impossible targets.
+  const capped = buildTicket(Array.from({ length: 40 }, (_, i) => c(`x${i}`, 0.6, 1.6)), 1e9, MAX_LEGS);
+  check(capped.legs.length === MAX_LEGS, `build: never more legs than the cap (${capped.legs.length})`);
+  check(!capped.reachedTarget, 'build: an unreachable target is reported as unreached, not faked');
+  check(buildTicket([], 10).legs.length === 0, 'build: nothing to pick from yields nothing');
+  check(buildTicket(pool, 10, 15, { factor: 0.5, reliability: 1, basis: 't' }).adjusted < built.prob,
+    'build: a model your own history says is flattering gets marked down');
+  // The correction lands once on the ticket, not once per leg.
+  const half = buildTicket(pool, 10, 15, { factor: 0.5, reliability: 1, basis: 't' });
+  check(Math.abs(half.adjusted - half.prob * 0.5) < 1e-9, 'build: and lands once, not compounded through every leg');
 }
 
 console.log(failures ? `\n${failures} check(s) FAILED` : '\nAll engine checks passed.');
