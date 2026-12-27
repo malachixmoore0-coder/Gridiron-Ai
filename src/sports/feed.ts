@@ -196,6 +196,42 @@ export interface SportPredictionRecord {
   } | null;
 }
 
+/**
+ * Player props, as an exchange prices them.
+ *
+ * Written by the Kalshi step of the refresh. A league without one has no props
+ * on the exchange, which is an ordinary state and not an error.
+ */
+export interface SportPropMarket {
+  ticker: string;
+  eventTicker: string;
+  league: string;
+  stat: string;
+  player: string;
+  /** The number the market is over. */
+  line: number | null;
+  /** The market's own probability that it goes over, 0 to 1. */
+  prob: number | null;
+  closeTime: string | null;
+  title: string;
+  /** The player's season average for this stat, where we have one. */
+  average?: number | null;
+  /** How many of his games that average rests on. */
+  games?: number | null;
+  /** Our chance he goes over, from that average. Null when we cannot say. */
+  model?: number | null;
+  /** Ours minus the market's. Positive means we are higher. */
+  edge?: number | null;
+}
+
+export interface SportPropsFile {
+  generatedAt: string;
+  source: string;
+  league: string;
+  stats: string[];
+  markets: SportPropMarket[];
+}
+
 /** Where a league's feed lives. Every generic league publishes the same three files. */
 export const MULTI_DATA_URL: string =
   (process.env.EXPO_PUBLIC_MULTI_DATA_URL as string | undefined)?.replace(/\/$/, '') ??

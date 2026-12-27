@@ -82,6 +82,7 @@ import { PeopleScreen, type PeopleTab } from '@/screens/PeopleScreen';
 import { PrivacyScreen } from '@/screens/PrivacyScreen';
 import { useSocial } from '@/social/SocialContext';
 import { openedOnProfile, showAppPath, showProfilePath } from '@/social/links';
+import { PropsScreen } from '@/screens/PropsScreen';
 import { ParlayScreen } from '@/screens/ParlayScreen';
 import { UpgradeScreen } from '@/screens/UpgradeScreen';
 import type { PostPick } from '@/social/types';
@@ -96,6 +97,7 @@ type Overlay =
   | { kind: 'game'; league: LeagueId; teamId: string; gameId: string }
   | { kind: 'simulate'; league: LeagueId }
   | { kind: 'parlay' }
+  | { kind: 'props' }
   | { kind: 'upgrade' }
   | { kind: 'model'; league: LeagueId }
   | { kind: 'settings' }
@@ -106,7 +108,7 @@ type Overlay =
 
 const TITLES: Record<Overlay['kind'], string> = {
   result: 'Back', team: 'Back', player: 'Back', golfer: 'Back', game: 'Back', simulate: 'Close',
-  parlay: 'Back', upgrade: 'Close', model: 'Back', compose: 'Cancel', profile: 'Back', settings: 'Done',
+  parlay: 'Back', props: 'Back', upgrade: 'Close', model: 'Back', compose: 'Cancel', profile: 'Back', settings: 'Done',
   people: 'Back', privacy: 'Back',
 };
 
@@ -257,6 +259,7 @@ export function RootNavigator() {
             onUpgrade={openUpgrade}
             onOpenCard={() => setTab('record')}
             onOpenParlay={() => push({ kind: 'parlay' })}
+            onOpenProps={() => push({ kind: 'props' })}
           />)}
 
         {tab === 'slate' && (field
@@ -374,6 +377,8 @@ export function RootNavigator() {
                 />
               ) : o.kind === 'golfer' ? (
                 <GolfPlayerScreen playerId={o.playerId} onBack={pop} />
+              ) : o.kind === 'props' ? (
+                <PropsScreen />
               ) : o.kind === 'parlay' ? (
                 <ParlayScreen onBack={pop} onUpgrade={openUpgrade} />
               ) : o.kind === 'upgrade' ? (

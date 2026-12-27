@@ -44,11 +44,12 @@ interface Props {
   onUpgrade: () => void;
   onOpenCard: () => void;
   onOpenParlay: () => void;
+  onOpenProps: () => void;
 }
 
 const clock = () => new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'short', day: 'numeric' });
 
-export function PondScreen({ onRun, onOpenGame, onOpenTeam, onUpgrade, onOpenCard, onOpenParlay }: Props) {
+export function PondScreen({ onRun, onOpenGame, onOpenTeam, onUpgrade, onOpenCard, onOpenParlay, onOpenProps }: Props) {
   const view = useActiveLeague();
   const { setLeague } = useLeague();
   const boardViews = useBoardLeagues();
@@ -183,6 +184,16 @@ export function PondScreen({ onRun, onOpenGame, onOpenTeam, onUpgrade, onOpenCar
             <Ionicons name="radio-outline" size={15} color={colors.gold} />
             <Text style={styles.toolText}>Upset Radar</Text>
             {radar.length > 0 && <Text style={[styles.toolCount, numeric]}>{radar.length}</Text>}
+          </TouchableOpacity>
+          <TouchableOpacity
+            style={styles.tool}
+            activeOpacity={0.85}
+            onPress={() => { haptic('select'); onOpenProps(); }}
+            accessibilityRole="button"
+            accessibilityLabel="Player props"
+          >
+            <Ionicons name="pricetags" size={15} color={colors.gold} />
+            <Text style={styles.toolText}>Props</Text>
           </TouchableOpacity>
           <TouchableOpacity
             style={styles.tool}

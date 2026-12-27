@@ -9,7 +9,7 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { GENERIC_LEAGUES, LEAGUE_BY_KEY, type LeagueKey } from '@/sports/types';
-import { feedUrl, type SportPredictionsFile, type SportScheduleFile, type SportTeamsFile } from '@/sports/feed';
+import { feedUrl, type SportPredictionsFile, type SportPropsFile, type SportScheduleFile, type SportTeamsFile } from '@/sports/feed';
 import type { LinesFile } from '@/utils/clv';
 
 const CACHE = 'simtoad.sports.v1.';
@@ -23,6 +23,8 @@ export interface SportFeed {
   predictions: SportPredictionsFile | null;
   /** Every number this league's market has shown us. Absent until a build writes one. */
   lines: LinesFile | null;
+  /** Player props from the exchange. Null where it lists none for this league. */
+  props: SportPropsFile | null;
   loading: boolean;
   error: string | null;
   /** When this copy was fetched, not when it was generated. */
@@ -31,7 +33,7 @@ export interface SportFeed {
 }
 
 const EMPTY = (key: LeagueKey): SportFeed =>
-  ({ key, teams: null, schedule: null, predictions: null, lines: null, loading: false, error: null, fetchedAt: null, source: 'empty' });
+  ({ key, teams: null, schedule: null, predictions: null, lines: null, props: null, loading: false, error: null, fetchedAt: null, source: 'empty' });
 
 interface State {
   feeds: Record<string, SportFeed>;
@@ -74,7 +76,7 @@ export function SportsProvider({ children }: { children: React.ReactNode }) {
       try {
         const raw = await AsyncStorage.getItem(CACHE + key);
         if (raw) {
-          const cached = JSON.parse(raw) as { at: number; teams: SportTeamsFile; schedule: SportScheduleFile; predictions: SportPredictionsFile; lines?: LinesFile };
+          const cached = JSON.parse(raw) as { at: number; teams: SportTeamsFile; schedule: SportScheduleFile; predictions: SportPredictionsFile; lines?: LinesFile; props?: SportPropsFile };
           patch(key, { ...cached, fetchedAt: cached.at, source: 'cache', loading: true });
           if (Date.now() - cached.at < STALE_MS) { patch(key, { loading: false }); inflight.current.delete(key); return; }
         }
@@ -82,7 +84,7 @@ export function SportsProvider({ children }: { children: React.ReactNode }) {
     }
 
     try {
-      const [teams, schedule, predictions, lines] = await Promise.all([
+      const [teams, schedule, predictions, lines, props] = await Promise.all([
         getJson<SportTeamsFile>(feedUrl(meta.slug, 'teams.json')),
         // A league between seasons publishes teams and no board; that is a
         // state to render, not an error to swallow the whole feed for.
@@ -91,10 +93,13 @@ export function SportsProvider({ children }: { children: React.ReactNode }) {
         // The line history only exists once a build has written one, and a
         // league without it simply shows no closing line value.
         getJson<LinesFile>(feedUrl(meta.slug, 'lines.json')).catch(() => null),
+        // Only some leagues have markets on the exchange, and a league without
+        // any is an ordinary state rather than a failure of the whole feed.
+        getJson<SportPropsFile>(feedUrl(meta.slug, 'props.json')).catch(() => null),
       ]);
       const at = Date.now();
-      patch(key, { teams, schedule, predictions, lines, fetchedAt: at, source: 'network', loading: false, error: null });
-      AsyncStorage.setItem(CACHE + key, JSON.stringify({ at, teams, schedule, predictions, lines })).catch(() => {});
+      patch(key, { teams, schedule, predictions, lines, props, fetchedAt: at, source: 'network', loading: false, error: null });
+      AsyncStorage.setItem(CACHE + key, JSON.stringify({ at, teams, schedule, predictions, lines, props })).catch(() => {});
     } catch (e) {
       patch(key, { loading: false, error: (e as Error).message });
     } finally {

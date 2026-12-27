@@ -21,6 +21,7 @@ import { anatomy, anatomyLabels, ladderLabel, parlay, type ParlayLeg } from '../
 import { OWNER_ENTITLEMENTS, digest, isOwner } from '../src/monetize/owner';
 import { MAX_LEGS, buildTicket, calibrationOf, gradeTicket, performanceOf, type Candidate, type Ticket, type TicketLeg } from '../src/utils/tickets';
 import { midProb, parseMarket, readPlayer, readSeries } from '../pipeline/sources/kalshi';
+import { averageFor, nameKey, overProbability } from '../src/utils/propEdge';
 import { TIER_BY_ID } from '../src/monetize/tiers';
 import { gameProbability, isPostseason, seriesFromGames, simulateBracket, type BracketTeam, type PlayoffGame, type SeriesState } from '../pipeline/multi/bracket';
 import type { EspnEvent, EspnSide, EspnTeamRow } from '../pipeline/multi/espn';
@@ -1372,6 +1373,47 @@ console.log('\n— Kalshi props');
   check(parseMarket({ ...real, strike_type: 'less' }, 'KXNBAPTS') === null, 'kalshi: a non-over strike is not read as an over');
   check(readPlayer({ yes_sub_title: 'Tari Eason: 5+' }) === 'Tari Eason', 'kalshi: the name stops at the colon');
   check(readPlayer({ title: 'Someone Else: 10+ points' }) === 'Someone Else', 'kalshi: the title is used when there is no subtitle');
+}
+
+// ---- our number next to the market's ---------------------------------------
+console.log('\n— Prop edge');
+{
+  // A man averaging 20 is better than even to clear 19.5 and a long way from
+  // clearing 29.5. The direction and the rough scale are the whole job.
+  const at20 = overProbability(20.5, 19.5, 'points')!;
+  check(at20 > 0.5 && at20 < 0.6, `edge: just over his average is a shade better than even (${at20})`);
+  check(overProbability(20.5, 29.5, 'points')! < 0.15, 'edge: well above it is unlikely');
+  check(overProbability(20.5, 9.5, 'points')! > 0.9, 'edge: well below it is likely');
+  // Monotone in the line, which a sign slip would break while still looking sane.
+  const ladder = [9.5, 14.5, 19.5, 24.5].map((l) => overProbability(20.5, l, 'points')!);
+  check(ladder.every((v, i) => i === 0 || v <= ladder[i - 1]), `edge: a higher line is never likelier (${ladder.join(' ')})`);
+
+  /*
+   * Rare counting stats. A normal curve around 0.4 goals puts real probability
+   * below zero and misprices the question anyone actually asks — will he score
+   * at all — so these are summed as Poisson.
+   */
+  const scores = overProbability(0.4, 0.5, 'goals')!;
+  check(scores > 0.25 && scores < 0.40, `edge: a 0.4-goal forward scores about a third of the time (${scores})`);
+  check(overProbability(0.4, 1.5, 'goals')! < 0.1, 'edge: and two in a game is rare');
+  check(overProbability(0.4, 0.5, 'goals')! > overProbability(0.4, 1.5, 'goals')!, 'edge: still monotone on the Poisson side');
+
+  // Nothing to go on yields nothing, never a number that looks as solid as a price.
+  check(overProbability(null, 19.5, 'points') === null, 'edge: no average, no number');
+  check(overProbability(20, null, 'points') === null, 'edge: no line, no number');
+  check(overProbability(20, 19.5, 'interceptions returned') === null, 'edge: a stat nobody has a spread for gets none');
+  check(overProbability(-1, 5, 'points') === null, 'edge: a nonsense average is refused');
+
+  // Joining the exchange's names to a roster's.
+  check(nameKey('Brayden Burries') === nameKey('brayden  burries'), 'names: case and spacing do not matter');
+  check(nameKey('Michael Porter Jr.') === nameKey('Michael Porter'), 'names: a suffix does not split one player in two');
+  check(nameKey('Luka Dončić') === nameKey('Luka Doncic'), 'names: nor does an accent');
+  check(nameKey('A. Smith') !== nameKey('B. Smith'), 'names: and genuinely different people stay different');
+
+  check(averageFor([{ label: 'PPG', value: '20.5' }], 'points') === 20.5, 'averages: a per-game label is read');
+  check(averageFor([{ label: 'RPG', value: '3.4' }], 'rebounds') === 3.4, 'averages: for each stat it knows');
+  check(averageFor([{ label: 'PPG', value: '20.5' }], 'rebounds') === null, 'averages: and never the wrong stat');
+  check(averageFor([], 'points') === null && averageFor(null, 'points') === null, 'averages: nothing yields nothing');
 }
 
 console.log(failures ? `\n${failures} check(s) FAILED` : '\nAll engine checks passed.');
