@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T21:57:48.299Z",
+ "generatedAt": "2026-12-27T05:30:59.657Z",
  "season": 2026,
  "week": 16,
  "phase": "regular",
@@ -1886,7 +1886,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-   "record": "9-5"
+   "record": "10-5"
   },
   {
    "id": "cle",
@@ -3140,7 +3140,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-   "record": "4-10"
+   "record": "4-11"
   },
   {
    "id": "jax",
@@ -6274,7 +6274,7 @@
     "dal"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-   "record": "6-7-1"
+   "record": "7-7-1"
   },
   {
    "id": "det",
@@ -7207,7 +7207,7 @@
     }
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-   "record": "10-4"
+   "record": "10-5"
   },
   {
    "id": "chi",
