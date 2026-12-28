@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-28T01:16:34.547Z",
+ "generatedAt": "2026-12-28T11:43:21.029Z",
  "season": 2026,
  "priorSeason": 2025,
  "currentWeek": 16,
  "phase": "regular",
- "depthChartsAsOf": "2026-12-27T17:01:14Z",
+ "depthChartsAsOf": "2026-12-28T07:01:06Z",
  "injuryReportWeek": 16,
  "blend": {
   "description": "Team metrics = w·current season + (1−w)·prior season, w = games played / (games played + 6).",
@@ -28,175 +28,175 @@
    "name": "nflverse schedule & results (nfldata games.csv)",
    "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:34.669Z"
-  },
-  {
-   "name": "nflverse snap counts 2026",
-   "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv",
-   "ok": true,
-   "fetchedAt": "2026-12-28T01:16:35.044Z"
+   "fetchedAt": "2026-12-28T11:43:21.131Z"
   },
   {
    "name": "nflverse injury reports 2026",
    "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:35.047Z"
+   "fetchedAt": "2026-12-28T11:43:21.563Z"
+  },
+  {
+   "name": "nflverse snap counts 2026",
+   "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv",
+   "ok": true,
+   "fetchedAt": "2026-12-28T11:43:21.682Z"
   },
   {
    "name": "nflverse rosters 2026",
    "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:35.088Z"
+   "fetchedAt": "2026-12-28T11:43:21.870Z"
   },
   {
    "name": "nflverse snap counts 2025",
    "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2025.csv",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:35.161Z"
+   "fetchedAt": "2026-12-28T11:43:22.337Z"
   },
   {
    "name": "nflverse depth charts 2025",
    "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2025.csv",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:35.915Z"
+   "fetchedAt": "2026-12-28T11:43:22.520Z"
   },
   {
    "name": "nflverse depth charts 2026",
    "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:36.614Z"
+   "fetchedAt": "2026-12-28T11:43:23.011Z"
   },
   {
    "name": "nflverse play-by-play 2026",
    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:44.284Z"
+   "fetchedAt": "2026-12-28T11:43:35.705Z"
   },
   {
    "name": "nflverse play-by-play 2025",
    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2025.csv.gz",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:49.097Z"
+   "fetchedAt": "2026-12-28T11:43:42.624Z"
   },
   {
    "name": "FTN charting 2026 (via nflverse)",
    "url": "https://github.com/nflverse/nflverse-data/releases/download/ftn_charting/ftn_charting_2026.csv",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:54.523Z"
+   "fetchedAt": "2026-12-28T11:43:50.518Z"
   },
   {
    "name": "FTN charting 2025 (via nflverse)",
    "url": "https://github.com/nflverse/nflverse-data/releases/download/ftn_charting/ftn_charting_2025.csv",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:55.201Z"
+   "fetchedAt": "2026-12-28T11:43:51.227Z"
   },
   {
    "name": "ESPN scoreboard week 15 (best-effort)",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?limit=100&dates=2026&seasontype=2&week=15",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:55.762Z"
+   "fetchedAt": "2026-12-28T11:43:52.033Z"
   },
   {
    "name": "ESPN scoreboard week 17 (best-effort)",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?limit=100&dates=2026&seasontype=2&week=17",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:55.769Z"
+   "fetchedAt": "2026-12-28T11:43:52.045Z"
   },
   {
    "name": "ESPN scoreboard week 16 (best-effort)",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?limit=100&dates=2026&seasontype=2&week=16",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:55.777Z"
+   "fetchedAt": "2026-12-28T11:43:52.050Z"
   },
   {
    "name": "ESPN injuries (best-effort)",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:55.822Z"
+   "fetchedAt": "2026-12-28T11:43:52.102Z"
   },
   {
    "name": "PFR advanced passing (via nflverse)",
    "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_season_pass.csv",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:55.911Z"
+   "fetchedAt": "2026-12-28T11:43:52.107Z"
   },
   {
    "name": "PFR advanced defense (via nflverse)",
    "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_season_def.csv",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:55.972Z"
+   "fetchedAt": "2026-12-28T11:43:52.146Z"
   },
   {
    "name": "Open-Meteo forecast 39.09,-84.52",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=39.095&longitude=-84.516&hourly=temperature_2m,precipitation_probability,wind_speed_10m,snowfall&forecast_days=16&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&timezone=UTC",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:56.456Z"
+   "fetchedAt": "2026-12-28T11:43:52.888Z"
   },
   {
    "name": "Open-Meteo forecast 30.32,-81.64",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=30.324&longitude=-81.637&hourly=temperature_2m,precipitation_probability,wind_speed_10m,snowfall&forecast_days=16&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&timezone=UTC",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:56.466Z"
+   "fetchedAt": "2026-12-28T11:43:52.904Z"
   },
   {
    "name": "Open-Meteo forecast 35.23,-80.85",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=35.226&longitude=-80.853&hourly=temperature_2m,precipitation_probability,wind_speed_10m,snowfall&forecast_days=16&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&timezone=UTC",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:56.476Z"
+   "fetchedAt": "2026-12-28T11:43:52.921Z"
   },
   {
    "name": "Open-Meteo forecast 41.51,-81.70",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=41.506&longitude=-81.699&hourly=temperature_2m,precipitation_probability,wind_speed_10m,snowfall&forecast_days=16&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&timezone=UTC",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:56.485Z"
+   "fetchedAt": "2026-12-28T11:43:52.936Z"
   },
   {
    "name": "Open-Meteo forecast 25.96,-80.24",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=25.958&longitude=-80.239&hourly=temperature_2m,precipitation_probability,wind_speed_10m,snowfall&forecast_days=16&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&timezone=UTC",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:56.496Z"
+   "fetchedAt": "2026-12-28T11:43:52.952Z"
   },
   {
    "name": "Open-Meteo forecast 40.81,-74.07",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=40.813&longitude=-74.074&hourly=temperature_2m,precipitation_probability,wind_speed_10m,snowfall&forecast_days=16&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&timezone=UTC",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:56.505Z"
+   "fetchedAt": "2026-12-28T11:43:52.968Z"
   },
   {
    "name": "Open-Meteo forecast 27.98,-82.50",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=27.976&longitude=-82.503&hourly=temperature_2m,precipitation_probability,wind_speed_10m,snowfall&forecast_days=16&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&timezone=UTC",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:56.515Z"
+   "fetchedAt": "2026-12-28T11:43:52.985Z"
   },
   {
    "name": "Open-Meteo forecast 36.17,-86.77",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=36.166&longitude=-86.771&hourly=temperature_2m,precipitation_probability,wind_speed_10m,snowfall&forecast_days=16&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&timezone=UTC",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:56.525Z"
+   "fetchedAt": "2026-12-28T11:43:53.000Z"
   },
   {
    "name": "Open-Meteo forecast 41.86,-87.62",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=41.862&longitude=-87.617&hourly=temperature_2m,precipitation_probability,wind_speed_10m,snowfall&forecast_days=16&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&timezone=UTC",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:56.536Z"
+   "fetchedAt": "2026-12-28T11:43:53.017Z"
   },
   {
    "name": "Open-Meteo forecast 37.40,-121.97",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=37.403&longitude=-121.97&hourly=temperature_2m,precipitation_probability,wind_speed_10m,snowfall&forecast_days=16&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&timezone=UTC",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:56.547Z"
+   "fetchedAt": "2026-12-28T11:43:53.033Z"
   },
   {
    "name": "Open-Meteo forecast 42.09,-71.26",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=42.091&longitude=-71.264&hourly=temperature_2m,precipitation_probability,wind_speed_10m,snowfall&forecast_days=16&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&timezone=UTC",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:56.557Z"
+   "fetchedAt": "2026-12-28T11:43:53.048Z"
   },
   {
    "name": "Open-Meteo forecast 44.50,-88.06",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=44.501&longitude=-88.062&hourly=temperature_2m,precipitation_probability,wind_speed_10m,snowfall&forecast_days=16&wind_speed_unit=mph&temperature_unit=fahrenheit&precipitation_unit=inch&timezone=UTC",
    "ok": true,
-   "fetchedAt": "2026-12-28T01:16:56.568Z"
+   "fetchedAt": "2026-12-28T11:43:53.064Z"
   }
  ],
  "notes": [],
@@ -572,41 +572,41 @@
    "vs34": 0
   },
   "jax": {
-   "gamesPlayed": 14,
-   "epaPlay": 0.045,
-   "passEpa": 0.099,
-   "rushEpa": -0.026,
-   "success": 0.45,
-   "explosive": 0.084,
-   "earlyPass": 0.542,
-   "thirdConv": 0.417,
-   "fourthGo": 0.74,
-   "fourthOpp": 11.6,
-   "rzTd": 0.61,
-   "pace": 63.953,
-   "pressureAllowed": 0.138,
-   "shotgun": 0.564,
-   "adot": 8.747,
-   "shortTgtEpa": 0.061,
-   "scramble": 0.05,
-   "offAdjust": -0.105,
-   "dEpa": -0.088,
-   "dPassEpa": -0.058,
-   "dRushEpa": -0.148,
-   "dExplosive": 0.067,
-   "dThirdStop": 0.658,
-   "pressure": 0.143,
-   "takeaways": 1.512,
-   "dTeRbEpa": -0.086,
-   "dShortWrEpa": -0.174,
-   "defAdjust": -0.01,
-   "paRate": 0.235,
-   "motionRate": 0.631,
-   "rpoRate": 0.032,
+   "gamesPlayed": 15,
+   "epaPlay": 0.048,
+   "passEpa": 0.095,
+   "rushEpa": -0.014,
+   "success": 0.454,
+   "explosive": 0.085,
+   "earlyPass": 0.535,
+   "thirdConv": 0.413,
+   "fourthGo": 0.769,
+   "fourthOpp": 13,
+   "rzTd": 0.627,
+   "pace": 63.812,
+   "pressureAllowed": 0.137,
+   "shotgun": 0.555,
+   "adot": 8.781,
+   "shortTgtEpa": 0.066,
+   "scramble": 0.051,
+   "offAdjust": -0.111,
+   "dEpa": -0.082,
+   "dPassEpa": -0.051,
+   "dRushEpa": -0.144,
+   "dExplosive": 0.068,
+   "dThirdStop": 0.665,
+   "pressure": 0.146,
+   "takeaways": 1.535,
+   "dTeRbEpa": -0.064,
+   "dShortWrEpa": -0.155,
+   "defAdjust": 0.009,
+   "paRate": 0.236,
+   "motionRate": 0.601,
+   "rpoRate": 0.031,
    "screenRate": 0.088,
-   "dBlitz": 0.31,
+   "dBlitz": 0.311,
    "vs43": 0.062,
-   "vs34": 0.023
+   "vs34": 0.032
   },
   "ten": {
    "gamesPlayed": 15,
@@ -831,40 +831,40 @@
    "vs34": -0.025
   },
   "dal": {
-   "gamesPlayed": 14,
-   "epaPlay": 0.118,
-   "passEpa": 0.176,
-   "rushEpa": 0.018,
+   "gamesPlayed": 15,
+   "epaPlay": 0.113,
+   "passEpa": 0.17,
+   "rushEpa": 0.014,
    "success": 0.494,
    "explosive": 0.079,
-   "earlyPass": 0.544,
-   "thirdConv": 0.452,
-   "fourthGo": 0.913,
-   "fourthOpp": 11.6,
-   "rzTd": 0.697,
-   "pace": 68.344,
-   "pressureAllowed": 0.139,
-   "shotgun": 0.626,
-   "adot": 8.592,
-   "shortTgtEpa": 0.106,
-   "scramble": 0.058,
-   "offAdjust": -0.01,
-   "dEpa": 0.142,
-   "dPassEpa": 0.207,
-   "dRushEpa": 0.048,
+   "earlyPass": 0.549,
+   "thirdConv": 0.441,
+   "fourthGo": 0.927,
+   "fourthOpp": 13.714,
+   "rzTd": 0.691,
+   "pace": 68.375,
+   "pressureAllowed": 0.143,
+   "shotgun": 0.629,
+   "adot": 8.687,
+   "shortTgtEpa": 0.107,
+   "scramble": 0.056,
+   "offAdjust": -0.028,
+   "dEpa": 0.14,
+   "dPassEpa": 0.199,
+   "dRushEpa": 0.056,
    "dExplosive": 0.101,
-   "dThirdStop": 0.523,
-   "pressure": 0.151,
-   "takeaways": 0.694,
-   "dTeRbEpa": 0.223,
-   "dShortWrEpa": 0.292,
-   "defAdjust": -0.03,
+   "dThirdStop": 0.53,
+   "pressure": 0.149,
+   "takeaways": 0.709,
+   "dTeRbEpa": 0.226,
+   "dShortWrEpa": 0.289,
+   "defAdjust": -0.018,
    "paRate": 0.24,
-   "motionRate": 0.519,
-   "rpoRate": 0.045,
+   "motionRate": 0.494,
+   "rpoRate": 0.043,
    "screenRate": 0.046,
    "dBlitz": 0.257,
-   "vs43": 0.136,
+   "vs43": 0.121,
    "vs34": 0.103
   },
   "nyg": {
